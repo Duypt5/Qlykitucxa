@@ -1,0 +1,104 @@
+﻿@model List<QuanLyKyTucXa.Models.ThietBiTrongPhong>
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Phân bổ thiết bị";
+
+    var danhSachPhong = ViewBag.PhongO as List<PhongO>;
+    var danhSachThietBi = ViewBag.ThietBi as List<ThietBi>;
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Phân bổ thiết bị vào phòng</h2>
+
+        <div>
+            <a href="/QuanLyThietBi/Index" class="btn btn-secondary">Quay lại thiết bị</a>
+            <a href="/QuanLyThietBi/ThemPhanBo" class="btn btn-primary">Thêm phân bổ</a>
+        </div>
+    </div>
+
+    @if (TempData["ThanhCong"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["ThanhCong"]
+        </div>
+    }
+
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Mã</th>
+                <th>Phòng</th>
+                <th>Thiết bị</th>
+                <th>Số lượng</th>
+                <th>Trạng thái</th>
+                <th>Thao tác</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @if (Model.Count == 0)
+            {
+                <tr>
+                    <td colspan="6" class="text-center">
+                        Chưa có thiết bị nào được phân bổ vào phòng.
+                    </td>
+                </tr>
+            }
+            else
+            {
+                foreach (var item in Model)
+                {
+                    var phong = danhSachPhong?.FirstOrDefault(x => x.MaPhong == item.MaPhong);
+                    var thietBi = danhSachThietBi?.FirstOrDefault(x => x.MaThietBi == item.MaThietBi);
+
+                    <tr>
+                        <td>@item.MaThietBiTrongPhong</td>
+                        <td>@(phong == null ? "" : phong.TenPhong)</td>
+                        <td>@(thietBi == null ? "" : thietBi.TenThietBi)</td>
+                        <td>@item.SoLuong</td>
+
+                        <td>
+                            @if (item.TrangThai == "Tốt")
+                            {
+                                <span class="badge bg-success">Tốt</span>
+                            }
+                            else if (item.TrangThai == "Hư hỏng")
+                            {
+                                <span class="badge bg-danger">Hư hỏng</span>
+                            }
+                            else if (item.TrangThai == "Đang sửa")
+                            {
+                                <span class="badge bg-warning text-dark">Đang sửa</span>
+                            }
+                            else if (item.TrangThai == "Mất")
+                            {
+                                <span class="badge bg-secondary">Mất</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary">@item.TrangThai</span>
+                            }
+                        </td>
+
+                        <td>
+                            <a href="/QuanLyThietBi/SuaPhanBo/@item.MaThietBiTrongPhong" class="btn btn-warning btn-sm">
+                                Sửa
+                            </a>
+
+                            <form method="post"
+                                  action="/QuanLyThietBi/XoaPhanBo/@item.MaThietBiTrongPhong"
+                                  style="display:inline;"
+                                  onsubmit="return confirm('Bạn có chắc muốn xóa phân bổ này không?');">
+                                <button type="submit" class="btn btn-danger btn-sm">
+                                    Xóa
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,45 @@
+﻿@model QuanLyKyTucXa.Models.ThietBi
+
+@{
+    ViewData["Title"] = "Thêm thiết bị";
+}
+
+<div class="container mt-4">
+    <h2>Thêm thiết bị</h2>
+
+    <div class="card mt-3">
+        <div class="card-header">
+            Thông tin thiết bị
+        </div>
+
+        <div class="card-body">
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="alert alert-danger">
+                    <div asp-validation-summary="All"></div>
+                </div>
+            }
+
+            <form method="post" asp-action="Tao">
+                <div class="mb-3">
+                    <label class="form-label">Tên thiết bị</label>
+                    <input asp-for="TenThietBi" class="form-control" placeholder="Ví dụ: Máy lạnh" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Mô tả</label>
+                    <textarea asp-for="MoTa" class="form-control" rows="3"
+                              placeholder="Nhập mô tả nếu có"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Lưu thiết bị
+                </button>
+
+                <a href="/QuanLyThietBi/Index" class="btn btn-secondary">
+                    Quay lại
+                </a>
+            </form>
+        </div>
+    </div>
+</div>

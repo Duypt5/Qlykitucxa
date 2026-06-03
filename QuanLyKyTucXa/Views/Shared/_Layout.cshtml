@@ -1,0 +1,290 @@
+﻿@{
+    var maTaiKhoan = Context.Session.GetInt32("MaTaiKhoan");
+    var maQuyen = Context.Session.GetInt32("MaQuyen");
+    var hoTen = Context.Session.GetString("HoTen");
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - Quản lý ký túc xá</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark vip-navbar">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="/">
+                    Quản lý ký túc xá
+                </a>
+
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menuChinh"
+                        aria-controls="menuChinh"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuChinh">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                        @if (maTaiKhoan != null && maQuyen == 1)
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" href="/QuanTri/Index">
+                                    Trang quản trị
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="/QuanLySinhVien/Index">
+                                    Sinh viên
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="/QuanLyDangKyNoiTru/Index">
+                                    Đăng ký nội trú
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="/QuanLyHoaDon/Index">
+                                    Hóa đơn
+                                </a>
+                            </li>
+
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle"
+                                   href="#"
+                                   role="button"
+                                   data-bs-toggle="dropdown"
+                                   aria-expanded="false">
+                                    Quản lý
+                                </a>
+
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="/QuanLySinhVien/Index">
+                                            Quản lý sinh viên
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="/QuanLyPhong/Index">
+                                            Quản lý phòng
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="/QuanLyDotDangKy/Index">
+                                            Đợt đăng ký / gia hạn
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="/QuanLyGiaHanHopDong/Index">
+                                            Gia hạn hợp đồng
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="/QuanLyDichVu/Index">
+                                            Danh mục dịch vụ
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="/QuanLyDichVuCaNhan/Index">
+                                            Dịch vụ cá nhân
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="/QuanLyDichVu/ChiSo">
+                                            Chỉ số điện nước
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="/QuanLyThietBi/Index">
+                                            Thiết bị
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="/QuanLyViPham/Index">
+                                            Vi phạm
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="/QuanLyKhaiBaoHuHong/Index">
+                                            Khai báo hư hỏng
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="/QuanLyChuyenPhong/Index">
+                                            Chuyển phòng
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="/QuanLyNhanVien/Index">
+                                            Quản lý nhân viên
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                        }
+                        else if (maTaiKhoan != null && maQuyen == 2)
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" href="/SinhVien/Index">
+                                    Trang sinh viên
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="/DangKyNoiTru/Index">
+                                    Đăng ký nội trú
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="/GiaHanHopDong/Index">
+                                    Gia hạn
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="/HoaDon/Index">
+                                    Hóa đơn
+                                </a>
+                            </li>
+
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle"
+                                   href="#"
+                                   role="button"
+                                   data-bs-toggle="dropdown"
+                                   aria-expanded="false">
+                                    Yêu cầu
+                                </a>
+
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="/ChuyenPhong/Index">
+                                            Yêu cầu chuyển phòng
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="/KhaiBaoHuHong/Index">
+                                            Khai báo hư hỏng
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="/DichVuCaNhan/Index">
+                                            Đăng ký dịch vụ cá nhân
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item" href="/ViPham/Index">
+                                            Lịch sử vi phạm
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                        }
+                        else if (maTaiKhoan != null && maQuyen == 3)
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" href="/NhanVien/Index">
+                                    Trang nhân viên
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="/QuanLyKhaiBaoHuHong/Index">
+                                    Xử lý hư hỏng
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="/QuanLyChuyenPhong/Index">
+                                    Chuyển phòng
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="/QuanLyViPham/Index">
+                                    Vi phạm
+                                </a>
+                            </li>
+                        }
+                    </ul>
+
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        @if (maTaiKhoan == null)
+                        {
+                            <li class="nav-item me-lg-2">
+                                <a class="nav-link" href="/TaiKhoan/DangNhap">
+                                    Đăng nhập
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="btn btn-light btn-sm nav-register-btn" href="/TaiKhoan/DangKy">
+                                    Đăng ký
+                                </a>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <span class="navbar-text text-white me-3">
+                                    Xin chào, <b>@hoTen</b>
+                                </span>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="btn btn-light btn-sm" href="/TaiKhoan/DangXuat">
+                                    Đăng xuất
+                                </a>
+                            </li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <footer class="border-top footer text-muted">
+        <div class="container py-3">
+            &copy; @DateTime.Now.Year - Hệ thống quản lý ký túc xá
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

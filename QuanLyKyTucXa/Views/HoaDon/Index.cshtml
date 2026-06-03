@@ -1,0 +1,223 @@
+﻿@model List<QuanLyKyTucXa.Models.HoaDon>
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Hóa đơn của tôi";
+
+    var danhSachPhong = ViewBag.PhongO as List<PhongO>;
+    var danhSachThanhToan = ViewBag.ThanhToan as List<ThanhToan>;
+
+    int thang = ViewBag.Thang == null ? DateTime.Today.Month : ViewBag.Thang;
+    int nam = ViewBag.Nam == null ? DateTime.Today.Year : ViewBag.Nam;
+
+    decimal tongTienTatCa = ViewBag.TongTienTatCa == null ? 0 : ViewBag.TongTienTatCa;
+    decimal tongTienChuaThanhToan = ViewBag.TongTienChuaThanhToan == null ? 0 : ViewBag.TongTienChuaThanhToan;
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <div>
+            <h2 class="text-white mb-1">Hóa đơn năm @nam</h2>
+            <p class="text-secondary mb-0">Chỉ hiển thị các hóa đơn admin đã gửi cho bạn.</p>
+        </div>
+
+        <a href="/SinhVien/Index" class="btn btn-secondary">Quay lại</a>
+    </div>
+
+    @if (TempData["ThanhCong"] != null)
+    {
+        <div class="alert alert-success">@TempData["ThanhCong"]</div>
+    }
+
+    @if (TempData["Loi"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Loi"]</div>
+    }
+
+    <div class="card mb-4 border-0 shadow-sm">
+        <div class="card-body">
+            <form method="get" action="/HoaDon/Index" class="row g-3 align-items-end">
+                <div class="col-md-3">
+                    <label class="form-label text-dark">Tháng</label>
+                    <select name="thang" class="form-select">
+                        @for (int i = 1; i <= 12; i++)
+                        {
+                            if (i == thang)
+                            {
+                                <option value="@i" selected>Tháng @i</option>
+                            }
+                            else
+                            {
+                                <option value="@i">Tháng @i</option>
+                            }
+                        }
+                    </select>
+                </div>
+
+                <div class="col-md-3">
+                    <label class="form-label text-dark">Năm</label>
+                    <input type="number" name="nam" value="@nam" min="2000" max="2100" class="form-control" />
+                </div>
+
+                <div class="col-md-6">
+                    <button type="submit" class="btn btn-primary">Xem hóa đơn</button>
+                    <a href="/HoaDon/Index" class="btn btn-outline-secondary">Tháng hiện tại</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="row g-3 mb-4">
+        <div class="col-md-6">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body">
+                    <span class="text-muted">Tổng tiền tháng @thang/@nam</span>
+                    <h3 class="text-danger mt-2 mb-0">@tongTienTatCa.ToString("N0") đ</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body">
+                    <span class="text-muted">Còn phải thanh toán</span>
+                    <h3 class="text-warning mt-2 mb-0">@tongTienChuaThanhToan.ToString("N0") đ</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="alert alert-info">
+        Một tháng có thể có nhiều hóa đơn khác loại. Mỗi hóa đơn được thanh toán riêng.
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped align-middle">
+            <thead>
+                <tr>
+                    <th>Mã HĐ</th>
+                    <th>Loại hóa đơn</th>
+                    <th>Phòng</th>
+                    <th>Tiền phòng</th>
+                    <th>Dịch vụ</th>
+                    <th>Tiền phạt</th>
+                    <th>Tổng tiền</th>
+                    <th>Trạng thái</th>
+                    <th>Thanh toán gần nhất</th>
+                    <th>Ngày tạo</th>
+                    <th style="width: 220px;">Thao tác</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @if (Model == null || Model.Count == 0)
+                {
+                    <tr>
+                        <td colspan="10" class="text-center">Không có hóa đơn nào trong tháng @thang/@nam.</td>
+                    </tr>
+                }
+                else
+                {
+                    foreach (var item in Model)
+                    {
+                        var phong = danhSachPhong?.FirstOrDefault(x => x.MaPhong == item.MaPhong);
+                        var thanhToanGanNhat = danhSachThanhToan?
+                        .Where(x => x.MaHoaDon == item.MaHoaDon)
+                        .OrderByDescending(x => x.NgayThanhToan)
+                        .FirstOrDefault();
+
+                        var loaiHoaDon = string.IsNullOrWhiteSpace(item.LoaiHoaDon) ? "Khác" : item.LoaiHoaDon;
+
+                        <tr>
+                            <td><b>#@item.MaHoaDon</b></td>
+
+                            <td>
+                                @if (loaiHoaDon == "Tiền phòng" || loaiHoaDon == "Nội trú")
+                                {
+                                    <span class="badge bg-primary">@loaiHoaDon</span>
+                                }
+                                else if (loaiHoaDon == "Dịch vụ cá nhân")
+                                {
+                                    <span class="badge bg-info text-dark">@loaiHoaDon</span>
+                                }
+                                else if (loaiHoaDon == "Vi phạm")
+                                {
+                                    <span class="badge bg-danger">@loaiHoaDon</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-secondary">@loaiHoaDon</span>
+                                }
+                            </td>
+
+                            <td>@(phong == null ? "Không có" : phong.TenPhong)</td>
+                            <td>@item.TienPhong.ToString("N0") đ / năm</td>
+                            <td>@item.TienDichVu.ToString("N0") đ</td>
+                            <td>@item.TienPhat.ToString("N0") đ</td>
+                            <td><b class="text-danger">@item.TongTien.ToString("N0") đ</b></td>
+
+                            <td>
+                                @if (item.TrangThai == "Chưa thanh toán")
+                                {
+                                    <span class="badge bg-warning text-dark">Chưa thanh toán</span>
+                                }
+                                else if (item.TrangThai == "Chờ xác nhận")
+                                {
+                                    <span class="badge bg-info text-dark">Chờ xác nhận CK</span>
+                                }
+                                else if (item.TrangThai == "Chờ thu tiền mặt")
+                                {
+                                    <span class="badge bg-primary">Chờ thu tiền mặt</span>
+                                }
+                                else if (item.TrangThai == "Đã thanh toán")
+                                {
+                                    <span class="badge bg-success">Đã thanh toán</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-secondary">@item.TrangThai</span>
+                                }
+                            </td>
+
+                            <td>
+                                @if (thanhToanGanNhat == null)
+                                {
+                                    <span class="text-muted">Chưa có</span>
+                                }
+                                else
+                                {
+                                    <b>@thanhToanGanNhat.NgayThanhToan.ToString("dd/MM/yyyy HH:mm")</b>
+                                    <br />
+                                    <small class="text-muted">@thanhToanGanNhat.HinhThucThanhToan</small>
+                                }
+                            </td>
+
+                            <td>@item.NgayTao.ToString("dd/MM/yyyy HH:mm")</td>
+
+                            <td>
+                                <a href="/HoaDon/ChiTiet/@item.MaHoaDon" class="btn btn-primary btn-sm">Chi tiết</a>
+
+                                @if (item.TrangThai == "Chưa thanh toán")
+                                {
+                                    <a href="/HoaDon/ThanhToan/@item.MaHoaDon" class="btn btn-success btn-sm">Thanh toán</a>
+                                }
+                                else if (item.TrangThai == "Chờ xác nhận")
+                                {
+                                    <span class="badge bg-info text-dark">Đã gửi CK</span>
+                                }
+                                else if (item.TrangThai == "Chờ thu tiền mặt")
+                                {
+                                    <span class="badge bg-primary">Chờ thu tiền</span>
+                                }
+                                else if (item.TrangThai == "Đã thanh toán")
+                                {
+                                    <span class="badge bg-success">Hoàn tất</span>
+                                }
+                            </td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

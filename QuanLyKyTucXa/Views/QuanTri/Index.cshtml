@@ -1,0 +1,286 @@
+﻿@{
+    ViewData["Title"] = "Trang quản trị";
+}
+
+<div class="admin-dashboard-page">
+    <div class="container py-4 py-lg-5">
+
+        <div class="admin-hero">
+            <div class="admin-hero__content">
+                <div class="admin-hero__badge">BẢNG ĐIỀU KHIỂN QUẢN TRỊ</div>
+
+                <h1 class="admin-hero__title">
+                    Trang quản trị ký túc xá
+                </h1>
+
+                <p class="admin-hero__desc">
+                    Theo dõi nhanh tình hình ký túc xá, quản lý sinh viên, phòng ở,
+                    đơn đăng ký, hóa đơn, thiết bị và các nghiệp vụ vận hành khác
+                    trên một màn hình duy nhất.
+                </p>
+
+                <div class="admin-hero__meta">
+                    <div class="admin-meta-pill">
+                        <span class="admin-meta-label">Quản trị viên</span>
+                        <strong>@ViewBag.HoTen</strong>
+                    </div>
+
+                    <div class="admin-meta-pill">
+                        <span class="admin-meta-label">Trạng thái hệ thống</span>
+                        <strong>Đang hoạt động</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="admin-hero__panel">
+                <div class="admin-hero-card">
+                    <div class="admin-hero-card__label">
+                        Tổng quan hôm nay
+                    </div>
+
+                    <div class="admin-hero-mini-grid">
+                        <div class="admin-hero-mini-box">
+                            <span>Sinh viên</span>
+                            <strong>@ViewBag.SoSinhVien</strong>
+                        </div>
+
+                        <div class="admin-hero-mini-box">
+                            <span>Phòng ở</span>
+                            <strong>@ViewBag.SoPhong</strong>
+                        </div>
+
+                        <div class="admin-hero-mini-box">
+                            <span>Đơn chờ duyệt</span>
+                            <strong>@ViewBag.SoDangKyChoDuyet</strong>
+                        </div>
+
+                        <div class="admin-hero-mini-box">
+                            <span>Hóa đơn chưa TT</span>
+                            <strong>@ViewBag.SoHoaDonChuaThanhToan</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="admin-stat-grid">
+            <a class="admin-stat-card admin-stat-card--blue" href="/QuanLySinhVien/Index">
+                <div class="admin-stat-card__icon">👨‍🎓</div>
+
+                <div class="admin-stat-card__body">
+                    <div class="admin-stat-card__label">Sinh viên</div>
+                    <div class="admin-stat-card__value">@ViewBag.SoSinhVien</div>
+                    <div class="admin-stat-card__sub">
+                        Xem danh sách, lọc theo tháng đăng ký và kiểm tra thanh toán
+                    </div>
+                </div>
+            </a>
+
+            <a class="admin-stat-card admin-stat-card--green" href="/QuanLyPhong/Index">
+                <div class="admin-stat-card__icon">🏠</div>
+
+                <div class="admin-stat-card__body">
+                    <div class="admin-stat-card__label">Phòng ở</div>
+                    <div class="admin-stat-card__value">@ViewBag.SoPhong</div>
+                    <div class="admin-stat-card__sub">
+                        Tổng số phòng ký túc xá đang quản lý
+                    </div>
+                </div>
+            </a>
+
+            <a class="admin-stat-card admin-stat-card--orange" href="/QuanLyDangKyNoiTru/ChoDuyet">
+                <div class="admin-stat-card__icon">📝</div>
+
+                <div class="admin-stat-card__body">
+                    <div class="admin-stat-card__label">Đơn chờ duyệt</div>
+                    <div class="admin-stat-card__value">@ViewBag.SoDangKyChoDuyet</div>
+                    <div class="admin-stat-card__sub">
+                        Đơn nội trú / gia hạn đang chờ xử lý
+                    </div>
+                </div>
+            </a>
+
+            <a class="admin-stat-card admin-stat-card--red" href="/QuanLyHoaDon/Index">
+                <div class="admin-stat-card__icon">💳</div>
+
+                <div class="admin-stat-card__body">
+                    <div class="admin-stat-card__label">Hóa đơn chưa thanh toán</div>
+                    <div class="admin-stat-card__value">@ViewBag.SoHoaDonChuaThanhToan</div>
+                    <div class="admin-stat-card__sub">
+                        Cần theo dõi và xác nhận thanh toán
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="admin-section-wrap">
+
+            <div class="admin-section">
+                <div class="admin-section__head">
+                    <div>
+                        <div class="admin-section__eyebrow">NGHIỆP VỤ DUYỆT</div>
+                        <h3 class="admin-section__title">
+                            Xử lý hồ sơ & yêu cầu
+                        </h3>
+                    </div>
+                </div>
+
+                <div class="admin-action-grid">
+                    <a class="admin-action-card" href="/QuanLyDangKyNoiTru/Index">
+                        <div class="admin-action-card__icon">📥</div>
+
+                        <div class="admin-action-card__body">
+                            <h4>Xử lý đăng ký nội trú</h4>
+                            <p>Duyệt hoặc từ chối đơn đăng ký nội trú của sinh viên.</p>
+                        </div>
+                    </a>
+
+                    <a class="admin-action-card" href="/QuanLyGiaHanHopDong/Index">
+                        <div class="admin-action-card__icon">📄</div>
+
+                        <div class="admin-action-card__body">
+                            <h4>Xử lý gia hạn hợp đồng</h4>
+                            <p>Theo dõi các yêu cầu gia hạn và cập nhật hợp đồng nội trú.</p>
+                        </div>
+                    </a>
+
+                    <a class="admin-action-card" href="/QuanLyKhaiBaoHuHong/Index">
+                        <div class="admin-action-card__icon">🛠️</div>
+
+                        <div class="admin-action-card__body">
+                            <h4>Xử lý khai báo hư hỏng</h4>
+                            <p>Tiếp nhận các phản ánh hư hỏng từ sinh viên và xử lý.</p>
+                        </div>
+                    </a>
+
+                    <a class="admin-action-card" href="/QuanLyChuyenPhong/Index">
+                        <div class="admin-action-card__icon">🔁</div>
+
+                        <div class="admin-action-card__body">
+                            <h4>Xử lý chuyển phòng</h4>
+                            <p>Duyệt yêu cầu chuyển sang phòng khác của sinh viên.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="admin-section">
+                <div class="admin-section__head">
+                    <div>
+                        <div class="admin-section__eyebrow">VẬN HÀNH KÝ TÚC XÁ</div>
+                        <h3 class="admin-section__title">
+                            Quản lý cơ sở vật chất & dịch vụ
+                        </h3>
+                    </div>
+                </div>
+
+                <div class="admin-action-grid">
+                    <a class="admin-action-card" href="/QuanLyDotDangKy/Index">
+                        <div class="admin-action-card__icon">📅</div>
+
+                        <div class="admin-action-card__body">
+                            <h4>Mở đợt đăng ký / gia hạn</h4>
+                            <p>Tạo và quản lý các đợt đăng ký nội trú, gia hạn hợp đồng.</p>
+                        </div>
+                    </a>
+
+                    <a class="admin-action-card" href="/QuanLyPhong/Index">
+                        <div class="admin-action-card__icon">🛏️</div>
+
+                        <div class="admin-action-card__body">
+                            <h4>Quản lý phòng</h4>
+                            <p>Thêm, sửa, bảo trì và theo dõi tình trạng phòng ký túc xá.</p>
+                        </div>
+                    </a>
+
+                    <a class="admin-action-card" href="/QuanLyDichVuCaNhan/Index">
+                        <div class="admin-action-card__icon">🧺</div>
+
+                        <div class="admin-action-card__body">
+                            <h4>Quản lý dịch vụ cá nhân</h4>
+                            <p>Quản lý các dịch vụ như giặt đồ và dịch vụ phát sinh.</p>
+                        </div>
+                    </a>
+
+                    <a class="admin-action-card" href="/QuanLyThietBi/Index">
+                        <div class="admin-action-card__icon">🪑</div>
+
+                        <div class="admin-action-card__body">
+                            <h4>Quản lý thiết bị</h4>
+                            <p>Theo dõi thiết bị trong phòng và tình trạng sử dụng.</p>
+                        </div>
+                    </a>
+
+                    <a class="admin-action-card" href="/QuanLyChiSoDienNuoc/Index">
+                        <div class="admin-action-card__icon">💡</div>
+
+                        <div class="admin-action-card__body">
+                            <h4>Quản lý chỉ số điện nước</h4>
+                            <p>Cập nhật điện nước phục vụ tính toán chi phí hàng tháng.</p>
+                        </div>
+                    </a>
+
+                    <a class="admin-action-card" href="/QuanLyViPham/Index">
+                        <div class="admin-action-card__icon">⚠️</div>
+
+                        <div class="admin-action-card__body">
+                            <h4>Quản lý vi phạm</h4>
+                            <p>Ghi nhận vi phạm, mức phạt và theo dõi lịch sử vi phạm.</p>
+                        </div>
+                    </a>
+                    <a href="/ThongKe/ViPham" class="btn btn-outline-danger">
+                        Thống kê vi phạm
+                    </a>
+
+                    <a href="/ThongKe/DoanhThu" class="btn btn-outline-success">
+                        Thống kê doanh thu
+                    </a>
+                </div>
+            </div>
+
+            <div class="admin-section">
+                <div class="admin-section__head">
+                    <div>
+                        <div class="admin-section__eyebrow">SINH VIÊN, TÀI CHÍNH & NHÂN SỰ</div>
+                        <h3 class="admin-section__title">
+                            Quản trị sinh viên, hóa đơn và nhân viên
+                        </h3>
+                    </div>
+                </div>
+
+                <div class="admin-action-grid">
+                    <a class="admin-action-card" href="/QuanLySinhVien/Index">
+                        <div class="admin-action-card__icon">👨‍🎓</div>
+
+                        <div class="admin-action-card__body">
+                            <h4>Quản lý sinh viên</h4>
+                            <p>
+                                Xem toàn bộ sinh viên, lọc theo tháng đăng ký nội trú,
+                                kiểm tra phòng và trạng thái thanh toán.
+                            </p>
+                        </div>
+                    </a>
+
+                    <a class="admin-action-card" href="/QuanLyHoaDon/Index">
+                        <div class="admin-action-card__icon">🧾</div>
+
+                        <div class="admin-action-card__body">
+                            <h4>Quản lý hóa đơn</h4>
+                            <p>Tạo hóa đơn, gửi hóa đơn và theo dõi trạng thái thanh toán.</p>
+                        </div>
+                    </a>
+
+                    <a class="admin-action-card" href="/QuanLyNhanVien/Index">
+                        <div class="admin-action-card__icon">👨‍💼</div>
+
+                        <div class="admin-action-card__body">
+                            <h4>Quản lý nhân viên</h4>
+                            <p>Quản lý tài khoản và thông tin nhân viên trong hệ thống.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

@@ -1,0 +1,87 @@
+﻿@model QuanLyKyTucXa.Models.PhongO
+
+@{
+    ViewData["Title"] = "Thêm phòng";
+}
+
+<div class="container mt-4">
+    <h2>Thêm phòng ký túc xá</h2>
+
+    <div class="card mt-3">
+        <div class="card-header">
+            Thông tin phòng
+        </div>
+
+        <div class="card-body">
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="alert alert-danger">
+                    <div asp-validation-summary="All"></div>
+                </div>
+            }
+
+            <form method="post" asp-action="Tao" enctype="multipart/form-data">
+                <div class="mb-3">
+                    <label class="form-label">Khu nhà</label>
+                    <select asp-for="MaKhuNha" asp-items="ViewBag.MaKhuNha" class="form-select">
+                        <option value="">-- Chọn khu nhà --</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Tên phòng</label>
+                    <input asp-for="TenPhong" class="form-control" placeholder="Ví dụ: A101" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Loại phòng</label>
+                    <input asp-for="LoaiPhong" class="form-control" placeholder="Ví dụ: Phòng 4 người" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Phòng dành cho</label>
+                    <select asp-for="GioiTinhPhong" class="form-select">
+                        <option value="">-- Chọn giới tính phòng --</option>
+                        <option value="Nam">Nam</option>
+                        <option value="Nữ">Nữ</option>
+                        <option value="Khác">Khác</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Sức chứa</label>
+                    <input asp-for="SucChua" type="number" min="1" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Giá phòng năm</label>
+                    <input asp-for="GiaPhongThang" type="number" min="0" step="1000" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Ảnh phòng</label>
+                    <input type="file" name="fileAnh" class="form-control" accept="image/*" />
+                    <small class="text-muted">
+                        Chọn ảnh từ máy tính. Hệ thống tự lưu vào wwwroot/images/phong.
+                    </small>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Trạng thái</label>
+                    <select asp-for="TrangThai" class="form-select">
+                        <option value="Còn chỗ">Còn chỗ</option>
+                        <option value="Bảo trì">Bảo trì</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Lưu phòng
+                </button>
+
+                <a href="/QuanLyPhong/Index" class="btn btn-secondary">
+                    Quay lại
+                </a>
+            </form>
+        </div>
+    </div>
+</div>

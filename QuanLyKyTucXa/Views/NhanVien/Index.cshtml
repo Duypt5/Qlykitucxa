@@ -1,0 +1,58 @@
+﻿@{
+    ViewData["Title"] = "Trang nhân viên";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Trang nhân viên quản lý</h2>
+        <a href="/TaiKhoan/DangXuat" class="btn btn-danger">Đăng xuất</a>
+    </div>
+
+    <div class="alert alert-info">
+        Xin chào nhân viên: <strong>@ViewBag.HoTen</strong>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="card text-bg-warning mb-3">
+                <div class="card-body">
+                    <h5>Khai báo hư hỏng chờ xử lý</h5>
+                    <h2>@ViewBag.SoKhaiBaoHuHong</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card text-bg-primary mb-3">
+                <div class="card-body">
+                    <h5>Yêu cầu chuyển phòng chờ duyệt</h5>
+                    <h2>@ViewBag.SoYeuCauChuyenPhong</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <hr />
+
+    <h4>Chức năng nhân viên</h4>
+
+    <div class="row mt-3">
+        <div class="col-md-4 mb-3">
+            <a class="btn btn-outline-primary w-100" href="/QuanLyKhaiBaoHuHong/Index">
+                Xử lý khai báo hư hỏng
+            </a>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <a class="btn btn-outline-primary w-100" href="/QuanLyChuyenPhong/Index">
+                Xử lý chuyển phòng
+            </a>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <a class="btn btn-outline-primary w-100" href="/QuanLyViPham/Index">
+                Quản lý vi phạm
+            </a>
+        </div>
+    </div>
+</div>

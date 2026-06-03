@@ -1,0 +1,80 @@
+﻿@model QuanLyKyTucXa.Models.PhongO
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Chi tiết phòng";
+
+    var khu = ViewBag.KhuNha as KhuNha;
+    var danhSachHopDong = ViewBag.HopDongDangO as List<HopDongNoiTru>;
+    var danhSachSinhVien = ViewBag.SinhVien as List<SinhVien>;
+    var danhSachTaiKhoan = ViewBag.TaiKhoan as List<TaiKhoan>;
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Chi tiết phòng @Model.TenPhong</h2>
+
+        <a href="/QuanLyPhong/Index" class="btn btn-secondary">
+            Quay lại
+        </a>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-header">
+            Thông tin phòng
+        </div>
+
+        <div class="card-body">
+            <p><b>Khu nhà:</b> @(khu == null ? "" : khu.TenKhuNha)</p>
+            <p><b>Tên phòng:</b> @Model.TenPhong</p>
+            <p><b>Loại phòng:</b> @Model.LoaiPhong</p>
+            <p><b>Số lượng:</b> @Model.SoLuongHienTai / @Model.SucChua</p>
+            <p><b>Còn trống:</b> @(Model.SucChua - Model.SoLuongHienTai)</p>
+            <p><b>Giá năm:</b> @Model.GiaPhongThang.ToString("N0") đ / năm</p>
+            <p><b>Trạng thái:</b> @Model.TrangThai</p>
+        </div>
+    </div>
+
+    <h4>Sinh viên đang ở phòng</h4>
+
+    <table class="table table-bordered table-striped mt-3">
+        <thead>
+            <tr>
+                <th>Mã hợp đồng</th>
+                <th>Sinh viên</th>
+                <th>Mã SV</th>
+                <th>Ngày bắt đầu</th>
+                <th>Ngày kết thúc</th>
+                <th>Trạng thái hợp đồng</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @if (danhSachHopDong == null || danhSachHopDong.Count == 0)
+            {
+                <tr>
+                    <td colspan="6" class="text-center">
+                        Phòng này chưa có sinh viên đang ở.
+                    </td>
+                </tr>
+            }
+            else
+            {
+                foreach (var item in danhSachHopDong)
+                {
+                    var sinhVien = danhSachSinhVien?.FirstOrDefault(x => x.MaSinhVien == item.MaSinhVien);
+                    var taiKhoan = danhSachTaiKhoan?.FirstOrDefault(x => x.MaTaiKhoan == sinhVien?.MaTaiKhoan);
+
+                    <tr>
+                        <td>@item.MaHopDong</td>
+                        <td>@(taiKhoan == null ? "" : taiKhoan.HoTen)</td>
+                        <td>@(sinhVien == null ? "" : sinhVien.MaSoSinhVien)</td>
+                        <td>@item.NgayBatDau.ToString("dd/MM/yyyy")</td>
+                        <td>@item.NgayKetThuc.ToString("dd/MM/yyyy")</td>
+                        <td>@item.TrangThai</td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+</div>

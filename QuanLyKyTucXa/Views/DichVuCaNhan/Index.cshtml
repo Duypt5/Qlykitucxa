@@ -1,0 +1,128 @@
+﻿@model List<QuanLyKyTucXa.Models.DangKyDichVuCaNhan>
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Dịch vụ cá nhân";
+
+    var danhSachDichVu = ViewBag.DichVu as List<DichVu>;
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Dịch vụ cá nhân</h2>
+
+        <div>
+            <a href="/SinhVien/Index" class="btn btn-secondary">Quay lại</a>
+            <a href="/DichVuCaNhan/Tao" class="btn btn-primary">Đăng ký dịch vụ</a>
+        </div>
+    </div>
+
+    @if (TempData["ThanhCong"] != null)
+    {
+        <div class="alert alert-success">@TempData["ThanhCong"]</div>
+    }
+
+    @if (TempData["Loi"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Loi"]</div>
+    }
+
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Mã đăng ký</th>
+                <th>Dịch vụ</th>
+                <th>Đơn giá</th>
+                <th>Ngày đăng ký</th>
+                <th>Trạng thái</th>
+                <th>Phản hồi quản lý</th>
+                <th>Hóa đơn</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @if (Model == null || Model.Count == 0)
+            {
+                <tr>
+                    <td colspan="7" class="text-center">
+                        Bạn chưa đăng ký dịch vụ cá nhân nào.
+                    </td>
+                </tr>
+            }
+            else
+            {
+                foreach (var item in Model)
+                {
+                    var dichVu = danhSachDichVu?.FirstOrDefault(x => x.MaDichVu == item.MaDichVu);
+
+                    <tr>
+                        <td>@item.MaDangKyDichVu</td>
+
+                        <td>@(dichVu == null ? "" : dichVu.TenDichVu)</td>
+
+                        <td>@(dichVu == null ? "" : dichVu.DonGia.ToString("N0") + " đ")</td>
+
+                        <td>@item.NgayDangKy.ToString("dd/MM/yyyy")</td>
+
+                        <td>
+                            @if (item.TrangThai == "Chờ duyệt")
+                            {
+                                <span class="badge bg-warning text-dark">Chờ duyệt</span>
+                            }
+                            else if (item.TrangThai == "Đã duyệt")
+                            {
+                                <span class="badge bg-success">Đã duyệt</span>
+                            }
+                            else if (item.TrangThai == "Từ chối")
+                            {
+                                <span class="badge bg-danger">Từ chối</span>
+                            }
+                            else if (item.TrangThai == "Đã hủy")
+                            {
+                                <span class="badge bg-secondary">Đã hủy</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary">@item.TrangThai</span>
+                            }
+                        </td>
+
+                        <td>
+                            @if (item.TrangThai == "Từ chối")
+                            {
+                                <div class="alert alert-danger mb-0 py-2">
+                                    <b>Lý do từ chối:</b>
+                                    <br />
+                                    @(string.IsNullOrWhiteSpace(item.GhiChuQuanLy) ? "Quản lý chưa nhập lý do." : item.GhiChuQuanLy)
+                                </div>
+                            }
+                            else if (item.TrangThai == "Đã duyệt")
+                            {
+                                <div class="alert alert-success mb-0 py-2">
+                                    @(string.IsNullOrWhiteSpace(item.GhiChuQuanLy) ? "Dịch vụ đã được duyệt." : item.GhiChuQuanLy)
+                                </div>
+                            }
+                            else
+                            {
+                                <span class="text-muted">Chưa có phản hồi.</span>
+                            }
+                        </td>
+
+                        <td>
+                            @if (item.MaHoaDon == null)
+                            {
+                                <span class="text-muted">Chưa có</span>
+                            }
+                            else
+                            {
+                                <a href="/HoaDon/ChiTiet/@item.MaHoaDon" class="btn btn-outline-primary btn-sm">
+                                    Xem hóa đơn
+                                </a>
+                            }
+                        </td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+</div>

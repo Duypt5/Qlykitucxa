@@ -1,0 +1,120 @@
+﻿@model List<QuanLyKyTucXa.Models.DotDangKy>
+
+@{
+    ViewData["Title"] = "Quản lý đợt đăng ký";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Quản lý đợt đăng ký / gia hạn</h2>
+
+        <div>
+            <a href="/QuanTri/Index" class="btn btn-secondary">Quay lại</a>
+            <a href="/QuanLyDotDangKy/Tao" class="btn btn-primary">Thêm đợt</a>
+        </div>
+    </div>
+
+    @if (TempData["ThanhCong"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["ThanhCong"]
+        </div>
+    }
+
+    @if (TempData["Loi"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Loi"]
+        </div>
+    }
+
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Mã đợt</th>
+                <th>Tiêu đề</th>
+                <th>Loại đợt</th>
+                <th>Ngày bắt đầu</th>
+                <th>Ngày kết thúc</th>
+                <th>Trạng thái</th>
+                <th>Mô tả</th>
+                <th>Thao tác</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @if (Model.Count == 0)
+            {
+                <tr>
+                    <td colspan="8" class="text-center">
+                        Chưa có đợt đăng ký nào.
+                    </td>
+                </tr>
+            }
+            else
+            {
+                foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.MaDotDangKy</td>
+                        <td>@item.TieuDe</td>
+                        <td>@item.LoaiDot</td>
+                        <td>@item.NgayBatDau.ToString("dd/MM/yyyy")</td>
+                        <td>@item.NgayKetThuc.ToString("dd/MM/yyyy")</td>
+
+                        <td>
+                            @if (item.DangMo)
+                            {
+                                <span class="badge bg-success">Đang mở</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary">Đã đóng</span>
+                            }
+                        </td>
+
+                        <td>@item.MoTa</td>
+
+                        <td>
+                            <a href="/QuanLyDotDangKy/Sua/@item.MaDotDangKy" class="btn btn-warning btn-sm">
+                                Sửa
+                            </a>
+
+                            @if (item.DangMo)
+                            {
+                                <form method="post"
+                                      action="/QuanLyDotDangKy/DongDot/@item.MaDotDangKy"
+                                      style="display:inline;"
+                                      onsubmit="return confirm('Bạn có chắc muốn đóng đợt này không?');">
+                                    <button type="submit" class="btn btn-secondary btn-sm">
+                                        Đóng
+                                    </button>
+                                </form>
+                            }
+                            else
+                            {
+                                <form method="post"
+                                      action="/QuanLyDotDangKy/MoDot/@item.MaDotDangKy"
+                                      style="display:inline;"
+                                      onsubmit="return confirm('Bạn có chắc muốn mở lại đợt này không?');">
+                                    <button type="submit" class="btn btn-success btn-sm">
+                                        Mở
+                                    </button>
+                                </form>
+                            }
+
+                            <form method="post"
+                                  action="/QuanLyDotDangKy/Xoa/@item.MaDotDangKy"
+                                  style="display:inline;"
+                                  onsubmit="return confirm('Bạn có chắc muốn xóa đợt này không?');">
+                                <button type="submit" class="btn btn-danger btn-sm">
+                                    Xóa
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+</div>

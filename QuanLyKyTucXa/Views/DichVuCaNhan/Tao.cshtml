@@ -1,0 +1,122 @@
+﻿@{
+    ViewData["Title"] = "Đăng ký dịch vụ cá nhân";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <div>
+            <h2 class="text-white mb-1">Đăng ký dịch vụ cá nhân</h2>
+            <p class="text-secondary mb-0">
+                Chọn dịch vụ cá nhân bạn muốn đăng ký. Giá dịch vụ được tính theo tháng.
+            </p>
+        </div>
+
+        <a href="/DichVuCaNhan/Index" class="btn btn-secondary">
+            Quay lại
+        </a>
+    </div>
+
+    @if (TempData["Loi"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Loi"]
+        </div>
+    }
+
+    @if (TempData["ThanhCong"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["ThanhCong"]
+        </div>
+    }
+
+    <div class="row g-4">
+        <div class="col-lg-7">
+            <div class="card shadow-sm border-0">
+                <div class="card-header fw-bold">
+                    Chọn dịch vụ
+                </div>
+
+                <div class="card-body">
+                    <form method="post" asp-action="Tao">
+                        <div class="mb-3">
+                            <label class="form-label text-dark fw-bold">
+                                Dịch vụ cá nhân
+                            </label>
+
+                            <select name="maDichVu"
+                                    asp-items="ViewBag.MaDichVu"
+                                    class="form-select"
+                                    required>
+                                <option value="">-- Chọn dịch vụ --</option>
+                            </select>
+
+                            <small class="text-muted">
+                                Ví dụ: Giặt đồ - 50,000 đ / Tháng, Gửi xe - 70,000 đ / Tháng.
+                            </small>
+                        </div>
+
+                        <div class="alert alert-info">
+                            Sau khi gửi yêu cầu, quản lý sẽ duyệt dịch vụ.
+                            Nếu được duyệt, hệ thống sẽ tạo hóa đơn dịch vụ để bạn thanh toán.
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            Gửi yêu cầu đăng ký
+                        </button>
+
+                        <a href="/DichVuCaNhan/Index" class="btn btn-secondary">
+                            Quay lại
+                        </a>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-5">
+            <div class="service-list-card">
+                <h4>Bảng giá dịch vụ cá nhân</h4>
+
+                <div class="service-list-item">
+                    <div>
+                        <b>Giặt đồ</b>
+                        <span>Dịch vụ giặt đồ theo tháng.</span>
+                    </div>
+                    <strong>50,000 đ / Tháng</strong>
+                </div>
+
+                <div class="service-list-item">
+                    <div>
+                        <b>Gửi xe</b>
+                        <span>Dịch vụ gửi xe trong ký túc xá.</span>
+                    </div>
+                    <strong>70,000 đ / Tháng</strong>
+                </div>
+
+                <div class="service-list-item">
+                    <div>
+                        <b>Vệ sinh phòng</b>
+                        <span>Hỗ trợ vệ sinh phòng định kỳ.</span>
+                    </div>
+                    <strong>40,000 đ / Tháng</strong>
+                </div>
+
+                <div class="service-list-item">
+                    <div>
+                        <b>Thuê tủ đồ</b>
+                        <span>Dịch vụ thuê tủ cá nhân.</span>
+                    </div>
+                    <strong>30,000 đ / Tháng</strong>
+                </div>
+
+                <div class="service-list-item">
+                    <div>
+                        <b>Nước uống bình</b>
+                        <span>Dịch vụ nước uống theo tháng.</span>
+                    </div>
+                    <strong>25,000 đ / Tháng</strong>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

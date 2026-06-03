@@ -1,0 +1,65 @@
+﻿@model QuanLyKyTucXa.Models.ThietBiTrongPhong
+
+@{
+    ViewData["Title"] = "Sửa phân bổ thiết bị";
+}
+
+<div class="container mt-4">
+    <h2>Sửa phân bổ thiết bị</h2>
+
+    <div class="card mt-3">
+        <div class="card-header">
+            Thông tin phân bổ
+        </div>
+
+        <div class="card-body">
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="alert alert-danger">
+                    <div asp-validation-summary="All"></div>
+                </div>
+            }
+
+            <form method="post" asp-action="SuaPhanBo">
+                <input type="hidden" asp-for="MaThietBiTrongPhong" />
+
+                <div class="mb-3">
+                    <label class="form-label">Phòng</label>
+                    <select asp-for="MaPhong" asp-items="ViewBag.MaPhong" class="form-select">
+                        <option value="">-- Chọn phòng --</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Thiết bị</label>
+                    <select asp-for="MaThietBi" asp-items="ViewBag.MaThietBi" class="form-select">
+                        <option value="">-- Chọn thiết bị --</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Số lượng</label>
+                    <input asp-for="SoLuong" type="number" min="1" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Trạng thái</label>
+                    <select asp-for="TrangThai" class="form-select">
+                        <option value="Tốt">Tốt</option>
+                        <option value="Hư hỏng">Hư hỏng</option>
+                        <option value="Đang sửa">Đang sửa</option>
+                        <option value="Mất">Mất</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Cập nhật
+                </button>
+
+                <a href="/QuanLyThietBi/PhanBo" class="btn btn-secondary">
+                    Quay lại
+                </a>
+            </form>
+        </div>
+    </div>
+</div>

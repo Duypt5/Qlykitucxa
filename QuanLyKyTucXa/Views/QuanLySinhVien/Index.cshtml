@@ -1,0 +1,725 @@
+﻿@model List<QuanLyKyTucXa.Models.SinhVien>
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Quản lý sinh viên";
+
+    var danhSachTaiKhoan = ViewBag.TaiKhoan as List<TaiKhoan>;
+    var danhSachDangKy = ViewBag.DangKyNoiTru as List<DangKyNoiTru>;
+    var danhSachDot = ViewBag.DotDangKy as List<DotDangKy>;
+    var danhSachPhong = ViewBag.PhongO as List<PhongO>;
+    var danhSachHopDong = ViewBag.HopDongNoiTru as List<HopDongNoiTru>;
+    var danhSachHoaDon = ViewBag.HoaDon as List<HoaDon>;
+
+    int thang = ViewBag.Thang == null ? DateTime.Today.Month : Convert.ToInt32(ViewBag.Thang);
+    int nam = ViewBag.Nam == null ? DateTime.Today.Year : Convert.ToInt32(ViewBag.Nam);
+
+    int tongSinhVien = Model == null ? 0 : Model.Count;
+
+    var dangKyTrongThang = danhSachDangKy?
+        .Where(x => x.NgayTao.Month == thang && x.NgayTao.Year == nam)
+        .ToList() ?? new List<DangKyNoiTru>();
+
+    int tongDonDangKy = dangKyTrongThang.Count;
+    int soDaDuyet = dangKyTrongThang.Count(x => x.TrangThai == "Đã duyệt");
+    int soChoDuyet = dangKyTrongThang.Count(x => x.TrangThai == "Chờ duyệt");
+    int soTuChoi = dangKyTrongThang.Count(x => x.TrangThai == "Từ chối");
+
+    decimal tongHoaDonThang = danhSachHoaDon?
+        .Where(x =>
+            (x.Thang == thang || x.Thang == 0) &&
+            x.Nam == nam)
+        .Sum(x => x.TongTien) ?? 0;
+
+    decimal tongChuaThanhToan = danhSachHoaDon?
+        .Where(x =>
+            (x.Thang == thang || x.Thang == 0) &&
+            x.Nam == nam &&
+            x.TrangThai != "Đã thanh toán")
+        .Sum(x => x.TongTien) ?? 0;
+}
+
+<style>
+    .sv-page {
+        color: #e5e7eb;
+    }
+
+    .sv-hero {
+        position: relative;
+        overflow: hidden;
+        border-radius: 28px;
+        padding: 28px;
+        margin-bottom: 22px;
+        background: radial-gradient(circle at top left, rgba(59, 130, 246, 0.38), transparent 34%), radial-gradient(circle at top right, rgba(34, 211, 238, 0.28), transparent 32%), linear-gradient(135deg, rgba(15, 23, 42, 0.98), rgba(15, 23, 42, 0.82));
+        border: 1px solid rgba(148, 163, 184, 0.18);
+        box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
+    }
+
+    .sv-hero__badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 7px 12px;
+        border-radius: 999px;
+        background: rgba(59, 130, 246, 0.16);
+        color: #93c5fd;
+        font-weight: 800;
+        font-size: 13px;
+        letter-spacing: .04em;
+        margin-bottom: 14px;
+    }
+
+    .sv-hero h1 {
+        font-size: clamp(30px, 4vw, 46px);
+        font-weight: 950;
+        margin: 0;
+        color: #ffffff;
+        letter-spacing: -0.04em;
+    }
+
+    .sv-hero p {
+        color: #cbd5e1;
+        margin: 10px 0 0;
+        max-width: 760px;
+        font-size: 16px;
+    }
+
+    .sv-filter-card {
+        background: rgba(255, 255, 255, 0.98);
+        border: 0;
+        border-radius: 24px;
+        box-shadow: 0 18px 45px rgba(0, 0, 0, 0.22);
+        margin-bottom: 22px;
+    }
+
+        .sv-filter-card .card-body {
+            padding: 22px;
+        }
+
+    .sv-stat-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 16px;
+        margin-bottom: 22px;
+    }
+
+    .sv-stat {
+        border-radius: 24px;
+        padding: 20px;
+        background: rgba(255, 255, 255, 0.98);
+        border: 1px solid rgba(226, 232, 240, 0.9);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+        color: #0f172a;
+    }
+
+    .sv-stat__icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 16px;
+        display: grid;
+        place-items: center;
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+
+    .sv-stat--blue .sv-stat__icon {
+        background: #dbeafe;
+        color: #1d4ed8;
+    }
+
+    .sv-stat--green .sv-stat__icon {
+        background: #dcfce7;
+        color: #15803d;
+    }
+
+    .sv-stat--orange .sv-stat__icon {
+        background: #ffedd5;
+        color: #c2410c;
+    }
+
+    .sv-stat--red .sv-stat__icon {
+        background: #fee2e2;
+        color: #dc2626;
+    }
+
+    .sv-stat span {
+        display: block;
+        color: #64748b;
+        font-weight: 700;
+        font-size: 13px;
+    }
+
+    .sv-stat strong {
+        display: block;
+        color: #0f172a;
+        font-size: 30px;
+        line-height: 1;
+        margin-top: 8px;
+        font-weight: 950;
+    }
+
+    .sv-table-card {
+        overflow: hidden;
+        border-radius: 26px;
+        background: #ffffff;
+        box-shadow: 0 22px 55px rgba(0, 0, 0, 0.25);
+        border: 1px solid rgba(226, 232, 240, 0.9);
+    }
+
+    .sv-table-card__head {
+        padding: 20px 22px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: linear-gradient(135deg, #f8fafc, #eff6ff);
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+        .sv-table-card__head h3 {
+            color: #0f172a;
+            margin: 0;
+            font-size: 20px;
+            font-weight: 900;
+        }
+
+        .sv-table-card__head p {
+            color: #64748b;
+            margin: 4px 0 0;
+        }
+
+    .sv-table {
+        margin: 0;
+        color: #0f172a;
+    }
+
+        .sv-table thead th {
+            background: #f8fafc;
+            color: #334155;
+            font-weight: 900;
+            vertical-align: middle;
+            border-color: #e2e8f0;
+            white-space: nowrap;
+        }
+
+        .sv-table tbody td {
+            vertical-align: middle;
+            border-color: #e2e8f0;
+        }
+
+    .sv-student {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        min-width: 230px;
+    }
+
+    .sv-avatar {
+        width: 46px;
+        height: 46px;
+        border-radius: 16px;
+        display: grid;
+        place-items: center;
+        color: #ffffff;
+        font-weight: 950;
+        background: linear-gradient(135deg, #2563eb, #06b6d4);
+        box-shadow: 0 8px 18px rgba(37, 99, 235, 0.28);
+        flex: 0 0 auto;
+    }
+
+    .sv-student-name {
+        font-weight: 900;
+        color: #0f172a;
+    }
+
+    .sv-muted {
+        color: #64748b;
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .sv-pill {
+        display: inline-flex;
+        align-items: center;
+        padding: 7px 11px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 900;
+        white-space: nowrap;
+    }
+
+    .sv-pill--green {
+        background: #dcfce7;
+        color: #166534;
+    }
+
+    .sv-pill--yellow {
+        background: #fef3c7;
+        color: #92400e;
+    }
+
+    .sv-pill--red {
+        background: #fee2e2;
+        color: #991b1b;
+    }
+
+    .sv-pill--blue {
+        background: #dbeafe;
+        color: #1d4ed8;
+    }
+
+    .sv-pill--gray {
+        background: #e5e7eb;
+        color: #374151;
+    }
+
+    .sv-room-card {
+        min-width: 160px;
+    }
+
+    .sv-room-name {
+        display: inline-flex;
+        padding: 7px 12px;
+        border-radius: 999px;
+        background: #dbeafe;
+        color: #1d4ed8;
+        font-weight: 950;
+        margin-bottom: 8px;
+    }
+
+    .sv-money {
+        color: #dc2626;
+        font-weight: 950;
+        font-size: 17px;
+    }
+
+    .sv-empty {
+        padding: 34px;
+        color: #64748b;
+        text-align: center;
+        font-weight: 700;
+    }
+
+    .sv-action-btn {
+        border-radius: 999px;
+        font-weight: 900;
+        padding: 7px 14px;
+        white-space: nowrap;
+    }
+
+    @@media (max-width: 992px) {
+        .sv-stat-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    @@media (max-width: 576px) {
+        .sv-stat-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .sv-hero {
+            padding: 22px;
+        }
+    }
+</style>
+
+<div class="sv-page">
+    <div class="container-fluid px-4 py-4">
+        <div class="sv-hero">
+            <div class="d-flex justify-content-between align-items-start gap-3 flex-wrap">
+                <div>
+                    <div class="sv-hero__badge">
+                        👨‍🎓 QUẢN LÝ SINH VIÊN
+                    </div>
+
+                    <h1>Quản lý sinh viên</h1>
+
+                    <p>
+                        Theo dõi sinh viên đăng ký nội trú, phòng đăng ký, phòng đang ở,
+                        hóa đơn theo kỳ và trạng thái thanh toán.
+                    </p>
+                </div>
+
+                <a href="/QuanTri/Index" class="btn btn-light fw-bold rounded-pill px-4">
+                    Quay lại
+                </a>
+            </div>
+        </div>
+
+        @if (TempData["ThanhCong"] != null)
+        {
+            <div class="alert alert-success rounded-4 fw-bold">
+                @TempData["ThanhCong"]
+            </div>
+        }
+
+        @if (TempData["Loi"] != null)
+        {
+            <div class="alert alert-danger rounded-4 fw-bold">
+                @TempData["Loi"]
+            </div>
+        }
+
+        <div class="card sv-filter-card">
+            <div class="card-body">
+                <form method="get" action="/QuanLySinhVien/Index" class="row g-3 align-items-end">
+                    <div class="col-md-3">
+                        <label class="form-label text-dark fw-bold">Tháng</label>
+                        <select name="thang" class="form-select">
+                            @for (int i = 1; i <= 12; i++)
+                            {
+                                if (i == thang)
+                                {
+                                    <option value="@i" selected>Tháng @i</option>
+                                }
+                                else
+                                {
+                                    <option value="@i">Tháng @i</option>
+                                }
+                            }
+                        </select>
+                    </div>
+
+                    <div class="col-md-3">
+                        <label class="form-label text-dark fw-bold">Năm</label>
+                        <input type="number"
+                               name="nam"
+                               value="@nam"
+                               min="2000"
+                               max="2100"
+                               class="form-control" />
+                    </div>
+
+                    <div class="col-md-6 d-flex gap-2 flex-wrap">
+                        <button type="submit" class="btn btn-primary fw-bold px-4">
+                            Lọc theo tháng đăng ký
+                        </button>
+
+                        <a href="/QuanLySinhVien/Index?tatCa=true" class="btn btn-outline-dark fw-bold px-4">
+                            Xem toàn bộ sinh viên
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="sv-stat-grid">
+            <div class="sv-stat sv-stat--blue">
+                <div class="sv-stat__icon">👥</div>
+                <span>Sinh viên hiển thị</span>
+                <strong>@tongSinhVien</strong>
+            </div>
+
+            <div class="sv-stat sv-stat--green">
+                <div class="sv-stat__icon">📝</div>
+                <span>Tổng đơn đăng ký @thang/@nam</span>
+                <strong>@tongDonDangKy</strong>
+            </div>
+
+            <div class="sv-stat sv-stat--orange">
+                <div class="sv-stat__icon">✅</div>
+                <span>Đơn đã duyệt</span>
+                <strong>@soDaDuyet</strong>
+            </div>
+
+            <div class="sv-stat sv-stat--red">
+                <div class="sv-stat__icon">💳</div>
+                <span>Chưa thu trong kỳ</span>
+                <strong>@tongChuaThanhToan.ToString("N0") đ</strong>
+            </div>
+        </div>
+
+        <div class="sv-table-card">
+            <div class="sv-table-card__head">
+                <div>
+                    <h3>Danh sách sinh viên</h3>
+                    <p>
+                        Dữ liệu đang xem theo tháng @thang/@nam.
+                    </p>
+                </div>
+
+                <div class="text-end">
+                    <div class="sv-muted">Tổng hóa đơn kỳ này</div>
+                    <div class="sv-money">@tongHoaDonThang.ToString("N0") đ</div>
+                </div>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table sv-table table-hover align-middle">
+                    <thead>
+                        <tr>
+                            <th>Mã SV</th>
+                            <th>Thông tin sinh viên</th>
+                            <th>Lớp / Khoa</th>
+                            <th>Đăng ký nội trú</th>
+                            <th>Phòng đăng ký</th>
+                            <th>Phòng đang ở</th>
+                            <th>Hóa đơn kỳ @thang/@nam</th>
+                            <th>Thanh toán</th>
+                            <th>Thao tác</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        @if (Model == null || Model.Count == 0)
+                        {
+                            <tr>
+                                <td colspan="9">
+                                    <div class="sv-empty">
+                                        Không có sinh viên nào phù hợp với bộ lọc.
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                        else
+                        {
+                            foreach (var sinhVien in Model)
+                            {
+                                var taiKhoan = danhSachTaiKhoan?.FirstOrDefault(x => x.MaTaiKhoan == sinhVien.MaTaiKhoan);
+
+                                var dangKy = danhSachDangKy?
+                                .Where(x =>
+                                x.MaSinhVien == sinhVien.MaSinhVien &&
+                                x.NgayTao.Month == thang &&
+                                x.NgayTao.Year == nam)
+                                .OrderByDescending(x => x.NgayTao)
+                                .FirstOrDefault();
+
+                                if (dangKy == null)
+                                {
+                                    dangKy = danhSachDangKy?
+                                    .Where(x => x.MaSinhVien == sinhVien.MaSinhVien)
+                                    .OrderByDescending(x => x.NgayTao)
+                                    .FirstOrDefault();
+                                }
+
+                                var dot = dangKy == null
+                                ? null
+                                : danhSachDot?.FirstOrDefault(x => x.MaDotDangKy == dangKy.MaDotDangKy);
+
+                                var phongDangKy = dangKy == null
+                                ? null
+                                : danhSachPhong?.FirstOrDefault(x => x.MaPhong == dangKy.MaPhongMuonO);
+
+                                var hopDong = danhSachHopDong?
+                                .Where(x =>
+                                x.MaSinhVien == sinhVien.MaSinhVien &&
+                                x.TrangThai == "Đang hiệu lực")
+                                .OrderByDescending(x => x.NgayTao)
+                                .FirstOrDefault();
+
+                                var phongDangO = hopDong == null
+                                ? null
+                                : danhSachPhong?.FirstOrDefault(x => x.MaPhong == hopDong.MaPhong);
+
+                                var hoaDon = danhSachHoaDon?
+                                .Where(x =>
+                                x.MaSinhVien == sinhVien.MaSinhVien &&
+                                (x.Thang == thang || x.Thang == 0) &&
+                                x.Nam == nam)
+                                .OrderByDescending(x => x.NgayTao)
+                                .FirstOrDefault();
+
+                                var chuCai = string.IsNullOrWhiteSpace(taiKhoan?.HoTen)
+                                ? "SV"
+                                : taiKhoan.HoTen.Trim().Substring(0, 1).ToUpper();
+
+                                <tr>
+                                    <td>
+                                        <b>@sinhVien.MaSoSinhVien</b>
+                                    </td>
+
+                                    <td>
+                                        <div class="sv-student">
+                                            <div class="sv-avatar">@chuCai</div>
+
+                                            <div>
+                                                <div class="sv-student-name">
+                                                    @(taiKhoan == null ? "Chưa có tên" : taiKhoan.HoTen)
+                                                </div>
+
+                                                <div class="sv-muted">
+                                                    Email: @(taiKhoan == null ? "" : taiKhoan.Email)
+                                                </div>
+
+                                                <div class="sv-muted">
+                                                    SĐT: @(taiKhoan == null ? "" : taiKhoan.SoDienThoai)
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </td>
+
+                                    <td>
+                                        <div><b>Lớp:</b> @sinhVien.Lop</div>
+                                        <div><b>Khoa:</b> @sinhVien.Khoa</div>
+                                        <div><b>Giới tính:</b> @sinhVien.GioiTinh</div>
+                                    </td>
+
+                                    <td>
+                                        @if (dangKy == null)
+                                        {
+                                            <span class="sv-pill sv-pill--gray">Chưa đăng ký</span>
+                                        }
+                                        else
+                                        {
+                                            if (dangKy.TrangThai == "Đã duyệt")
+                                            {
+                                                <span class="sv-pill sv-pill--green">Đã duyệt</span>
+                                            }
+                                            else if (dangKy.TrangThai == "Chờ duyệt")
+                                            {
+                                                <span class="sv-pill sv-pill--yellow">Chờ duyệt</span>
+                                            }
+                                            else if (dangKy.TrangThai == "Từ chối")
+                                            {
+                                                <span class="sv-pill sv-pill--red">Từ chối</span>
+                                            }
+                                            else
+                                            {
+                                                <span class="sv-pill sv-pill--gray">@dangKy.TrangThai</span>
+                                            }
+
+                                            <div class="sv-muted mt-2">
+                                                Đợt: @(dot == null ? "" : dot.TieuDe)
+                                            </div>
+
+                                            <div class="sv-muted">
+                                                Ngày gửi: @dangKy.NgayTao.ToString("dd/MM/yyyy HH:mm")
+                                            </div>
+
+                                            @if (!string.IsNullOrWhiteSpace(dangKy.GhiChuQuanLy))
+                                            {
+                                                <div class="sv-muted">
+                                                    Ghi chú: @dangKy.GhiChuQuanLy
+                                                </div>
+                                            }
+                                        }
+                                    </td>
+
+                                    <td>
+                                        @if (phongDangKy == null)
+                                        {
+                                            <span class="text-muted">Không có</span>
+                                        }
+                                        else
+                                        {
+                                            <div class="sv-room-card">
+                                                <div class="sv-room-name">@phongDangKy.TenPhong</div>
+                                                <div class="sv-muted">@phongDangKy.LoaiPhong</div>
+                                                <div class="sv-muted">
+                                                    Giá: @phongDangKy.GiaPhongThang.ToString("N0") đ / năm
+                                                </div>
+                                            </div>
+                                        }
+                                    </td>
+
+                                    <td>
+                                        @if (phongDangO == null)
+                                        {
+                                            <span class="sv-pill sv-pill--gray">Chưa có phòng</span>
+                                        }
+                                        else
+                                        {
+                                            <div class="sv-room-card">
+                                                <div class="sv-room-name">@phongDangO.TenPhong</div>
+                                                <div class="sv-muted">
+                                                    Hợp đồng đến:
+                                                    @(hopDong == null ? "" : hopDong.NgayKetThuc.ToString("dd/MM/yyyy"))
+                                                </div>
+                                            </div>
+                                        }
+                                    </td>
+
+                                    <td>
+                                        @if (hoaDon == null)
+                                        {
+                                            <span class="text-muted">Chưa có hóa đơn</span>
+                                        }
+                                        else
+                                        {
+                                            <div class="sv-money">
+                                                @hoaDon.TongTien.ToString("N0") đ
+                                            </div>
+
+                                            <div class="sv-muted">
+                                                Kỳ:
+                                                @if (hoaDon.Thang == 0)
+                                                {
+                                                    <span>Cả năm @hoaDon.Nam</span>
+                                                }
+                                                else
+                                                {
+                                                    <span>@hoaDon.Thang/@hoaDon.Nam</span>
+                                                }
+                                            </div>
+
+                                            <div class="sv-muted">
+                                                Tiền phòng: @hoaDon.TienPhong.ToString("N0") đ
+                                            </div>
+
+                                            <div class="sv-muted">
+                                                Dịch vụ: @hoaDon.TienDichVu.ToString("N0") đ
+                                            </div>
+
+                                            <div class="sv-muted">
+                                                Tiền phạt: @hoaDon.TienPhat.ToString("N0") đ
+                                            </div>
+                                        }
+                                    </td>
+
+                                    <td>
+                                        @if (hoaDon == null)
+                                        {
+                                            <span class="sv-pill sv-pill--gray">Chưa có</span>
+                                        }
+                                        else
+                                        {
+                                            if (hoaDon.TrangThai == "Đã thanh toán")
+                                            {
+                                                <span class="sv-pill sv-pill--green">Đã thanh toán</span>
+                                            }
+                                            else if (hoaDon.TrangThai == "Chưa thanh toán")
+                                            {
+                                                <span class="sv-pill sv-pill--yellow">Chưa thanh toán</span>
+                                            }
+                                            else if (hoaDon.TrangThai == "Chờ xác nhận")
+                                            {
+                                                <span class="sv-pill sv-pill--blue">Chờ xác nhận</span>
+                                            }
+                                            else if (hoaDon.TrangThai == "Chờ thu tiền mặt")
+                                            {
+                                                <span class="sv-pill sv-pill--blue">Chờ thu tiền mặt</span>
+                                            }
+                                            else if (hoaDon.TrangThai == "Chờ gửi")
+                                            {
+                                                <span class="sv-pill sv-pill--gray">Chờ gửi</span>
+                                            }
+                                            else
+                                            {
+                                                <span class="sv-pill sv-pill--gray">@hoaDon.TrangThai</span>
+                                            }
+
+                                            <div class="mt-2">
+                                                <a href="/QuanLyHoaDon/ChiTiet/@hoaDon.MaHoaDon"
+                                                   class="btn btn-outline-primary btn-sm rounded-pill fw-bold">
+                                                    Chi tiết
+                                                </a>
+                                            </div>
+                                        }
+                                    </td>
+
+                                    <td>
+                                        <a href="/QuanLySinhVien/Sua/@sinhVien.MaSinhVien"
+                                           class="btn btn-warning btn-sm sv-action-btn">
+                                            Sửa
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

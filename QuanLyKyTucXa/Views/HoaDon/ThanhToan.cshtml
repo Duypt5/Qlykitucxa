@@ -1,0 +1,161 @@
+﻿@model QuanLyKyTucXa.Models.HoaDon
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Thanh toán hóa đơn";
+
+    var phong = ViewBag.Phong as PhongO;
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="text-white">Thanh toán hóa đơn</h2>
+
+        <a href="/HoaDon/Index" class="btn btn-secondary">
+            Quay lại
+        </a>
+    </div>
+
+    @if (TempData["Loi"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Loi"]
+        </div>
+    }
+
+    <div class="row g-4">
+        <div class="col-lg-7">
+            <div class="card shadow-sm border-0">
+                <div class="card-header">
+                    Thông tin hóa đơn
+                </div>
+
+                <div class="card-body">
+                    <p>
+                        <b>Mã hóa đơn:</b> @Model.MaHoaDon
+                    </p>
+
+                    <p>
+                        <b>Phòng:</b> @(phong == null ? "" : phong.TenPhong)
+                    </p>
+
+                    <p>
+                        <b>Tháng/Năm:</b> @Model.Thang/@Model.Nam
+                    </p>
+
+                    <p>
+                        <b>Tiền phòng:</b> @Model.TienPhong.ToString("N0") đ
+                    </p>
+
+                    <p>
+                        <b>Tiền dịch vụ:</b> @Model.TienDichVu.ToString("N0") đ
+                    </p>
+
+                    <p>
+                        <b>Tiền phạt:</b> @Model.TienPhat.ToString("N0") đ
+                    </p>
+
+                    <hr />
+
+                    <h4>
+                        Tổng tiền:
+                        <span class="text-danger">
+                            @Model.TongTien.ToString("N0") đ
+                        </span>
+                    </h4>
+                </div>
+            </div>
+
+            <div class="card shadow-sm border-0 mt-4">
+                <div class="card-header">
+                    Gửi thông tin thanh toán
+                </div>
+
+                <div class="card-body">
+                    <form method="post"
+                          action="/HoaDon/ThanhToan"
+                          enctype="multipart/form-data">
+
+                        <input type="hidden" name="maHoaDon" value="@Model.MaHoaDon" />
+
+                        <div class="mb-3">
+                            <label class="form-label text-dark">Hình thức thanh toán</label>
+
+                            <select name="hinhThucThanhToan"
+                                    class="form-select"
+                                    required>
+                                <option value="">-- Chọn hình thức thanh toán --</option>
+                                <option value="Chuyển khoản">Chuyển khoản</option>
+                                <option value="Tiền mặt">Tiền mặt</option>
+                            </select>
+
+                            <small class="text-muted">
+                                Nếu chọn chuyển khoản, bạn cần upload ảnh minh chứng.
+                            </small>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label text-dark">Ảnh minh chứng chuyển khoản</label>
+
+                            <input type="file"
+                                   name="fileMinhChung"
+                                   class="form-control"
+                                   accept=".jpg,.jpeg,.png,.webp" />
+
+                            <small class="text-muted">
+                                Chỉ cần upload nếu bạn chọn chuyển khoản. Tối đa 5MB.
+                            </small>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label text-dark">Ghi chú</label>
+
+                            <textarea name="ghiChu"
+                                      class="form-control"
+                                      rows="3"
+                                      placeholder="Ví dụ: Đã chuyển khoản qua BIDV"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-success">
+                            Gửi thanh toán
+                        </button>
+
+                        <a href="/HoaDon/Index" class="btn btn-secondary">
+                            Hủy
+                        </a>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-5">
+            <div class="card shadow-sm border-0">
+                <div class="card-header">
+                    Thông tin chuyển khoản
+                </div>
+
+                <div class="card-body text-center">
+                    <div class="alert alert-info text-start">
+                        <b>Chủ tài khoản:</b> PHAM TRUONG DUY
+                        <br />
+                        <b>Số tài khoản:</b> 5801743078
+                        <br />
+                        <b>Ngân hàng:</b> BIDV
+                        <br />
+                        <b>Nội dung:</b> HD@Model.MaHoaDon
+                    </div>
+
+                    <img src="/images/thanh-toan/qr-bidv.jpg"
+                         alt="QR thanh toán"
+                         style="max-width: 280px; width: 100%; border-radius: 16px; border: 1px solid #e5e7eb;" />
+
+                    <p class="text-muted mt-3 mb-0">
+                        Nếu chưa có ảnh QR, hãy lưu ảnh QR của bạn vào:
+                        <br />
+                        <b>wwwroot/images/thanh-toan/qr-bidv.jpg</b>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

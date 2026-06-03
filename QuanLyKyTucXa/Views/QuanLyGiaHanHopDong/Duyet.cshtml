@@ -1,0 +1,97 @@
+﻿@model QuanLyKyTucXa.Models.GiaHanHopDong
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Duyệt gia hạn hợp đồng";
+
+    var danhSachSinhVien = ViewBag.SinhVien as List<SinhVien>;
+    var danhSachTaiKhoan = ViewBag.TaiKhoan as List<TaiKhoan>;
+    var danhSachHopDong = ViewBag.HopDong as List<HopDongNoiTru>;
+    var danhSachPhong = ViewBag.PhongO as List<PhongO>;
+
+    var sinhVien = danhSachSinhVien?.FirstOrDefault(x => x.MaSinhVien == Model.MaSinhVien);
+    var taiKhoan = danhSachTaiKhoan?.FirstOrDefault(x => x.MaTaiKhoan == sinhVien?.MaTaiKhoan);
+    var hopDong = danhSachHopDong?.FirstOrDefault(x => x.MaHopDong == Model.MaHopDong);
+    var phong = danhSachPhong?.FirstOrDefault(x => x.MaPhong == hopDong?.MaPhong);
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="text-white">Duyệt gia hạn hợp đồng</h2>
+
+        <a href="/QuanLyGiaHanHopDong/Index" class="btn btn-secondary">
+            Quay lại
+        </a>
+    </div>
+
+    <div class="card shadow-sm border-0 mb-4">
+        <div class="card-header">
+            Thông tin yêu cầu gia hạn
+        </div>
+
+        <div class="card-body">
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <div class="info-box-light">
+                        <span>Sinh viên</span>
+                        <strong>@(taiKhoan == null ? "" : taiKhoan.HoTen)</strong>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="info-box-light">
+                        <span>Mã sinh viên</span>
+                        <strong>@(sinhVien == null ? "" : sinhVien.MaSoSinhVien)</strong>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="info-box-light">
+                        <span>Phòng</span>
+                        <strong>@(phong == null ? "" : phong.TenPhong)</strong>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="info-box-light">
+                        <span>Lý do</span>
+                        <strong>@Model.LyDo</strong>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="info-box-light">
+                        <span>Ngày kết thúc hiện tại</span>
+                        <strong>@(hopDong == null ? "" : hopDong.NgayKetThuc.ToString("dd/MM/yyyy"))</strong>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="info-box-light">
+                        <span>Ngày kết thúc mới</span>
+                        <strong>@Model.NgayKetThucMoi.ToString("dd/MM/yyyy")</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <form method="post" asp-action="Duyet">
+        <input type="hidden" name="maGiaHan" value="@Model.MaGiaHan" />
+
+        <div class="mb-3">
+            <label class="form-label">Ghi chú quản lý</label>
+            <textarea name="ghiChuQuanLy"
+                      class="form-control"
+                      rows="4">Duyệt gia hạn hợp đồng</textarea>
+        </div>
+
+        <button type="submit" class="btn btn-success">
+            Xác nhận duyệt
+        </button>
+
+        <a href="/QuanLyGiaHanHopDong/Index" class="btn btn-secondary">
+            Quay lại
+        </a>
+    </form>
+</div>

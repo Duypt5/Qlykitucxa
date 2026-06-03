@@ -1,0 +1,151 @@
+﻿@model List<QuanLyKyTucXa.Models.DangKyDichVuCaNhan>
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Quản lý dịch vụ cá nhân";
+
+    var danhSachSinhVien = ViewBag.SinhVien as List<SinhVien>;
+    var danhSachTaiKhoan = ViewBag.TaiKhoan as List<TaiKhoan>;
+    var danhSachDichVu = ViewBag.DichVu as List<DichVu>;
+    var danhSachChiTiet = ViewBag.ChiTietHoaDon as List<ChiTietHoaDon>;
+    var danhSachHoaDon = ViewBag.HoaDon as List<HoaDon>;
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="text-white">Quản lý đăng ký dịch vụ cá nhân</h2>
+
+        <div>
+            <a href="/QuanTri/Index" class="btn btn-secondary">Quay lại</a>
+            <a href="/QuanLyDichVuCaNhan/Index" class="btn btn-outline-primary">Tất cả</a>
+            <a href="/QuanLyDichVuCaNhan/ChoDuyet" class="btn btn-warning">Chờ duyệt</a>
+        </div>
+    </div>
+
+    @if (TempData["ThanhCong"] != null)
+    {
+        <div class="alert alert-success">@TempData["ThanhCong"]</div>
+    }
+
+    @if (TempData["Loi"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Loi"]</div>
+    }
+
+    <div class="alert alert-info">
+        Luồng đúng: Duyệt dịch vụ → Tạo hóa đơn dịch vụ → vào Quản lý hóa đơn bấm Gửi HĐ → sinh viên thấy và thanh toán.
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped align-middle">
+            <thead>
+                <tr>
+                    <th>Mã đăng ký</th>
+                    <th>Sinh viên</th>
+                    <th>Mã SV</th>
+                    <th>Dịch vụ</th>
+                    <th>Đơn giá</th>
+                    <th>Ngày đăng ký</th>
+                    <th>Trạng thái</th>
+                    <th>Hóa đơn</th>
+                    <th style="width: 260px;">Thao tác</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @if (Model == null || Model.Count == 0)
+                {
+                    <tr>
+                        <td colspan="9" class="text-center">Không có đăng ký dịch vụ nào.</td>
+                    </tr>
+                }
+                else
+                {
+                    foreach (var item in Model)
+                    {
+                        var sinhVien = danhSachSinhVien?.FirstOrDefault(x => x.MaSinhVien == item.MaSinhVien);
+                        var taiKhoan = danhSachTaiKhoan?.FirstOrDefault(x => x.MaTaiKhoan == sinhVien?.MaTaiKhoan);
+                        var dichVu = danhSachDichVu?.FirstOrDefault(x => x.MaDichVu == item.MaDichVu);
+                        var chiTiet = danhSachChiTiet?.FirstOrDefault(x => x.NoiDung.Contains("DV" + item.MaDangKyDichVu));
+                        var hoaDon = chiTiet == null ? null : danhSachHoaDon?.FirstOrDefault(x => x.MaHoaDon == chiTiet.MaHoaDon);
+
+                        <tr>
+                            <td>@item.MaDangKyDichVu</td>
+                            <td>@(taiKhoan == null ? "" : taiKhoan.HoTen)</td>
+                            <td>@(sinhVien == null ? "" : sinhVien.MaSoSinhVien)</td>
+                            <td>@(dichVu == null ? "" : dichVu.TenDichVu)</td>
+                            <td>@(dichVu == null ? "" : dichVu.DonGia.ToString("N0") + " đ / " + dichVu.DonViTinh)</td>
+                            <td>@item.NgayDangKy.ToString("dd/MM/yyyy")</td>
+
+                            <td>
+                                @if (item.TrangThai == "Chờ duyệt")
+                                {
+                                    <span class="badge bg-warning text-dark">Chờ duyệt</span>
+                                }
+                                else if (item.TrangThai == "Đã duyệt")
+                                {
+                                    <span class="badge bg-info text-dark">Đã duyệt</span>
+                                }
+                                else if (item.TrangThai == "Đang sử dụng")
+                                {
+                                    <span class="badge bg-success">Đang sử dụng</span>
+                                }
+                                else if (item.TrangThai == "Từ chối")
+                                {
+                                    <span class="badge bg-danger">Từ chối</span>
+                                }
+                                else if (item.TrangThai == "Đã hủy")
+                                {
+                                    <span class="badge bg-secondary">Đã hủy</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-secondary">@item.TrangThai</span>
+                                }
+                            </td>
+
+                            <td>
+                                @if (hoaDon == null)
+                                {
+                                    <span class="text-muted">Chưa có</span>
+                                }
+                                else
+                                {
+                                    <a href="/QuanLyHoaDon/ChiTiet/@hoaDon.MaHoaDon" class="btn btn-outline-primary btn-sm mb-1">HĐ #@hoaDon.MaHoaDon</a>
+                                    <br />
+                                    <span class="badge bg-secondary">@hoaDon.TrangThai</span>
+                                }
+                            </td>
+
+                            <td>
+                                @if (item.TrangThai == "Chờ duyệt")
+                                {
+                                    <form method="post" action="/QuanLyDichVuCaNhan/Duyet/@item.MaDangKyDichVu" style="display:inline;">
+                                        <button type="submit" class="btn btn-success btn-sm mb-1">Duyệt</button>
+                                    </form>
+
+                                    <form method="post" action="/QuanLyDichVuCaNhan/TuChoi/@item.MaDangKyDichVu" style="display:inline;">
+                                        <button type="submit" class="btn btn-danger btn-sm mb-1">Từ chối</button>
+                                    </form>
+                                }
+                                else if (item.TrangThai == "Đã duyệt" && hoaDon == null)
+                                {
+                                    <form method="post" action="/QuanLyDichVuCaNhan/TaoHoaDonDichVu/@item.MaDangKyDichVu" style="display:inline;">
+                                        <button type="submit" class="btn btn-primary btn-sm mb-1"
+                                                onclick="return confirm('Tạo hóa đơn dịch vụ cho đăng ký này?');">
+                                            Tạo hóa đơn
+                                        </button>
+                                    </form>
+                                }
+                                else
+                                {
+                                    <span class="text-muted">Đã xử lý</span>
+                                }
+                            </td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

@@ -1,0 +1,106 @@
+﻿@model List<QuanLyKyTucXa.Models.KhaiBaoHuHong>
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Khai báo hư hỏng";
+
+    var danhSachPhong = ViewBag.PhongO as List<PhongO>;
+    var danhSachThietBi = ViewBag.ThietBi as List<ThietBi>;
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Lịch sử khai báo hư hỏng</h2>
+
+        <div>
+            <a href="/SinhVien/Index" class="btn btn-secondary">Quay lại</a>
+            <a href="/KhaiBaoHuHong/Tao" class="btn btn-primary">Khai báo hư hỏng</a>
+        </div>
+    </div>
+
+    @if (TempData["ThanhCong"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["ThanhCong"]
+        </div>
+    }
+
+    @if (TempData["Loi"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Loi"]
+        </div>
+    }
+
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Mã khai báo</th>
+                <th>Phòng</th>
+                <th>Thiết bị</th>
+                <th>Tiêu đề</th>
+                <th>Nội dung</th>
+                <th>Trạng thái</th>
+                <th>Ghi chú quản lý</th>
+                <th>Ngày tạo</th>
+                <th>Ngày xử lý</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @if (Model.Count == 0)
+            {
+                <tr>
+                    <td colspan="9" class="text-center">
+                        Bạn chưa có khai báo hư hỏng nào.
+                    </td>
+                </tr>
+            }
+            else
+            {
+                foreach (var item in Model)
+                {
+                    var phong = danhSachPhong?.FirstOrDefault(x => x.MaPhong == item.MaPhong);
+                    var thietBi = danhSachThietBi?.FirstOrDefault(x => x.MaThietBi == item.MaThietBi);
+
+                    <tr>
+                        <td>@item.MaKhaiBao</td>
+                        <td>@(phong == null ? "" : phong.TenPhong)</td>
+                        <td>@(thietBi == null ? "Khác" : thietBi.TenThietBi)</td>
+                        <td>@item.TieuDe</td>
+                        <td>@item.NoiDung</td>
+
+                        <td>
+                            @if (item.TrangThai == "Chờ xử lý")
+                            {
+                                <span class="badge bg-warning text-dark">Chờ xử lý</span>
+                            }
+                            else if (item.TrangThai == "Đang xử lý")
+                            {
+                                <span class="badge bg-primary">Đang xử lý</span>
+                            }
+                            else if (item.TrangThai == "Đã xử lý")
+                            {
+                                <span class="badge bg-success">Đã xử lý</span>
+                            }
+                            else if (item.TrangThai == "Từ chối")
+                            {
+                                <span class="badge bg-danger">Từ chối</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary">@item.TrangThai</span>
+                            }
+                        </td>
+
+                        <td>@item.GhiChuQuanLy</td>
+                        <td>@item.NgayTao.ToString("dd/MM/yyyy HH:mm")</td>
+                        <td>
+                            @(item.NgayXuLy == null ? "" : item.NgayXuLy.Value.ToString("dd/MM/yyyy HH:mm"))
+                        </td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,70 @@
+﻿@model QuanLyKyTucXa.Models.KhaiBaoHuHong
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Xử lý khai báo hư hỏng";
+
+    var danhSachSinhVien = ViewBag.SinhVien as List<SinhVien>;
+    var danhSachTaiKhoan = ViewBag.TaiKhoan as List<TaiKhoan>;
+    var danhSachPhong = ViewBag.PhongO as List<PhongO>;
+    var danhSachThietBi = ViewBag.ThietBi as List<ThietBi>;
+
+    var sinhVien = danhSachSinhVien?.FirstOrDefault(x => x.MaSinhVien == Model.MaSinhVien);
+    var taiKhoan = danhSachTaiKhoan?.FirstOrDefault(x => x.MaTaiKhoan == sinhVien?.MaTaiKhoan);
+    var phong = danhSachPhong?.FirstOrDefault(x => x.MaPhong == Model.MaPhong);
+    var thietBi = danhSachThietBi?.FirstOrDefault(x => x.MaThietBi == Model.MaThietBi);
+}
+
+<div class="container mt-4">
+    <h2>Xử lý khai báo hư hỏng</h2>
+
+    @if (TempData["Loi"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Loi"]
+        </div>
+    }
+
+    <div class="card mt-3">
+        <div class="card-header">
+            Thông tin khai báo
+        </div>
+
+        <div class="card-body">
+            <p><b>Sinh viên:</b> @(taiKhoan == null ? "" : taiKhoan.HoTen)</p>
+            <p><b>Mã sinh viên:</b> @(sinhVien == null ? "" : sinhVien.MaSoSinhVien)</p>
+            <p><b>Phòng:</b> @(phong == null ? "" : phong.TenPhong)</p>
+            <p><b>Thiết bị:</b> @(thietBi == null ? "Khác" : thietBi.TenThietBi)</p>
+            <p><b>Tiêu đề:</b> @Model.TieuDe</p>
+            <p><b>Nội dung:</b> @Model.NoiDung</p>
+            <p><b>Trạng thái hiện tại:</b> @Model.TrangThai</p>
+        </div>
+    </div>
+
+    <form method="post" asp-action="XuLy" class="mt-3">
+        <input type="hidden" name="maKhaiBao" value="@Model.MaKhaiBao" />
+
+        <div class="mb-3">
+            <label class="form-label">Trạng thái xử lý</label>
+            <select name="trangThai" class="form-select">
+                <option value="Chờ xử lý">Chờ xử lý</option>
+                <option value="Đang xử lý">Đang xử lý</option>
+                <option value="Đã xử lý">Đã xử lý</option>
+                <option value="Từ chối">Từ chối</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Ghi chú quản lý</label>
+            <textarea name="ghiChuQuanLy" class="form-control" rows="4">Đã tiếp nhận khai báo</textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            Cập nhật xử lý
+        </button>
+
+        <a href="/QuanLyKhaiBaoHuHong/Index" class="btn btn-secondary">
+            Quay lại
+        </a>
+    </form>
+</div>

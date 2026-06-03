@@ -1,0 +1,72 @@
+﻿@model QuanLyKyTucXa.Models.YeuCauChuyenPhong
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Duyệt chuyển phòng";
+
+    var danhSachSinhVien = ViewBag.SinhVien as List<SinhVien>;
+    var danhSachTaiKhoan = ViewBag.TaiKhoan as List<TaiKhoan>;
+    var danhSachPhong = ViewBag.PhongO as List<PhongO>;
+
+    var sinhVien = danhSachSinhVien?.FirstOrDefault(x => x.MaSinhVien == Model.MaSinhVien);
+    var taiKhoan = danhSachTaiKhoan?.FirstOrDefault(x => x.MaTaiKhoan == sinhVien?.MaTaiKhoan);
+    var phongCu = danhSachPhong?.FirstOrDefault(x => x.MaPhong == Model.MaPhongHienTai);
+    var phongMoi = danhSachPhong?.FirstOrDefault(x => x.MaPhong == Model.MaPhongMuonChuyen);
+}
+
+<div class="container mt-4">
+    <h2>Duyệt yêu cầu chuyển phòng</h2>
+
+    <div class="alert alert-info">
+        Chỉ được duyệt nếu phòng mới có cùng giá phòng năm.
+        Khi duyệt, hệ thống sẽ cập nhật phòng trong hợp đồng hiện tại và giữ nguyên ngày bắt đầu, ngày kết thúc hợp đồng.
+    </div>
+
+    <div class="card mb-3">
+        <div class="card-header">
+            Thông tin yêu cầu
+        </div>
+
+        <div class="card-body">
+            <p><b>Sinh viên:</b> @(taiKhoan == null ? "" : taiKhoan.HoTen)</p>
+            <p><b>Mã SV:</b> @(sinhVien == null ? "" : sinhVien.MaSoSinhVien)</p>
+            <p><b>Phòng hiện tại:</b> @(phongCu == null ? "" : phongCu.TenPhong)</p>
+            <p><b>Giá phòng hiện tại:</b> @(phongCu == null ? "" : phongCu.GiaPhongThang.ToString("N0") + " đ/năm")</p>
+            <p><b>Phòng muốn chuyển:</b> @(phongMoi == null ? "" : phongMoi.TenPhong)</p>
+            <p><b>Giá phòng muốn chuyển:</b> @(phongMoi == null ? "" : phongMoi.GiaPhongThang.ToString("N0") + " đ/năm")</p>
+
+            @if (phongCu != null && phongMoi != null)
+            {
+                if (phongCu.GiaPhongThang == phongMoi.GiaPhongThang)
+                {
+                    <p><span class="badge bg-success">Hai phòng cùng giá</span></p>
+                }
+                else
+                {
+                    <p><span class="badge bg-danger">Hai phòng khác giá - không nên duyệt</span></p>
+                }
+            }
+
+            <p><b>Lý do:</b> @Model.LyDo</p>
+        </div>
+    </div>
+
+    <form method="post" asp-action="Duyet">
+        @Html.AntiForgeryToken()
+
+        <input type="hidden" name="id" value="@Model.MaYeuCau" />
+
+        <div class="mb-3">
+            <label class="form-label">Ghi chú quản lý</label>
+            <textarea name="ghiChuQuanLy" class="form-control" rows="4">Đã duyệt chuyển phòng. Hợp đồng hiện tại được cập nhật sang phòng mới và giữ nguyên thời hạn.</textarea>
+        </div>
+
+        <button type="submit" class="btn btn-success">
+            Xác nhận duyệt
+        </button>
+
+        <a href="/QuanLyChuyenPhong/Index" class="btn btn-secondary">
+            Quay lại
+        </a>
+    </form>
+</div>

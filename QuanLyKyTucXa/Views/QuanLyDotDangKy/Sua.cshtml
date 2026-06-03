@@ -1,0 +1,69 @@
+﻿@model QuanLyKyTucXa.Models.DotDangKy
+
+@{
+    ViewData["Title"] = "Sửa đợt đăng ký";
+}
+
+<div class="container mt-4">
+    <h2>Sửa đợt đăng ký / gia hạn</h2>
+
+    <div class="card mt-3">
+        <div class="card-header">
+            Thông tin đợt đăng ký
+        </div>
+
+        <div class="card-body">
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="alert alert-danger">
+                    <div asp-validation-summary="All"></div>
+                </div>
+            }
+
+            <form method="post" asp-action="Sua">
+                <input type="hidden" asp-for="MaDotDangKy" />
+
+                <div class="mb-3">
+                    <label class="form-label">Tiêu đề</label>
+                    <input asp-for="TieuDe" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Loại đợt</label>
+                    <select asp-for="LoaiDot" class="form-select">
+                        <option value="Đăng ký mới">Đăng ký mới</option>
+                        <option value="Gia hạn">Gia hạn</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Ngày bắt đầu</label>
+                    <input asp-for="NgayBatDau" type="date" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Ngày kết thúc</label>
+                    <input asp-for="NgayKetThuc" type="date" class="form-control" />
+                </div>
+
+                <div class="form-check mb-3">
+                    <input asp-for="DangMo" class="form-check-input" />
+                    <label class="form-check-label">Đang mở</label>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Mô tả</label>
+                    <textarea asp-for="MoTa" class="form-control" rows="3"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Cập nhật
+                </button>
+
+                <a href="/QuanLyDotDangKy/Index" class="btn btn-secondary">
+                    Quay lại
+                </a>
+            </form>
+        </div>
+    </div>
+</div>

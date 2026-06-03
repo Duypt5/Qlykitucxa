@@ -1,0 +1,197 @@
+﻿@model List<QuanLyKyTucXa.Models.PhongO>
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Quản lý phòng";
+
+    var danhSachKhuNha = ViewBag.KhuNha as List<KhuNha>;
+    var tuKhoa = ViewBag.TuKhoa as string ?? "";
+}
+
+<div class="container-fluid px-4 mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+        <h2 class="mb-0">Quản lý phòng ký túc xá</h2>
+
+        <div>
+            <a href="/QuanTri/Index" class="btn btn-secondary rounded-pill fw-bold px-4">
+                Quay lại
+            </a>
+
+            <a href="/QuanLyPhong/Tao" class="btn btn-primary rounded-pill fw-bold px-4">
+                Thêm phòng
+            </a>
+        </div>
+    </div>
+
+    @if (TempData["ThanhCong"] != null)
+    {
+        <div class="alert alert-success rounded-4 fw-bold">
+            @TempData["ThanhCong"]
+        </div>
+    }
+
+    @if (TempData["Loi"] != null)
+    {
+        <div class="alert alert-danger rounded-4 fw-bold">
+            @TempData["Loi"]
+        </div>
+    }
+
+    <div class="card border-0 shadow-sm rounded-4 mb-3">
+        <div class="card-body">
+            <form method="get" action="/QuanLyPhong/Index" class="row g-3 align-items-end">
+                <div class="col-md-5">
+                    <label class="form-label fw-bold">Tìm kiếm phòng</label>
+                    <input type="text"
+                           name="tuKhoa"
+                           value="@tuKhoa"
+                           class="form-control"
+                           placeholder="Nhập tên phòng, ví dụ: A101, B103, 4102..." />
+                </div>
+
+                <div class="col-md-7 d-flex gap-2 flex-wrap">
+                    <button type="submit" class="btn btn-primary fw-bold px-4 rounded-pill">
+                        Tìm kiếm
+                    </button>
+
+                    <a href="/QuanLyPhong/Index" class="btn btn-outline-secondary fw-bold px-4 rounded-pill">
+                        Xóa lọc
+                    </a>
+
+                    @if (!string.IsNullOrWhiteSpace(tuKhoa))
+                    {
+                        <span class="badge bg-info text-dark align-self-center px-3 py-2 rounded-pill">
+                            Đang tìm: @tuKhoa
+                        </span>
+                    }
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="alert alert-info rounded-4">
+        <b>Quy ước:</b> Giá phòng đang hiển thị theo <b>năm</b>. Có thể tìm kiếm theo tên phòng hoặc loại phòng.
+    </div>
+
+    <div class="card border-0 shadow rounded-4 overflow-hidden">
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped align-middle mb-0">
+                <thead>
+                    <tr>
+                        <th>Mã phòng</th>
+                        <th>Khu nhà</th>
+                        <th>Tên phòng</th>
+                        <th>Loại phòng</th>
+                        <th>Số lượng</th>
+                        <th>Còn trống</th>
+                        <th>Giá năm</th>
+                        <th>Trạng thái</th>
+                        <th style="min-width: 260px;">Thao tác</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    @if (Model == null || Model.Count == 0)
+                    {
+                        <tr>
+                            <td colspan="9" class="text-center py-4">
+                                @if (!string.IsNullOrWhiteSpace(tuKhoa))
+                                {
+                                    <span>Không tìm thấy phòng nào với từ khóa <b>@tuKhoa</b>.</span>
+                                }
+                                else
+                                {
+                                    <span>Chưa có phòng nào.</span>
+                                }
+                            </td>
+                        </tr>
+                    }
+                    else
+                    {
+                        foreach (var item in Model)
+                        {
+                            var khu = danhSachKhuNha?.FirstOrDefault(x => x.MaKhuNha == item.MaKhuNha);
+                            var conTrong = item.SucChua - item.SoLuongHienTai;
+
+                            <tr>
+                                <td>@item.MaPhong</td>
+                                <td>@(khu == null ? "" : khu.TenKhuNha)</td>
+                                <td>
+                                    <b>@item.TenPhong</b>
+                                </td>
+                                <td>@item.LoaiPhong</td>
+                                <td>@item.SoLuongHienTai / @item.SucChua</td>
+                                <td>@conTrong</td>
+                                <td>
+                                    <b>@item.GiaPhongThang.ToString("N0") đ</b>
+                                    <span class="text-muted">/ năm</span>
+                                </td>
+
+                                <td>
+                                    @if (item.TrangThai == "Còn chỗ")
+                                    {
+                                        <span class="badge bg-success rounded-pill px-3 py-2">Còn chỗ</span>
+                                    }
+                                    else if (item.TrangThai == "Đã đầy")
+                                    {
+                                        <span class="badge bg-danger rounded-pill px-3 py-2">Đã đầy</span>
+                                    }
+                                    else if (item.TrangThai == "Bảo trì")
+                                    {
+                                        <span class="badge bg-warning text-dark rounded-pill px-3 py-2">Bảo trì</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-secondary rounded-pill px-3 py-2">@item.TrangThai</span>
+                                    }
+                                </td>
+
+                                <td>
+                                    <a href="/QuanLyPhong/ChiTiet/@item.MaPhong" class="btn btn-info btn-sm rounded-pill fw-bold">
+                                        Chi tiết
+                                    </a>
+
+                                    <a href="/QuanLyPhong/Sua/@item.MaPhong" class="btn btn-warning btn-sm rounded-pill fw-bold">
+                                        Sửa
+                                    </a>
+
+                                    @if (item.TrangThai != "Bảo trì")
+                                    {
+                                        <form method="post"
+                                              action="/QuanLyPhong/BaoTri/@item.MaPhong"
+                                              style="display:inline;"
+                                              onsubmit="return confirm('Chuyển phòng này sang trạng thái bảo trì?');">
+                                            <button type="submit" class="btn btn-secondary btn-sm rounded-pill fw-bold">
+                                                Bảo trì
+                                            </button>
+                                        </form>
+                                    }
+                                    else
+                                    {
+                                        <form method="post"
+                                              action="/QuanLyPhong/MoLai/@item.MaPhong"
+                                              style="display:inline;"
+                                              onsubmit="return confirm('Mở lại phòng này?');">
+                                            <button type="submit" class="btn btn-success btn-sm rounded-pill fw-bold">
+                                                Mở lại
+                                            </button>
+                                        </form>
+                                    }
+
+                                    <form method="post"
+                                          action="/QuanLyPhong/Xoa/@item.MaPhong"
+                                          style="display:inline;"
+                                          onsubmit="return confirm('Bạn có chắc muốn xóa phòng này không?');">
+                                        <button type="submit" class="btn btn-danger btn-sm rounded-pill fw-bold">
+                                            Xóa
+                                        </button>
+                                    </form>
+                                </td>
+                            </tr>
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

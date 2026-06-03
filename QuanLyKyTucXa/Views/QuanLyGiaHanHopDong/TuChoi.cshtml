@@ -1,0 +1,39 @@
+﻿@model QuanLyKyTucXa.Models.GiaHanHopDong
+
+@{
+    ViewData["Title"] = "Từ chối gia hạn hợp đồng";
+}
+
+<div class="container mt-4">
+    <h2>Từ chối gia hạn hợp đồng</h2>
+
+    <div class="alert alert-warning mt-3">
+        Bạn có chắc muốn từ chối yêu cầu gia hạn này không?
+    </div>
+
+    <div class="card">
+        <div class="card-body">
+            <p><b>Mã yêu cầu:</b> @Model.MaGiaHan</p>
+            <p><b>Ngày kết thúc mới:</b> @Model.NgayKetThucMoi.ToString("dd/MM/yyyy")</p>
+            <p><b>Lý do sinh viên gửi:</b> @Model.LyDo</p>
+            <p><b>Trạng thái hiện tại:</b> @Model.TrangThai</p>
+        </div>
+    </div>
+
+    <form method="post" asp-action="TuChoi" class="mt-3">
+        <input type="hidden" name="maGiaHan" value="@Model.MaGiaHan" />
+
+        <div class="mb-3">
+            <label class="form-label">Lý do từ chối / ghi chú quản lý</label>
+            <textarea name="ghiChuQuanLy" class="form-control" rows="4">Không đủ điều kiện gia hạn hợp đồng</textarea>
+        </div>
+
+        <button type="submit" class="btn btn-danger">
+            Xác nhận từ chối
+        </button>
+
+        <a href="/QuanLyGiaHanHopDong/Index" class="btn btn-secondary">
+            Quay lại
+        </a>
+    </form>
+</div>

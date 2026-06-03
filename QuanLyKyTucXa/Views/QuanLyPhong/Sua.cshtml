@@ -1,0 +1,169 @@
+﻿@model QuanLyKyTucXa.Models.PhongO
+
+@{
+    ViewData["Title"] = "Sửa phòng";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Sửa phòng ký túc xá</h2>
+
+        <a href="/QuanLyPhong/Index" class="btn btn-secondary">
+            Quay lại
+        </a>
+    </div>
+
+    <div class="card mt-3 shadow-sm">
+        <div class="card-header bg-primary text-white">
+            Thông tin phòng
+        </div>
+
+        <div class="card-body">
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="alert alert-danger">
+                    <div asp-validation-summary="All"></div>
+                </div>
+            }
+
+            <form method="post" asp-action="Sua" enctype="multipart/form-data">
+                <input type="hidden" asp-for="MaPhong" />
+                <input type="hidden" asp-for="SoLuongHienTai" />
+                <input type="hidden" asp-for="HinhAnh" />
+
+                <div class="row">
+                    <div class="col-md-7">
+                        <div class="mb-3">
+                            <label class="form-label">Khu nhà</label>
+                            <select asp-for="MaKhuNha" asp-items="ViewBag.MaKhuNha" class="form-select">
+                                <option value="">-- Chọn khu nhà --</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Tên phòng</label>
+                            <input asp-for="TenPhong"
+                                   class="form-control"
+                                   placeholder="Ví dụ: A101" />
+                            <small class="text-muted">
+                                Khi sửa ảnh mà không đổi tên phòng, hệ thống sẽ giữ nguyên tên phòng hiện tại.
+                            </small>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Loại phòng</label>
+                            <input asp-for="LoaiPhong"
+                                   class="form-control"
+                                   placeholder="Ví dụ: Phòng 4 người" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Phòng dành cho</label>
+                            <select asp-for="GioiTinhPhong" class="form-select">
+                                <option value="">-- Chọn giới tính phòng --</option>
+                                <option value="Nam">Nam</option>
+                                <option value="Nữ">Nữ</option>
+                                <option value="Khác">Khác</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Sức chứa</label>
+                            <input asp-for="SucChua"
+                                   type="number"
+                                   min="1"
+                                   class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Số lượng hiện tại</label>
+                            <input asp-for="SoLuongHienTai"
+                                   class="form-control"
+                                   readonly />
+                            <small class="text-muted">
+                                Số lượng hiện tại được cập nhật tự động khi duyệt đăng ký hoặc chuyển phòng.
+                            </small>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Giá phòng năm</label>
+                            <input asp-for="GiaPhongThang"
+                                   type="number"
+                                   min="0"
+                                   step="1000"
+                                   class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Trạng thái</label>
+                            <select asp-for="TrangThai" class="form-select">
+                                <option value="Còn chỗ">Còn chỗ</option>
+                                <option value="Đã đầy">Đã đầy</option>
+                                <option value="Bảo trì">Bảo trì</option>
+                            </select>
+                            <small class="text-muted">
+                                Nếu không phải bảo trì, trạng thái sẽ được hệ thống tự tính theo số lượng hiện tại và sức chứa.
+                            </small>
+                        </div>
+                    </div>
+
+                    <div class="col-md-5">
+                        <div class="mb-3">
+                            <label class="form-label">Ảnh phòng hiện tại</label>
+
+                            @{
+                                var anhPhong = string.IsNullOrWhiteSpace(Model.HinhAnh)
+                                ? "/images/phong/phong-mau.jpg"
+                                : Model.HinhAnh;
+                            }
+
+                            <div class="mb-3">
+                                <img id="xemTruocAnh"
+                                     src="@anhPhong"
+                                     style="width: 100%; height: 260px; object-fit: cover; border-radius: 16px; border: 1px solid #ddd;" />
+                            </div>
+
+                            <input type="file"
+                                   name="fileAnh"
+                                   id="fileAnh"
+                                   class="form-control"
+                                   accept=".jpg,.jpeg,.png,.webp,image/*" />
+
+                            <small class="text-muted">
+                                Nếu không chọn ảnh mới thì hệ thống giữ nguyên ảnh cũ.
+                                Chỉ nhận file .jpg, .jpeg, .png, .webp.
+                            </small>
+                        </div>
+
+
+                    </div>
+                </div>
+
+                <hr />
+
+                <button type="submit" class="btn btn-primary">
+                    Cập nhật
+                </button>
+
+                <a href="/QuanLyPhong/Index" class="btn btn-secondary">
+                    Hủy
+                </a>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script>
+    const fileAnh = document.getElementById("fileAnh");
+    const xemTruocAnh = document.getElementById("xemTruocAnh");
+
+    if (fileAnh && xemTruocAnh) {
+        fileAnh.addEventListener("change", function () {
+            const file = this.files[0];
+
+            if (file) {
+                xemTruocAnh.src = URL.createObjectURL(file);
+            }
+        });
+    }
+</script>

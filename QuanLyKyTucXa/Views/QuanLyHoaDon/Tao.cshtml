@@ -1,0 +1,50 @@
+﻿@{
+    ViewData["Title"] = "Tạo hóa đơn tiền phòng năm";
+}
+
+<div class="container mt-4">
+    <h2>Tạo hóa đơn tiền phòng năm</h2>
+
+    @if (TempData["Loi"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Loi"]
+        </div>
+    }
+
+    <div class="alert alert-info">
+        Hợp đồng nội trú là <b>1 năm</b>, vì vậy hóa đơn tiền phòng cũng được tạo theo <b>cả năm</b>.
+        Giá phòng đang dùng từ cột <b>GiaPhongThang</b> nhưng giao diện hiểu là <b>giá năm</b>.
+    </div>
+
+    <div class="card mt-3">
+        <div class="card-header">
+            Thông tin tạo hóa đơn năm
+        </div>
+
+        <div class="card-body">
+            <form method="post" asp-action="Tao">
+                <div class="mb-3">
+                    <label class="form-label">Sinh viên</label>
+                    <select name="maSinhVien" asp-items="ViewBag.MaSinhVien" class="form-select">
+                        <option value="">-- Chọn sinh viên --</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Năm thanh toán</label>
+                    <input type="number" name="nam" class="form-control" min="2020" max="2100" value="@ViewBag.Nam" />
+                    <small class="text-muted">Mỗi sinh viên chỉ được có 1 hóa đơn tiền phòng/nội trú trong cùng một năm.</small>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Tạo hóa đơn năm
+                </button>
+
+                <a href="/QuanLyHoaDon/Index" class="btn btn-secondary">
+                    Quay lại
+                </a>
+            </form>
+        </div>
+    </div>
+</div>

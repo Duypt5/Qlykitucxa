@@ -1,0 +1,86 @@
+﻿@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Yêu cầu chuyển phòng";
+
+    var phongHienTai = ViewBag.PhongHienTai as PhongO;
+    var hopDongHienTai = ViewBag.HopDongHienTai as HopDongNoiTru;
+}
+
+<div class="container mt-4">
+    <h2>Yêu cầu chuyển phòng</h2>
+
+    @if (TempData["Loi"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Loi"]
+        </div>
+    }
+
+    <div class="alert alert-info">
+        <b>Quy định:</b> Bạn chỉ được chuyển sang phòng có cùng giá phòng năm với phòng hiện tại.
+        Khi được duyệt, hệ thống chỉ cập nhật phòng trong hợp đồng hiện tại và <b>giữ nguyên thời hạn hợp đồng</b>.
+    </div>
+
+    @if (phongHienTai != null)
+    {
+        <div class="card mb-3">
+            <div class="card-header">
+                Phòng hiện tại
+            </div>
+
+            <div class="card-body">
+                <p><b>Phòng:</b> @phongHienTai.TenPhong</p>
+                <p><b>Loại phòng:</b> @phongHienTai.LoaiPhong</p>
+                <p><b>Giá phòng năm:</b> @phongHienTai.GiaPhongThang.ToString("N0") đ / năm</p>
+
+                @if (hopDongHienTai != null)
+                {
+                    <p><b>Hợp đồng hiện tại từ:</b> @hopDongHienTai.NgayBatDau.ToString("dd/MM/yyyy")</p>
+                    <p><b>Hợp đồng hiện tại đến:</b> @hopDongHienTai.NgayKetThuc.ToString("dd/MM/yyyy")</p>
+                }
+            </div>
+        </div>
+    }
+
+    <div class="card">
+        <div class="card-header">
+            Thông tin chuyển phòng
+        </div>
+
+        <div class="card-body">
+            <form method="post" asp-action="Tao">
+                @Html.AntiForgeryToken()
+
+                <div class="mb-3">
+                    <label class="form-label">Phòng muốn chuyển</label>
+                    <select name="maPhongMuonChuyen"
+                            asp-items="ViewBag.MaPhongMuonChuyen"
+                            class="form-select">
+                        <option value="">-- Chọn phòng cùng giá --</option>
+                    </select>
+
+                    <small class="text-muted">
+                        Danh sách chỉ hiển thị các phòng còn chỗ, phù hợp giới tính và cùng giá phòng năm.
+                    </small>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Lý do chuyển phòng</label>
+                    <textarea name="lyDo"
+                              rows="4"
+                              class="form-control"
+                              placeholder="Nhập lý do chuyển phòng"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Gửi yêu cầu
+                </button>
+
+                <a href="/ChuyenPhong/Index" class="btn btn-secondary">
+                    Quay lại
+                </a>
+            </form>
+        </div>
+    </div>
+</div>

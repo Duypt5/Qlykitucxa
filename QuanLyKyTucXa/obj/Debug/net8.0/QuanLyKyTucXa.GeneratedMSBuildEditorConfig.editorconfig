@@ -1,0 +1,293 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = QuanLyKyTucXa
+build_property.RootNamespace = QuanLyKyTucXa
+build_property.ProjectDir = C:\Users\ASUS\source\repos\QuanLyKyTucXa\QuanLyKyTucXa\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\ASUS\source\repos\QuanLyKyTucXa\QuanLyKyTucXa
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/ChuyenPhong/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2h1eWVuUGhvbmdcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/ChuyenPhong/Tao.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2h1eWVuUGhvbmdcVGFvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/DangKyNoiTru/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuZ0t5Tm9pVHJ1XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/DangKyNoiTru/Tao.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuZ0t5Tm9pVHJ1XFRhby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/DichVuCaNhan/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGljaFZ1Q2FOaGFuXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/DichVuCaNhan/Tao.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGljaFZ1Q2FOaGFuXFRhby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/GiaHanHopDong/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2lhSGFuSG9wRG9uZ1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/GiaHanHopDong/Tao.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2lhSGFuSG9wRG9uZ1xUYW8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/HoaDon/ChiTiet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9hRG9uXENoaVRpZXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/HoaDon/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9hRG9uXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/HoaDon/ThanhToan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9hRG9uXFRoYW5oVG9hbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/KhaiBaoHuHong/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS2hhaUJhb0h1SG9uZ1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/KhaiBaoHuHong/Tao.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS2hhaUJhb0h1SG9uZ1xUYW8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/KiemTra/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS2llbVRyYVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/NhanVien/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmhhblZpZW5cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyChuyenPhong/Duyet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5Q2h1eWVuUGhvbmdcRHV5ZXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyChuyenPhong/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5Q2h1eWVuUGhvbmdcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyChuyenPhong/TuChoi.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5Q2h1eWVuUGhvbmdcVHVDaG9pLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyDangKyNoiTru/Duyet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5RGFuZ0t5Tm9pVHJ1XER1eWV0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyDangKyNoiTru/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5RGFuZ0t5Tm9pVHJ1XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyDangKyNoiTru/TaoHoaDonNoiTru.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5RGFuZ0t5Tm9pVHJ1XFRhb0hvYURvbk5vaVRydS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyDangKyNoiTru/TuChoi.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5RGFuZ0t5Tm9pVHJ1XFR1Q2hvaS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyDichVuCaNhan/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5RGljaFZ1Q2FOaGFuXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyDichVuCaNhan/TaoHoaDonDichVu.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5RGljaFZ1Q2FOaGFuXFRhb0hvYURvbkRpY2hWdS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyDotDangKy/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5RG90RGFuZ0t5XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyDotDangKy/Sua.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5RG90RGFuZ0t5XFN1YS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyDotDangKy/Tao.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5RG90RGFuZ0t5XFRhby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyGiaHanHopDong/Duyet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5R2lhSGFuSG9wRG9uZ1xEdXlldC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyGiaHanHopDong/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5R2lhSGFuSG9wRG9uZ1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyGiaHanHopDong/TuChoi.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5R2lhSGFuSG9wRG9uZ1xUdUNob2kuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyHoaDon/ChiTiet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5SG9hRG9uXENoaVRpZXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyHoaDon/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5SG9hRG9uXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyHoaDon/Tao.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5SG9hRG9uXFRhby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyHoaDon/XacNhanThanhToan.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5SG9hRG9uXFhhY05oYW5UaGFuaFRvYW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyHopDongNoiTru/ChiTiet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5SG9wRG9uZ05vaVRydVxDaGlUaWV0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyKhaiBaoHuHong/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5S2hhaUJhb0h1SG9uZ1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyKhaiBaoHuHong/XuLy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5S2hhaUJhb0h1SG9uZ1xYdUx5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyPhong/ChiTiet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5UGhvbmdcQ2hpVGlldC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyPhong/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5UGhvbmdcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyPhong/Sua.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5UGhvbmdcU3VhLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyPhong/Tao.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5UGhvbmdcVGFvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLySinhVien/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5U2luaFZpZW5cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLySinhVien/Sua.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5U2luaFZpZW5cU3VhLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyThietBi/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5VGhpZXRCaVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyThietBi/PhanBo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5VGhpZXRCaVxQaGFuQm8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyThietBi/Sua.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5VGhpZXRCaVxTdWEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyThietBi/SuaPhanBo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5VGhpZXRCaVxTdWFQaGFuQm8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyThietBi/Tao.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5VGhpZXRCaVxUYW8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyThietBi/ThemPhanBo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5VGhpZXRCaVxUaGVtUGhhbkJvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyViPham/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5VmlQaGFtXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyViPham/Sua.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5VmlQaGFtXFN1YS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanLyViPham/Tao.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhbkx5VmlQaGFtXFRhby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/QuanTri/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhblRyaVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/SinhVien/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2luaFZpZW5cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/TaiKhoan/DangKy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGFpS2hvYW5cRGFuZ0t5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/TaiKhoan/DangNhap.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGFpS2hvYW5cRGFuZ05oYXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/TaiKhoan/KhongCoQuyen.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGFpS2hvYW5cS2hvbmdDb1F1eWVuLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/TaiKhoan/QuenMatKhau.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGFpS2hvYW5cUXVlbk1hdEtoYXUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/ThongKe/DoanhThu.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGhvbmdLZVxEb2FuaFRodS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/ThongKe/ViPham.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGhvbmdLZVxWaVBoYW0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/ViPham/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlQaGFtXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ASUS/source/repos/QuanLyKyTucXa/QuanLyKyTucXa/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-xpgf6mqutg

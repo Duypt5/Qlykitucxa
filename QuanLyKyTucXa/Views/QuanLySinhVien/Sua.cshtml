@@ -1,0 +1,196 @@
+﻿@model QuanLyKyTucXa.Models.SinhVien
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Sửa thông tin sinh viên";
+
+    var taiKhoan = ViewBag.TaiKhoan as TaiKhoan;
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <div>
+            <h2>Sửa thông tin sinh viên</h2>
+            <p class="text-secondary mb-0">
+                Cập nhật thông tin tài khoản và hồ sơ sinh viên.
+            </p>
+        </div>
+
+        <a href="/QuanLySinhVien/Index?tatCa=true" class="btn btn-secondary">
+            Quay lại
+        </a>
+    </div>
+
+    @if (!ViewData.ModelState.IsValid)
+    {
+        <div class="alert alert-danger">
+            <div asp-validation-summary="All"></div>
+        </div>
+    }
+
+    <form method="post" asp-action="Sua">
+        @Html.AntiForgeryToken()
+
+        <input type="hidden" name="maSinhVien" value="@Model.MaSinhVien" />
+
+        <div class="card mb-4">
+            <div class="card-header">
+                Thông tin tài khoản
+            </div>
+
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Họ tên</label>
+                        <input type="text"
+                               name="hoTen"
+                               class="form-control"
+                               value="@(taiKhoan == null ? "" : taiKhoan.HoTen)"
+                               placeholder="Nhập họ tên sinh viên" />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email"
+                               name="email"
+                               class="form-control"
+                               value="@(taiKhoan == null ? "" : taiKhoan.Email)"
+                               placeholder="Nhập email" />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Số điện thoại</label>
+                        <input type="text"
+                               name="soDienThoai"
+                               class="form-control"
+                               value="@(taiKhoan == null ? "" : taiKhoan.SoDienThoai)"
+                               placeholder="Ví dụ: 0912345678" />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Trạng thái tài khoản</label>
+                        <select name="trangThai" class="form-select">
+                            @if (taiKhoan != null && taiKhoan.TrangThai == true)
+                            {
+                                <option value="true" selected>Hoạt động</option>
+                            }
+                            else
+                            {
+                                <option value="true">Hoạt động</option>
+                            }
+
+                            @if (taiKhoan != null && taiKhoan.TrangThai == false)
+                            {
+                                <option value="false" selected>Khóa</option>
+                            }
+                            else
+                            {
+                                <option value="false">Khóa</option>
+                            }
+                        </select>
+                    </div>
+                </div>
+
+                <div class="alert alert-info mb-0">
+                    Mật khẩu không được sửa tại trang này. Nếu cần đổi mật khẩu, nên làm chức năng đổi mật khẩu riêng.
+                </div>
+            </div>
+        </div>
+
+        <div class="card mb-4">
+            <div class="card-header">
+                Thông tin sinh viên
+            </div>
+
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Mã số sinh viên</label>
+                        <input type="text"
+                               name="maSoSinhVien"
+                               class="form-control"
+                               value="@Model.MaSoSinhVien"
+                               placeholder="Ví dụ: 5801743078" />
+                        <small class="text-muted">
+                            Mã sinh viên gồm đúng 10 chữ số và không bắt đầu bằng 0.
+                        </small>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Giới tính</label>
+                        <select name="gioiTinh" class="form-select">
+                            @if (Model.GioiTinh == "Nam")
+                            {
+                                <option value="Nam" selected>Nam</option>
+                            }
+                            else
+                            {
+                                <option value="Nam">Nam</option>
+                            }
+
+                            @if (Model.GioiTinh == "Nữ")
+                            {
+                                <option value="Nữ" selected>Nữ</option>
+                            }
+                            else
+                            {
+                                <option value="Nữ">Nữ</option>
+                            }
+
+                            @if (Model.GioiTinh == "Khác")
+                            {
+                                <option value="Khác" selected>Khác</option>
+                            }
+                            else
+                            {
+                                <option value="Khác">Khác</option>
+                            }
+                        </select>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Ngày sinh</label>
+                        <input type="date"
+                               name="ngaySinh"
+                               class="form-control"
+                               value="@(Model.NgaySinh.HasValue? Model.NgaySinh.Value.ToString("yyyy-MM-dd") : "")" />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Lớp</label>
+                        <input type="text"
+                               name="lop"
+                               class="form-control"
+                               value="@Model.Lop"
+                               placeholder="Ví dụ: CNTT45" />
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Khoa</label>
+                        <input type="text"
+                               name="khoa"
+                               class="form-control"
+                               value="@Model.Khoa"
+                               placeholder="Ví dụ: Công nghệ thông tin" />
+                    </div>
+
+                    <div class="col-md-12 mb-3">
+                        <label class="form-label">Địa chỉ</label>
+                        <textarea name="diaChi"
+                                  class="form-control"
+                                  rows="3"
+                                  placeholder="Nhập địa chỉ">@Model.DiaChi</textarea>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            Lưu thay đổi
+        </button>
+
+        <a href="/QuanLySinhVien/Index?tatCa=true" class="btn btn-secondary">
+            Hủy
+        </a>
+    </form>
+</div>

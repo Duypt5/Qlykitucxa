@@ -1,0 +1,1605 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlyhopdongnoitru\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlyhopdongnoitru\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\quanlyhopdongnoitrucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\quanlyhopdongnoitrucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlygiahanhopdong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlygiahanhopdong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlydangkynoitru\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlydangkynoitru\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\quanlydangkynoitrucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\quanlydangkynoitrucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\helpers\\phanquyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\helpers\\phanquyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\quanlyhoadoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\quanlyhoadoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\thongkecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\thongkecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\viphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\viphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\quanlykhaibaohuhongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\quanlykhaibaohuhongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\dangkynoitrucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\dangkynoitrucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\giahanhopdongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\giahanhopdongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\wwwroot\\images\\thanh-toan\\1dd231e7-f8ca-44c4-9f93-16b78252f48b.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\wwwroot\\images\\thanh-toan\\1dd231e7-f8ca-44c4-9f93-16b78252f48b.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\quanlyphongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\quanlyphongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\quanlysinhviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\quanlysinhviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\quanlythietbicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\quanlythietbicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\quanlyviphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\quanlyviphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\quantricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\quantricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\models\\dulieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\models\\dulieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\sinhviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\sinhviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\taikhoancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\taikhoancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\hoadoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\hoadoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\khaibaohuhongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\khaibaohuhongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\kiemtracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\kiemtracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\quanlychuyenphongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\quanlychuyenphongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\quanlydichvucanhancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\quanlydichvucanhancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\quanlydotdangkycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\quanlydotdangkycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\quanlygiahanhopdongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\quanlygiahanhopdongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\taikhoan\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\taikhoan\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\taikhoan\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\taikhoan\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\chuyenphongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\chuyenphongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\taikhoan\\quenmatkhau.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\taikhoan\\quenmatkhau.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\vipham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\vipham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlychuyenphong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlychuyenphong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\nhanvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\nhanvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlychuyenphong\\duyet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlychuyenphong\\duyet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\chuyenphong\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\chuyenphong\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlyphong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlyphong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlysinhvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlysinhvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlysinhvien\\sua.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlysinhvien\\sua.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlyvipham\\sua.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlyvipham\\sua.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlyvipham\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlyvipham\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlyphong\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlyphong\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlyphong\\sua.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlyphong\\sua.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlyphong\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlyphong\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\sinhvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\sinhvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlyhoadon\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlyhoadon\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlyhoadon\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlyhoadon\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlydangkynoitru\\taohoadonnoitru.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlydangkynoitru\\taohoadonnoitru.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlydangkynoitru\\duyet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlydangkynoitru\\duyet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\hoadon\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\hoadon\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\giahanhopdong\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\giahanhopdong\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\thongke\\vipham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\thongke\\vipham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quantri\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quantri\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\thongke\\doanhthu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\thongke\\doanhthu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\dichvucanhan\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\dichvucanhan\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlyvipham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlyvipham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlydichvucanhan\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlydichvucanhan\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\hoadon\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\hoadon\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\dichvucanhan\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\dichvucanhan\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\controllers\\dichvucanhancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\controllers\\dichvucanhancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\giahanhopdong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\giahanhopdong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\data\\ktxdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\data\\ktxdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\hoadon\\thanhtoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\hoadon\\thanhtoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlygiahanhopdong\\duyet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlygiahanhopdong\\duyet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\dangkynoitru\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\dangkynoitru\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlydichvucanhan\\taohoadondichvu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlydichvucanhan\\taohoadondichvu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\dangkynoitru\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\dangkynoitru\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlythietbi\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlythietbi\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlythietbi\\suaphanbo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlythietbi\\suaphanbo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlythietbi\\sua.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlythietbi\\sua.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlythietbi\\phanbo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlythietbi\\phanbo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\taikhoan\\khongcoquyen.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\taikhoan\\khongcoquyen.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlythietbi\\themphanbo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlythietbi\\themphanbo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlythietbi\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlythietbi\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlydotdangky\\sua.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlydotdangky\\sua.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlydotdangky\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlydotdangky\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlydotdangky\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlydotdangky\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\khaibaohuhong\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\khaibaohuhong\\tao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlychuyenphong\\tuchoi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlychuyenphong\\tuchoi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\chuyenphong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\chuyenphong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlykhaibaohuhong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlykhaibaohuhong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\khaibaohuhong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\khaibaohuhong\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlykhaibaohuhong\\xuly.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlykhaibaohuhong\\xuly.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlyhoadon\\xacnhanthanhtoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlyhoadon\\xacnhanthanhtoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlyhoadon\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlyhoadon\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlygiahanhopdong\\tuchoi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlygiahanhopdong\\tuchoi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\quanlydangkynoitru\\tuchoi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\quanlydangkynoitru\\tuchoi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\views\\kiemtra\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\views\\kiemtra\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|c:\\users\\asus\\source\\repos\\quanlykytucxa\\quanlykytucxa\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CFA12FF6-7A0A-4C59-A7F2-2EEA9A3FA366}|QuanLyKyTucXa\\QuanLyKyTucXa.csproj|solutionrelative:quanlykytucxa\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChiTiet.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyHopDongNoiTru\\ChiTiet.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyHopDongNoiTru\\ChiTiet.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyHopDongNoiTru\\ChiTiet.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyHopDongNoiTru\\ChiTiet.cshtml",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAswJIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-02T10:37:41.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuanLyHopDongNoiTruController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyHopDongNoiTruController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\QuanLyHopDongNoiTruController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyHopDongNoiTruController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\QuanLyHopDongNoiTruController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAswFIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T10:36:42.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ViPhamController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\ViPhamController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\ViPhamController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\ViPhamController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\ViPhamController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAuwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:08:25.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ThongKeController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\ThongKeController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\ThongKeController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\ThongKeController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\ThongKeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T03:14:53.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T21:56:32.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PhanQuyen.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Helpers\\PhanQuyen.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Helpers\\PhanQuyen.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Helpers\\PhanQuyen.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Helpers\\PhanQuyen.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:55:14.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QuanLyDangKyNoiTruController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyDangKyNoiTruController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\QuanLyDangKyNoiTruController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyDangKyNoiTruController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\QuanLyDangKyNoiTruController.cs",
+              "ViewState": "AgIAAKQBAAAAAAAAAAAswLcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T07:46:49.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDangKyNoiTru\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyDangKyNoiTru\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDangKyNoiTru\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyDangKyNoiTru\\Index.cshtml",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAswPEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T07:48:02.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyGiaHanHopDong\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyGiaHanHopDong\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyGiaHanHopDong\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyGiaHanHopDong\\Index.cshtml",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAswKgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T07:57:47.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "QuanLyHoaDonController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyHoaDonController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\QuanLyHoaDonController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyHoaDonController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\QuanLyHoaDonController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T01:43:04.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QuanLyKhaiBaoHuHongController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyKhaiBaoHuHongController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\QuanLyKhaiBaoHuHongController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyKhaiBaoHuHongController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\QuanLyKhaiBaoHuHongController.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAAADoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T09:21:02.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DangKyNoiTruController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\DangKyNoiTruController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\DangKyNoiTruController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\DangKyNoiTruController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\DangKyNoiTruController.cs",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAAAPcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T07:37:22.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GiaHanHopDongController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\GiaHanHopDongController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\GiaHanHopDongController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\GiaHanHopDongController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\GiaHanHopDongController.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAuwL4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T07:52:38.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "1dd231e7-f8ca-44c4-9f93-16b78252f48b.jpg - Bitmap [1080x1247, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\wwwroot\\images\\thanh-toan\\1dd231e7-f8ca-44c4-9f93-16b78252f48b.jpg",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\wwwroot\\images\\thanh-toan\\1dd231e7-f8ca-44c4-9f93-16b78252f48b.jpg",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\wwwroot\\images\\thanh-toan\\1dd231e7-f8ca-44c4-9f93-16b78252f48b.jpg - Bitmap [1080x1247, 24 bit, JPG]",
+              "RelativeToolTip": "QuanLyKyTucXa\\wwwroot\\images\\thanh-toan\\1dd231e7-f8ca-44c4-9f93-16b78252f48b.jpg - Bitmap [1080x1247, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-06-01T08:04:27.348Z",
+              "EditorCaption": " - Bitmap [1080x1247, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "QuanLyPhongController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyPhongController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\QuanLyPhongController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyPhongController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\QuanLyPhongController.cs",
+              "ViewState": "AgIAAC0BAAAAAAAAAAA2wCEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:20:03.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "QuanLySinhVienController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLySinhVienController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\QuanLySinhVienController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLySinhVienController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\QuanLySinhVienController.cs",
+              "ViewState": "AgIAABkBAAAAAAAAAAAswIIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T11:37:26.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "QuanLyThietBiController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyThietBiController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\QuanLyThietBiController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyThietBiController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\QuanLyThietBiController.cs",
+              "ViewState": "AgIAAGcBAAAAAAAAAAAAwEkBAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:39:45.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "QuanLyViPhamController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyViPhamController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\QuanLyViPhamController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyViPhamController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\QuanLyViPhamController.cs",
+              "ViewState": "AgIAACoBAAAAAAAAAAAcwAsBAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:11:13.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DuLieu.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Models\\DuLieu.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Models\\DuLieu.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Models\\DuLieu.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Models\\DuLieu.cs",
+              "ViewState": "AgIAALkBAAAAAAAAAAA8wMEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T07:11:26.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "QuanTriController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanTriController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\QuanTriController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanTriController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\QuanTriController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAgwBsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T07:21:44.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TaiKhoanController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\TaiKhoanController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\TaiKhoanController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\TaiKhoanController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\TaiKhoanController.cs",
+              "ViewState": "AgIAAF8BAAAAAAAAAAAiwEEBAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T07:19:10.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SinhVienController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\SinhVienController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\SinhVienController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\SinhVienController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\SinhVienController.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAgwGcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T07:23:43.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T02:14:36.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HoaDonController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\HoaDonController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\HoaDonController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\HoaDonController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\HoaDonController.cs",
+              "ViewState": "AgIAAPIAAAAAAAAAAAAAAAYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T08:42:31.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "KhaiBaoHuHongController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\KhaiBaoHuHongController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\KhaiBaoHuHongController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\KhaiBaoHuHongController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\KhaiBaoHuHongController.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAmwJoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T09:18:29.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "KiemTraController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\KiemTraController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\KiemTraController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\KiemTraController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\KiemTraController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwBgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T07:12:46.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "NhanVienController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\NhanVienController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\NhanVienController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\NhanVienController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\NhanVienController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T07:31:08.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "QuanLyChuyenPhongController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyChuyenPhongController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\QuanLyChuyenPhongController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyChuyenPhongController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\QuanLyChuyenPhongController.cs",
+              "ViewState": "AgIAAAIBAAAAAAAAAAAAAAcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T09:56:34.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "QuanLyDichVuCaNhanController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyDichVuCaNhanController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\QuanLyDichVuCaNhanController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyDichVuCaNhanController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\QuanLyDichVuCaNhanController.cs",
+              "ViewState": "AgIAANoAAAAAAAAAAAAAAN8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T08:58:18.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "QuanLyDotDangKyController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyDotDangKyController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\QuanLyDotDangKyController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyDotDangKyController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\QuanLyDotDangKyController.cs",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAqwOsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:28:15.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "QuanLyGiaHanHopDongController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyGiaHanHopDongController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\QuanLyGiaHanHopDongController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\QuanLyGiaHanHopDongController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\QuanLyGiaHanHopDongController.cs",
+              "ViewState": "AgIAACwBAAAAAAAAAAAAAC4BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T04:14:15.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DangKy.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\TaiKhoan\\DangKy.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\TaiKhoan\\DangKy.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\TaiKhoan\\DangKy.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\TaiKhoan\\DangKy.cshtml",
+              "ViewState": "AgIAAIcBAAAAAAAAAAAAAPgBAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T11:02:55.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DangNhap.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\TaiKhoan\\DangNhap.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\TaiKhoan\\DangNhap.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\TaiKhoan\\DangNhap.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\TaiKhoan\\DangNhap.cshtml",
+              "ViewState": "AgIAAFwBAAAAAAAAAAAAAJMBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T07:20:13.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ChuyenPhongController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\ChuyenPhongController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\ChuyenPhongController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\ChuyenPhongController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\ChuyenPhongController.cs",
+              "ViewState": "AgIAAPwAAAAAAAAAAAAAABABAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T12:32:49.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\ViPham\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\ViPham\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\ViPham\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\ViPham\\Index.cshtml",
+              "ViewState": "AgIAAIIAAAAAAAAAAADwv5YAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:09:35.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyChuyenPhong\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyChuyenPhong\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyChuyenPhong\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyChuyenPhong\\Index.cshtml",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAqwHgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T09:58:57.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\NhanVien\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\NhanVien\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\NhanVien\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\NhanVien\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T07:32:29.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Duyet.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyChuyenPhong\\Duyet.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyChuyenPhong\\Duyet.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyChuyenPhong\\Duyet.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyChuyenPhong\\Duyet.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T09:59:27.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "QuenMatKhau.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\TaiKhoan\\QuenMatKhau.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\TaiKhoan\\QuenMatKhau.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\TaiKhoan\\QuenMatKhau.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\TaiKhoan\\QuenMatKhau.cshtml",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAAAPwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T00:06:54.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Tao.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\ChuyenPhong\\Tao.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\ChuyenPhong\\Tao.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\ChuyenPhong\\Tao.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\ChuyenPhong\\Tao.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAFUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T09:55:16.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyPhong\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyPhong\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyPhong\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyPhong\\Index.cshtml",
+              "ViewState": "AgIAALMAAAAAAAAAAAAAAMQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:21:10.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Sua.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyViPham\\Sua.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyViPham\\Sua.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyViPham\\Sua.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyViPham\\Sua.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAD4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:14:08.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Tao.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyViPham\\Tao.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyViPham\\Tao.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyViPham\\Tao.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyViPham\\Tao.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAqwD0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:13:40.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLySinhVien\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLySinhVien\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLySinhVien\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLySinhVien\\Index.cshtml",
+              "ViewState": "AgIAAMACAAAAAAAAAAAAANQCAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T22:30:02.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAC0BAAAAAAAAAAAAADsBAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T09:04:16.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Sua.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyPhong\\Sua.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyPhong\\Sua.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyPhong\\Sua.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyPhong\\Sua.cshtml",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAAAJcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:22:05.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ChiTiet.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyPhong\\ChiTiet.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyPhong\\ChiTiet.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyPhong\\ChiTiet.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyPhong\\ChiTiet.cshtml",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAADwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:22:34.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Tao.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyPhong\\Tao.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyPhong\\Tao.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyPhong\\Tao.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyPhong\\Tao.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:21:39.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Sua.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLySinhVien\\Sua.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLySinhVien\\Sua.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLySinhVien\\Sua.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLySinhVien\\Sua.cshtml",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAAAMMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-30T11:39:06.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\SinhVien\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\SinhVien\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\SinhVien\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\SinhVien\\Index.cshtml",
+              "ViewState": "AgIAAA4BAAAAAAAAAAAWwBkBAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T07:24:25.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Tao.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyHoaDon\\Tao.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyHoaDon\\Tao.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyHoaDon\\Tao.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyHoaDon\\Tao.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T08:48:14.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyHoaDon\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyHoaDon\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyHoaDon\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyHoaDon\\Index.cshtml",
+              "ViewState": "AgIAANcBAAAAAAAAAAAAAOUBAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T08:47:45.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "TaoHoaDonNoiTru.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDangKyNoiTru\\TaoHoaDonNoiTru.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyDangKyNoiTru\\TaoHoaDonNoiTru.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDangKyNoiTru\\TaoHoaDonNoiTru.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyDangKyNoiTru\\TaoHoaDonNoiTru.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAFkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T04:56:26.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Duyet.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDangKyNoiTru\\Duyet.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyDangKyNoiTru\\Duyet.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDangKyNoiTru\\Duyet.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyDangKyNoiTru\\Duyet.cshtml",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAAGsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T07:48:38.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\HoaDon\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\HoaDon\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\HoaDon\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\HoaDon\\Index.cshtml",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAAANoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T08:44:12.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Tao.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\GiaHanHopDong\\Tao.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\GiaHanHopDong\\Tao.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\GiaHanHopDong\\Tao.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\GiaHanHopDong\\Tao.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAADgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T07:55:47.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "QuanLyKyTucXa\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAFUKAAAAAAAAAAAAAGoKAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-30T03:33:51.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ViPham.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\ThongKe\\ViPham.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\ThongKe\\ViPham.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\ThongKe\\ViPham.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\ThongKe\\ViPham.cshtml",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAAANMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-30T03:19:24.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "DoanhThu.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\ThongKe\\DoanhThu.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\ThongKe\\DoanhThu.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\ThongKe\\DoanhThu.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\ThongKe\\DoanhThu.cshtml",
+              "ViewState": "AgIAAEQBAAAAAAAAAAAAAFgBAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-30T03:16:10.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanTri\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanTri\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanTri\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanTri\\Index.cshtml",
+              "ViewState": "AgIAAAkBAAAAAAAAAAAAAB0BAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T07:23:06.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\DichVuCaNhan\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\DichVuCaNhan\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\DichVuCaNhan\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\DichVuCaNhan\\Index.cshtml",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAHkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T08:56:42.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyViPham\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyViPham\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyViPham\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyViPham\\Index.cshtml",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAAAIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:13:06.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDichVuCaNhan\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyDichVuCaNhan\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDichVuCaNhan\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyDichVuCaNhan\\Index.cshtml",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAAJcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T08:59:12.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "ChiTiet.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\HoaDon\\ChiTiet.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\HoaDon\\ChiTiet.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\HoaDon\\ChiTiet.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\HoaDon\\ChiTiet.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAqwDsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T08:44:54.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Tao.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\DichVuCaNhan\\Tao.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\DichVuCaNhan\\Tao.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\DichVuCaNhan\\Tao.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\DichVuCaNhan\\Tao.cshtml",
+              "ViewState": "AgIAAGUAAAAAAAAAAADwv3kAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T08:57:14.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "DichVuCaNhanController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\DichVuCaNhanController.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Controllers\\DichVuCaNhanController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Controllers\\DichVuCaNhanController.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Controllers\\DichVuCaNhanController.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAADwv80AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T08:55:46.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\GiaHanHopDong\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\GiaHanHopDong\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\GiaHanHopDong\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\GiaHanHopDong\\Index.cshtml",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAqwHsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T07:54:46.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "KtxDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Data\\KtxDbContext.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Data\\KtxDbContext.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Data\\KtxDbContext.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Data\\KtxDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T07:10:39.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Program.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Program.cs",
+              "RelativeToolTip": "QuanLyKyTucXa\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T07:11:55.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "ThanhToan.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\HoaDon\\ThanhToan.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\HoaDon\\ThanhToan.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\HoaDon\\ThanhToan.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\HoaDon\\ThanhToan.cshtml",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAswKAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T01:42:10.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAgBAAAAAAAAAAAswCEBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:50:16.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "QuanLyKyTucXa\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-26T01:22:37.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "Duyet.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyGiaHanHopDong\\Duyet.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyGiaHanHopDong\\Duyet.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyGiaHanHopDong\\Duyet.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyGiaHanHopDong\\Duyet.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAswGAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T07:58:27.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\DangKyNoiTru\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\DangKyNoiTru\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\DangKyNoiTru\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\DangKyNoiTru\\Index.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAswH8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T07:38:47.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "TaoHoaDonDichVu.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDichVuCaNhan\\TaoHoaDonDichVu.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyDichVuCaNhan\\TaoHoaDonDichVu.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDichVuCaNhan\\TaoHoaDonDichVu.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyDichVuCaNhan\\TaoHoaDonDichVu.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T04:18:10.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "Tao.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\DangKyNoiTru\\Tao.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\DangKyNoiTru\\Tao.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\DangKyNoiTru\\Tao.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\DangKyNoiTru\\Tao.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAADwv1oAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T07:39:43.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Tao.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyThietBi\\Tao.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyThietBi\\Tao.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyThietBi\\Tao.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyThietBi\\Tao.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:42:10.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "SuaPhanBo.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyThietBi\\SuaPhanBo.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyThietBi\\SuaPhanBo.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyThietBi\\SuaPhanBo.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyThietBi\\SuaPhanBo.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAqwEAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:44:41.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Sua.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyThietBi\\Sua.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyThietBi\\Sua.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyThietBi\\Sua.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyThietBi\\Sua.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwC0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:43:11.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "PhanBo.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyThietBi\\PhanBo.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyThietBi\\PhanBo.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyThietBi\\PhanBo.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyThietBi\\PhanBo.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAqwGcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:43:38.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "KhongCoQuyen.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\TaiKhoan\\KhongCoQuyen.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\TaiKhoan\\KhongCoQuyen.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\TaiKhoan\\KhongCoQuyen.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\TaiKhoan\\KhongCoQuyen.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T07:21:07.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "ThemPhanBo.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyThietBi\\ThemPhanBo.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyThietBi\\ThemPhanBo.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyThietBi\\ThemPhanBo.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyThietBi\\ThemPhanBo.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAqwD4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:44:10.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyThietBi\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyThietBi\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyThietBi\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyThietBi\\Index.cshtml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAqwE0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:41:28.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDotDangKy\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyDotDangKy\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDotDangKy\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyDotDangKy\\Index.cshtml",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAqwHcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:29:13.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "Tao.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDotDangKy\\Tao.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyDotDangKy\\Tao.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDotDangKy\\Tao.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyDotDangKy\\Tao.cshtml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAqwEUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:29:37.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Sua.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDotDangKy\\Sua.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyDotDangKy\\Sua.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDotDangKy\\Sua.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyDotDangKy\\Sua.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAqwEQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:30:04.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "Tao.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\KhaiBaoHuHong\\Tao.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\KhaiBaoHuHong\\Tao.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\KhaiBaoHuHong\\Tao.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\KhaiBaoHuHong\\Tao.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAqwEAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T09:29:40.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\ChuyenPhong\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\ChuyenPhong\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\ChuyenPhong\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\ChuyenPhong\\Index.cshtml",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAqwHsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T09:54:49.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "TuChoi.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyChuyenPhong\\TuChoi.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyChuyenPhong\\TuChoi.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyChuyenPhong\\TuChoi.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyChuyenPhong\\TuChoi.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAqwCUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T10:00:11.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyKhaiBaoHuHong\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyKhaiBaoHuHong\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyKhaiBaoHuHong\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyKhaiBaoHuHong\\Index.cshtml",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAqwIAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T09:22:19.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "XuLy.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyKhaiBaoHuHong\\XuLy.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyKhaiBaoHuHong\\XuLy.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyKhaiBaoHuHong\\XuLy.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyKhaiBaoHuHong\\XuLy.cshtml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAqwEUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T09:22:46.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\KhaiBaoHuHong\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\KhaiBaoHuHong\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\KhaiBaoHuHong\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\KhaiBaoHuHong\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T09:19:39.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "ChiTiet.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyHoaDon\\ChiTiet.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyHoaDon\\ChiTiet.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyHoaDon\\ChiTiet.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyHoaDon\\ChiTiet.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAqwEIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T08:48:55.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "XacNhanThanhToan.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyHoaDon\\XacNhanThanhToan.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyHoaDon\\XacNhanThanhToan.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyHoaDon\\XacNhanThanhToan.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyHoaDon\\XacNhanThanhToan.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAqwDoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T08:49:41.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "TuChoi.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyGiaHanHopDong\\TuChoi.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyGiaHanHopDong\\TuChoi.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyGiaHanHopDong\\TuChoi.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyGiaHanHopDong\\TuChoi.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwCYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T07:59:03.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "TuChoi.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDangKyNoiTru\\TuChoi.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\QuanLyDangKyNoiTru\\TuChoi.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\QuanLyDangKyNoiTru\\TuChoi.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\QuanLyDangKyNoiTru\\TuChoi.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAqwCUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T07:49:29.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\KiemTra\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\Views\\KiemTra\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\Views\\KiemTra\\Index.cshtml",
+              "RelativeToolTip": "QuanLyKyTucXa\\Views\\KiemTra\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwBIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-16T07:15:24.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\appsettings.json",
+              "RelativeDocumentMoniker": "QuanLyKyTucXa\\appsettings.json",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\QuanLyKyTucXa\\QuanLyKyTucXa\\appsettings.json",
+              "RelativeToolTip": "QuanLyKyTucXa\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-16T07:08:25.378Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

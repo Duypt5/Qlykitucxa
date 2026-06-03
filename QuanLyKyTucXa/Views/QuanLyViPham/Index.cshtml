@@ -1,0 +1,135 @@
+﻿@model List<QuanLyKyTucXa.Models.ViPham>
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Quản lý vi phạm";
+
+    var danhSachSinhVien = ViewBag.SinhVien as List<SinhVien>;
+    var danhSachTaiKhoan = ViewBag.TaiKhoan as List<TaiKhoan>;
+    var danhSachHoaDon = ViewBag.HoaDon as List<HoaDon>;
+    var danhSachChiTietHoaDon = ViewBag.ChiTietHoaDon as List<ChiTietHoaDon>;
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="text-white">Quản lý vi phạm</h2>
+
+        <div>
+            <a href="/QuanTri/Index" class="btn btn-secondary">Quay lại quản trị</a>
+            <a href="/NhanVien/Index" class="btn btn-secondary">Quay lại nhân viên</a>
+            <a href="/QuanLyViPham/Tao" class="btn btn-primary">Thêm vi phạm</a>
+        </div>
+    </div>
+
+    @if (TempData["ThanhCong"] != null)
+    {
+        <div class="alert alert-success">@TempData["ThanhCong"]</div>
+    }
+
+    @if (TempData["Loi"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Loi"]</div>
+    }
+
+    <div class="alert alert-info">
+        Vi phạm có tiền phạt sẽ tạo hóa đơn riêng loại <b>Vi phạm</b>. Hóa đơn tạo xong ở trạng thái <b>Chờ gửi</b>, admin cần vào Quản lý hóa đơn để gửi cho sinh viên.
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped align-middle">
+            <thead>
+                <tr>
+                    <th>Mã</th>
+                    <th>Sinh viên</th>
+                    <th>Mã SV</th>
+                    <th>Tiêu đề</th>
+                    <th>Nội dung</th>
+                    <th>Số tiền phạt</th>
+                    <th>Ngày vi phạm</th>
+                    <th>Người tạo</th>
+                    <th>Hóa đơn phạt</th>
+                    <th style="width: 260px;">Thao tác</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @if (Model == null || Model.Count == 0)
+                {
+                    <tr>
+                        <td colspan="10" class="text-center">Chưa có vi phạm nào.</td>
+                    </tr>
+                }
+                else
+                {
+                    foreach (var item in Model)
+                    {
+                        var sinhVien = danhSachSinhVien?.FirstOrDefault(x => x.MaSinhVien == item.MaSinhVien);
+                        var taiKhoanSinhVien = danhSachTaiKhoan?.FirstOrDefault(x => x.MaTaiKhoan == sinhVien?.MaTaiKhoan);
+                        var nguoiTao = danhSachTaiKhoan?.FirstOrDefault(x => x.MaTaiKhoan == item.NguoiTao);
+
+                        var chiTietHoaDonPhat = danhSachChiTietHoaDon?.FirstOrDefault(x => x.NoiDung.Contains("VP" + item.MaViPham));
+                        var hoaDonPhat = chiTietHoaDonPhat == null
+                        ? null
+                        : danhSachHoaDon?.FirstOrDefault(x => x.MaHoaDon == chiTietHoaDonPhat.MaHoaDon);
+
+                        <tr>
+                            <td>@item.MaViPham</td>
+                            <td>@(taiKhoanSinhVien == null ? "" : taiKhoanSinhVien.HoTen)</td>
+                            <td>@(sinhVien == null ? "" : sinhVien.MaSoSinhVien)</td>
+                            <td>@item.TieuDe</td>
+                            <td>@item.NoiDung</td>
+                            <td>
+                                @if (item.SoTienPhat > 0)
+                                {
+                                    <b class="text-danger">@item.SoTienPhat.ToString("N0") đ</b>
+                                }
+                                else
+                                {
+                                    <span>0 đ</span>
+                                }
+                            </td>
+                            <td>@item.NgayViPham.ToString("dd/MM/yyyy")</td>
+                            <td>@(nguoiTao == null ? "" : nguoiTao.HoTen)</td>
+
+                            <td>
+                                @if (item.SoTienPhat <= 0)
+                                {
+                                    <span class="badge bg-secondary">Không phạt tiền</span>
+                                }
+                                else if (hoaDonPhat == null)
+                                {
+                                    <span class="badge bg-warning text-dark">Chưa có hóa đơn</span>
+                                }
+                                else
+                                {
+                                    <a href="/QuanLyHoaDon/ChiTiet/@hoaDonPhat.MaHoaDon" class="btn btn-outline-primary btn-sm mb-1">
+                                        HĐ #@hoaDonPhat.MaHoaDon
+                                    </a>
+                                    <br />
+                                    <span class="badge bg-secondary">@hoaDonPhat.TrangThai</span>
+                                }
+                            </td>
+
+                            <td>
+                                <a href="/QuanLyViPham/Sua/@item.MaViPham" class="btn btn-warning btn-sm mb-1">Sửa</a>
+
+                                @if (item.SoTienPhat > 0 && hoaDonPhat == null)
+                                {
+                                    <form method="post" action="/QuanLyViPham/TaoHoaDonPhat/@item.MaViPham" style="display:inline;"
+                                          onsubmit="return confirm('Tạo hóa đơn phạt riêng cho vi phạm này?');">
+                                        <button type="submit" class="btn btn-success btn-sm mb-1">Tạo hóa đơn phạt</button>
+                                    </form>
+                                }
+
+                                <form method="post" action="/QuanLyViPham/Xoa/@item.MaViPham" style="display:inline;"
+                                      onsubmit="return confirm('Bạn có chắc muốn xóa vi phạm này không?');">
+                                    <button type="submit" class="btn btn-danger btn-sm mb-1">Xóa</button>
+                                </form>
+                            </td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

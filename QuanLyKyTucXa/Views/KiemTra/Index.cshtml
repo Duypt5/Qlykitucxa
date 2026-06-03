@@ -1,0 +1,26 @@
+﻿@{
+    ViewData["Title"] = "Kiểm tra kết nối";
+}
+
+<div class="container mt-4">
+    <h2>Kiểm tra kết nối cơ sở dữ liệu</h2>
+
+    <div class="alert alert-success mt-3">
+        Kết nối SQL Server thành công.
+    </div>
+
+    <table class="table table-bordered">
+        <tr>
+            <th>Số tài khoản</th>
+            <td>@ViewBag.SoTaiKhoan</td>
+        </tr>
+        <tr>
+            <th>Số sinh viên</th>
+            <td>@ViewBag.SoSinhVien</td>
+        </tr>
+        <tr>
+            <th>Số phòng</th>
+            <td>@ViewBag.SoPhong</td>
+        </tr>
+    </table>
+</div>

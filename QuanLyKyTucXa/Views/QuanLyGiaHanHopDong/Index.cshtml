@@ -1,0 +1,169 @@
+﻿@model List<QuanLyKyTucXa.Models.GiaHanHopDong>
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Quản lý gia hạn hợp đồng";
+
+    var danhSachSinhVien = ViewBag.SinhVien as List<SinhVien>;
+    var danhSachTaiKhoan = ViewBag.TaiKhoan as List<TaiKhoan>;
+    var danhSachHopDong = ViewBag.HopDong as List<HopDongNoiTru>;
+    var danhSachPhong = ViewBag.PhongO as List<PhongO>;
+    var danhSachDot = ViewBag.DotDangKy as List<DotDangKy>;
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Quản lý gia hạn hợp đồng</h2>
+
+        <div>
+            <a href="/QuanTri/Index" class="btn btn-secondary">Quay lại</a>
+            <a href="/QuanLyGiaHanHopDong/Index" class="btn btn-outline-primary">Tất cả</a>
+            <a href="/QuanLyGiaHanHopDong/ChoDuyet" class="btn btn-warning">Chờ duyệt</a>
+        </div>
+    </div>
+
+    @if (TempData["ThanhCong"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["ThanhCong"]
+        </div>
+    }
+
+    @if (TempData["Loi"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Loi"]
+        </div>
+    }
+
+    <div class="alert alert-info">
+        <b>Luồng đúng:</b> Sinh viên gửi yêu cầu gia hạn → admin xem ngày kết thúc cũ → duyệt thì hợp đồng được cộng thêm đúng 1 năm.
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped align-middle">
+            <thead>
+                <tr>
+                    <th>Mã yêu cầu</th>
+                    <th>Sinh viên</th>
+                    <th>Mã SV</th>
+                    <th>Phòng</th>
+                    <th>Đợt gia hạn</th>
+                    <th>Ngày kết thúc cũ</th>
+                    <th>Ngày kết thúc mới</th>
+                    <th>Lý do</th>
+                    <th>Trạng thái</th>
+                    <th>Ngày tạo</th>
+                    <th>Thao tác</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @if (Model == null || Model.Count == 0)
+                {
+                    <tr>
+                        <td colspan="11" class="text-center">
+                            Không có yêu cầu gia hạn nào.
+                        </td>
+                    </tr>
+                }
+                else
+                {
+                    foreach (var item in Model)
+                    {
+                        var sinhVien = danhSachSinhVien?.FirstOrDefault(x => x.MaSinhVien == item.MaSinhVien);
+                        var taiKhoan = danhSachTaiKhoan?.FirstOrDefault(x => x.MaTaiKhoan == sinhVien?.MaTaiKhoan);
+                        var hopDong = danhSachHopDong?.FirstOrDefault(x => x.MaHopDong == item.MaHopDong);
+                        var phong = danhSachPhong?.FirstOrDefault(x => x.MaPhong == hopDong?.MaPhong);
+                        var dot = danhSachDot?.FirstOrDefault(x => x.MaDotDangKy == item.MaDotDangKy);
+                        int soNgayConLai = hopDong == null ? 0 : (hopDong.NgayKetThuc.Date - DateTime.Today).Days;
+
+                        <tr>
+                            <td>@item.MaGiaHan</td>
+                            <td>@(taiKhoan == null ? "" : taiKhoan.HoTen)</td>
+                            <td>@(sinhVien == null ? "" : sinhVien.MaSoSinhVien)</td>
+                            <td>@(phong == null ? "" : phong.TenPhong)</td>
+                            <td>@(dot == null ? "" : dot.TieuDe)</td>
+
+                            <td>
+                                @if (hopDong == null)
+                                {
+                                    <span class="text-muted">Không tìm thấy hợp đồng</span>
+                                }
+                                else
+                                {
+                                    <div>@hopDong.NgayKetThuc.ToString("dd/MM/yyyy")</div>
+
+                                    @if (hopDong.NgayKetThuc.Date < DateTime.Today)
+                                    {
+                                        <span class="badge bg-danger mt-1">Đã hết hạn</span>
+                                    }
+                                    else if (soNgayConLai <= 30)
+                                    {
+                                        <span class="badge bg-warning text-dark mt-1">Sắp hết hạn</span>
+                                        <div class="small text-muted">Còn @soNgayConLai ngày</div>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-success mt-1">Còn hiệu lực</span>
+                                        <div class="small text-muted">Còn @soNgayConLai ngày</div>
+                                    }
+
+                                    <div class="mt-1">
+                                        <a href="/QuanLyHopDongNoiTru/ChiTiet/@hopDong.MaHopDong" class="btn btn-outline-primary btn-sm">
+                                            Xem HĐ
+                                        </a>
+                                    </div>
+                                }
+                            </td>
+
+                            <td>
+                                <b>@item.NgayKetThucMoi.ToString("dd/MM/yyyy")</b>
+                            </td>
+
+                            <td>@item.LyDo</td>
+
+                            <td>
+                                @if (item.TrangThai == "Chờ duyệt")
+                                {
+                                    <span class="badge bg-warning text-dark">Chờ duyệt</span>
+                                }
+                                else if (item.TrangThai == "Đã duyệt")
+                                {
+                                    <span class="badge bg-success">Đã duyệt</span>
+                                }
+                                else if (item.TrangThai == "Từ chối")
+                                {
+                                    <span class="badge bg-danger">Từ chối</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-secondary">@item.TrangThai</span>
+                                }
+                            </td>
+
+                            <td>@item.NgayTao.ToString("dd/MM/yyyy HH:mm")</td>
+
+                            <td>
+                                @if (item.TrangThai == "Chờ duyệt")
+                                {
+                                    <a href="/QuanLyGiaHanHopDong/Duyet/@item.MaGiaHan" class="btn btn-success btn-sm mb-1">
+                                        Duyệt
+                                    </a>
+
+                                    <a href="/QuanLyGiaHanHopDong/TuChoi/@item.MaGiaHan" class="btn btn-danger btn-sm mb-1">
+                                        Từ chối
+                                    </a>
+                                }
+                                else
+                                {
+                                    <span class="text-muted">Đã xử lý</span>
+                                }
+                            </td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

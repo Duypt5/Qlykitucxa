@@ -1,0 +1,322 @@
+﻿@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Trang chủ";
+
+    var dotDangMo = ViewBag.DotDangMo as List<DotDangKy>;
+    var phongConCho = ViewBag.PhongConCho as List<PhongO>;
+    var danhSachKhuNha = ViewBag.KhuNha as List<KhuNha>;
+
+    int? maTaiKhoan = ViewBag.MaTaiKhoan as int?;
+    int? maQuyen = ViewBag.MaQuyen as int?;
+
+    var daDangNhap = maTaiKhoan != null;
+    var laSinhVien = maQuyen == 2;
+}
+
+<div class="landing-page">
+    <div class="landing-orb orb-a"></div>
+    <div class="landing-orb orb-b"></div>
+    <div class="landing-orb orb-c"></div>
+
+    <section class="landing-hero">
+        <div class="container">
+            <div class="landing-hero-grid">
+                <div class="landing-content">
+                    <div class="landing-badge">
+                        HỆ THỐNG QUẢN LÝ KÝ TÚC XÁ
+                    </div>
+
+                    <h1>
+                        Xem phòng ký túc xá
+                        <span>và đăng ký nội trú online</span>
+                    </h1>
+
+                    <p>
+                        Sinh viên có thể xem hình ảnh phòng, giá phòng, số chỗ còn trống
+                        và các đợt đăng ký đang mở. Bạn chỉ cần đăng nhập tài khoản sinh viên
+                        để gửi đơn đăng ký nội trú.
+                    </p>
+
+                    <div class="landing-actions">
+                        @if (!daDangNhap)
+                        {
+                            <a href="/TaiKhoan/DangNhap" class="btn landing-btn-primary">
+                                Đăng nhập để đăng ký
+                            </a>
+
+                            <a href="/TaiKhoan/DangKy" class="btn landing-btn-secondary">
+                                Tạo tài khoản sinh viên
+                            </a>
+                        }
+                        else if (laSinhVien)
+                        {
+                            <a href="#danhSachPhong" class="btn landing-btn-primary">
+                                Chọn phòng đăng ký
+                            </a>
+
+                            <a href="/SinhVien/Index" class="btn landing-btn-secondary">
+                                Vào trang sinh viên
+                            </a>
+                        }
+                        else
+                        {
+                            <a href="#danhSachPhong" class="btn landing-btn-primary">
+                                Xem danh sách phòng
+                            </a>
+
+                            <a href="/QuanTri/Index" class="btn landing-btn-secondary">
+                                Vào trang quản trị
+                            </a>
+                        }
+                    </div>
+
+                    <div class="landing-stats">
+                        <div>
+                            <strong>Online</strong>
+                            <span>Đăng ký nội trú</span>
+                        </div>
+
+                        <div>
+                            <strong>Ảnh phòng</strong>
+                            <span>Xem trực quan</span>
+                        </div>
+
+                        <div>
+                            <strong>QR</strong>
+                            <span>Thanh toán hóa đơn</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="landing-preview">
+                    <div class="preview-card main">
+                        <div class="preview-top">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <div class="preview-title">
+                            Thông tin phòng nổi bật
+                        </div>
+
+                        <div class="preview-room">
+                            <div>
+                                <small>Phòng còn chỗ</small>
+                                <h3>KTX</h3>
+                                <p>Xem ảnh, giá phòng và số lượng còn trống</p>
+                            </div>
+
+                            <div class="preview-price">
+                                Online
+                            </div>
+                        </div>
+
+                        <div class="preview-grid">
+                            <div>
+                                <span>Phòng</span>
+                                <b>@(phongConCho == null ? 0 : phongConCho.Count)</b>
+                            </div>
+
+                            <div>
+                                <span>Đợt mở</span>
+                                <b>@(dotDangMo == null ? 0 : dotDangMo.Count)</b>
+                            </div>
+
+                            <div>
+                                <span>Đăng ký</span>
+                                <b>SV</b>
+                            </div>
+                        </div>
+
+                        <div class="preview-progress">
+                            <div></div>
+                        </div>
+                    </div>
+
+                    <div class="preview-card floating one">
+                        <b>Đăng ký nội trú</b>
+                        <span>Cần đăng nhập sinh viên</span>
+                    </div>
+
+                    <div class="preview-card floating two">
+                        <b>Phòng còn chỗ</b>
+                        <span>Xem công khai</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="landing-public-section">
+        <div class="container">
+            <div class="landing-section-title">
+                <span>ĐỢT ĐĂNG KÝ</span>
+                <h2>Đợt đăng ký nội trú đang mở</h2>
+                <p>
+                    Sinh viên có thể xem các đợt đăng ký. Khi muốn gửi đơn, bạn cần đăng nhập tài khoản sinh viên.
+                </p>
+            </div>
+
+            @if (dotDangMo == null || dotDangMo.Count == 0)
+            {
+                <div class="public-empty-box">
+                    Hiện chưa có đợt đăng ký nội trú nào đang mở.
+                </div>
+            }
+            else
+            {
+                <div class="public-period-grid">
+                    @foreach (var dot in dotDangMo)
+                    {
+                        <div class="public-period-card">
+                            <div class="public-period-icon">
+                                ĐK
+                            </div>
+
+                            <div>
+                                <h4>@dot.TieuDe</h4>
+                                <p>@dot.MoTa</p>
+
+                                <div class="public-date-row">
+                                    <span>@dot.NgayBatDau.ToString("dd/MM/yyyy")</span>
+                                    <i></i>
+                                    <span>@dot.NgayKetThuc.ToString("dd/MM/yyyy")</span>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+        </div>
+    </section>
+
+    <section class="landing-public-section" id="danhSachPhong">
+        <div class="container">
+            <div class="landing-section-title">
+                <span>DANH SÁCH PHÒNG</span>
+                <h2>Phòng ký túc xá còn chỗ</h2>
+                <p>
+                    Xem hình ảnh phòng, khu nhà, giới tính phòng, sức chứa và giá phòng.
+                </p>
+            </div>
+
+            @if (phongConCho == null || phongConCho.Count == 0)
+            {
+                <div class="public-empty-box">
+                    Hiện chưa có phòng còn chỗ.
+                </div>
+            }
+            else
+            {
+                <div class="public-room-grid">
+                    @foreach (var phong in phongConCho)
+                    {
+                        var khu = danhSachKhuNha?.FirstOrDefault(x => x.MaKhuNha == phong.MaKhuNha);
+                        var soChoConLai = phong.SucChua - phong.SoLuongHienTai;
+                        var hinhAnh = string.IsNullOrWhiteSpace(phong.HinhAnh)
+                        ? "/images/phong/phong-mau.jpg"
+                        : phong.HinhAnh;
+
+                        var tiLe = phong.SucChua > 0
+                        ? (int)Math.Round((double)phong.SoLuongHienTai / phong.SucChua * 100)
+                        : 0;
+
+                        <div class="public-room-card">
+                            <div class="public-room-image">
+                                <img src="@hinhAnh" alt="Ảnh phòng @phong.TenPhong" />
+
+                                <div class="public-room-badges">
+                                    @if (phong.GioiTinhPhong == "Nam")
+                                    {
+                                        <span class="public-badge blue">Nam</span>
+                                    }
+                                    else if (phong.GioiTinhPhong == "Nữ")
+                                    {
+                                        <span class="public-badge pink">Nữ</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="public-badge gray">Khác</span>
+                                    }
+
+                                    <span class="public-badge green">@phong.TrangThai</span>
+                                </div>
+                            </div>
+
+                            <div class="public-room-body">
+                                <div class="public-room-head">
+                                    <div>
+                                        <h4>@phong.TenPhong</h4>
+                                        <p>@(khu == null ? "Khu nhà" : khu.TenKhuNha)</p>
+                                    </div>
+
+                                    <div class="public-room-price">
+                                        @phong.GiaPhongThang.ToString("N0") đ
+                                        <small>/ năm</small>
+                                    </div>
+                                </div>
+
+                                <div class="public-room-type">
+                                    @(string.IsNullOrWhiteSpace(phong.LoaiPhong) ? "Phòng ký túc xá" : phong.LoaiPhong)
+                                </div>
+
+                                <div class="public-room-info">
+                                    <div>
+                                        <span>Số lượng</span>
+                                        <strong>@phong.SoLuongHienTai / @phong.SucChua</strong>
+                                    </div>
+
+                                    <div>
+                                        <span>Còn trống</span>
+                                        <strong>@soChoConLai chỗ</strong>
+                                    </div>
+                                </div>
+
+                                <div class="public-progress-wrap">
+                                    <div class="public-progress-label">
+                                        <span>Mức sử dụng</span>
+                                        <span>@tiLe%</span>
+                                    </div>
+
+                                    <div class="public-progress">
+                                        <div style="width:@tiLe%;"></div>
+                                    </div>
+                                </div>
+
+                                @if (!daDangNhap)
+                                {
+                                    <a href="/TaiKhoan/DangNhap" class="btn landing-btn-primary w-100 mt-3">
+                                        Đăng nhập để đăng ký
+                                    </a>
+                                }
+                                else if (laSinhVien)
+                                {
+                                    if (dotDangMo == null || dotDangMo.Count == 0)
+                                    {
+                                        <button class="btn btn-secondary w-100 mt-3" disabled>
+                                            Chưa có đợt đăng ký
+                                        </button>
+                                    }
+                                    else
+                                    {
+                                        <a href="/DangKyNoiTru/Tao?maPhong=@phong.MaPhong" class="btn landing-btn-primary w-100 mt-3">
+                                            Đăng ký phòng này
+                                        </a>
+                                    }
+                                }
+                                else
+                                {
+                                    <button class="btn btn-secondary w-100 mt-3" disabled>
+                                        Chỉ sinh viên mới được đăng ký
+                                    </button>
+                                }
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+        </div>
+    </section>
+</div>

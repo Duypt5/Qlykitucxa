@@ -1,0 +1,78 @@
+﻿@model List<QuanLyKyTucXa.Models.ThietBi>
+
+@{
+    ViewData["Title"] = "Quản lý thiết bị";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Quản lý thiết bị</h2>
+
+        <div>
+            <a href="/QuanTri/Index" class="btn btn-secondary">Quay lại</a>
+            <a href="/QuanLyThietBi/PhanBo" class="btn btn-info">Phân bổ thiết bị</a>
+            <a href="/QuanLyThietBi/Tao" class="btn btn-primary">Thêm thiết bị</a>
+        </div>
+    </div>
+
+    @if (TempData["ThanhCong"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["ThanhCong"]
+        </div>
+    }
+
+    @if (TempData["Loi"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Loi"]
+        </div>
+    }
+
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Mã thiết bị</th>
+                <th>Tên thiết bị</th>
+                <th>Mô tả</th>
+                <th>Thao tác</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @if (Model.Count == 0)
+            {
+                <tr>
+                    <td colspan="4" class="text-center">
+                        Chưa có thiết bị nào.
+                    </td>
+                </tr>
+            }
+            else
+            {
+                foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.MaThietBi</td>
+                        <td>@item.TenThietBi</td>
+                        <td>@item.MoTa</td>
+                        <td>
+                            <a href="/QuanLyThietBi/Sua/@item.MaThietBi" class="btn btn-warning btn-sm">
+                                Sửa
+                            </a>
+
+                            <form method="post"
+                                  action="/QuanLyThietBi/Xoa/@item.MaThietBi"
+                                  style="display:inline;"
+                                  onsubmit="return confirm('Bạn có chắc muốn xóa thiết bị này không?');">
+                                <button type="submit" class="btn btn-danger btn-sm">
+                                    Xóa
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+</div>

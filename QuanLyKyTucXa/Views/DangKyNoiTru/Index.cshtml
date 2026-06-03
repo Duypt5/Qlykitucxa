@@ -1,0 +1,128 @@
+﻿@model List<QuanLyKyTucXa.Models.DangKyNoiTru>
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Lịch sử đăng ký nội trú";
+
+    var danhSachDot = ViewBag.DotDangKy as List<DotDangKy>;
+    var danhSachPhong = ViewBag.PhongO as List<PhongO>;
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Lịch sử đăng ký nội trú</h2>
+
+        <div>
+            <a href="/SinhVien/Index" class="btn btn-secondary">Quay lại</a>
+            <a href="/DangKyNoiTru/Tao" class="btn btn-primary">Đăng ký nội trú</a>
+        </div>
+    </div>
+
+    @if (TempData["ThanhCong"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["ThanhCong"]
+        </div>
+    }
+
+    @if (TempData["Loi"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Loi"]
+        </div>
+    }
+
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Mã đơn</th>
+                <th>Đợt đăng ký</th>
+                <th>Phòng muốn ở</th>
+                <th>Lý do đăng ký</th>
+                <th>Trạng thái</th>
+                <th>Phản hồi quản lý</th>
+                <th>Ngày tạo</th>
+                <th>Ngày duyệt</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @if (Model == null || Model.Count == 0)
+            {
+                <tr>
+                    <td colspan="8" class="text-center">
+                        Bạn chưa có đơn đăng ký nội trú nào.
+                    </td>
+                </tr>
+            }
+            else
+            {
+                foreach (var item in Model)
+                {
+                    var dot = danhSachDot?.FirstOrDefault(x => x.MaDotDangKy == item.MaDotDangKy);
+                    var phong = item.MaPhongMuonO == null
+                    ? null
+                    : danhSachPhong?.FirstOrDefault(x => x.MaPhong == item.MaPhongMuonO);
+
+                    <tr>
+                        <td>@item.MaDangKy</td>
+
+                        <td>@(dot == null ? "" : dot.TieuDe)</td>
+
+                        <td>@(phong == null ? "" : phong.TenPhong)</td>
+
+                        <td>@item.LyDo</td>
+
+                        <td>
+                            @if (item.TrangThai == "Chờ duyệt")
+                            {
+                                <span class="badge bg-warning text-dark">Chờ duyệt</span>
+                            }
+                            else if (item.TrangThai == "Đã duyệt")
+                            {
+                                <span class="badge bg-success">Đã duyệt</span>
+                            }
+                            else if (item.TrangThai == "Từ chối")
+                            {
+                                <span class="badge bg-danger">Từ chối</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary">@item.TrangThai</span>
+                            }
+                        </td>
+
+                        <td>
+                            @if (item.TrangThai == "Từ chối")
+                            {
+                                <div class="alert alert-danger mb-0 py-2">
+                                    <b>Lý do từ chối:</b>
+                                    <br />
+                                    @(string.IsNullOrWhiteSpace(item.GhiChuQuanLy) ? "Quản lý chưa nhập lý do." : item.GhiChuQuanLy)
+                                </div>
+                            }
+                            else if (item.TrangThai == "Đã duyệt")
+                            {
+                                <div class="alert alert-success mb-0 py-2">
+                                    @(string.IsNullOrWhiteSpace(item.GhiChuQuanLy) ? "Đơn đã được duyệt." : item.GhiChuQuanLy)
+                                </div>
+                            }
+                            else
+                            {
+                                <span class="text-muted">
+                                    Chưa có phản hồi.
+                                </span>
+                            }
+                        </td>
+
+                        <td>@item.NgayTao.ToString("dd/MM/yyyy HH:mm")</td>
+
+                        <td>
+                            @(item.NgayDuyet == null ? "" : item.NgayDuyet.Value.ToString("dd/MM/yyyy HH:mm"))
+                        </td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+</div>

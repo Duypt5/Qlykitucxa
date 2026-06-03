@@ -1,0 +1,91 @@
+﻿@model QuanLyKyTucXa.Models.DangKyNoiTru
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Tạo đơn đăng ký nội trú";
+
+    var phongDaChon = ViewBag.PhongDaChon as PhongO;
+}
+
+<div class="container mt-4">
+    <h2>Đăng ký nội trú</h2>
+
+    @if (phongDaChon != null)
+    {
+        var hinhAnh = string.IsNullOrWhiteSpace(phongDaChon.HinhAnh)
+        ? "/images/phong/phong-mau.jpg"
+        : phongDaChon.HinhAnh;
+
+        <div class="current-room-card mb-4">
+            <div class="current-room-image" style="background-image: url('@hinhAnh');"></div>
+
+            <div class="current-room-content">
+                <span class="hero-label">PHÒNG BẠN ĐÃ CHỌN</span>
+                <h3>@phongDaChon.TenPhong</h3>
+                <p>@phongDaChon.LoaiPhong</p>
+
+                <div class="current-room-meta">
+                    <div>
+                        <span>Dành cho</span>
+                        <b>@phongDaChon.GioiTinhPhong</b>
+                    </div>
+
+                    <div>
+                        <span>Số lượng</span>
+                        <b>@phongDaChon.SoLuongHienTai / @phongDaChon.SucChua</b>
+                    </div>
+
+                    <div>
+                        <span>Giá phòng</span>
+                        <b>@phongDaChon.GiaPhongThang.ToString("N0") đ</b>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+
+    <div class="card mt-3">
+        <div class="card-header">
+            Thông tin đăng ký
+        </div>
+
+        <div class="card-body">
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="alert alert-danger">
+                    <div asp-validation-summary="All"></div>
+                </div>
+            }
+
+            <form method="post" asp-action="Tao">
+                <div class="mb-3">
+                    <label class="form-label">Đợt đăng ký</label>
+                    <select asp-for="MaDotDangKy" asp-items="ViewBag.MaDotDangKy" class="form-select">
+                        <option value="">-- Chọn đợt đăng ký --</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Phòng muốn ở</label>
+                    <select asp-for="MaPhongMuonO" asp-items="ViewBag.MaPhongMuonO" class="form-select">
+                        <option value="">-- Chọn phòng --</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Lý do đăng ký</label>
+                    <textarea asp-for="LyDo" class="form-control" rows="4"
+                              placeholder="Ví dụ: Em muốn ở ký túc xá để thuận tiện cho việc học tập."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Gửi đơn đăng ký
+                </button>
+
+                <a href="/SinhVien/Index" class="btn btn-secondary">
+                    Quay lại trang sinh viên
+                </a>
+            </form>
+        </div>
+    </div>
+</div>

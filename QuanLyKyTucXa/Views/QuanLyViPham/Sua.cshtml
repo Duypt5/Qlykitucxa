@@ -1,0 +1,63 @@
+﻿@model QuanLyKyTucXa.Models.ViPham
+
+@{
+    ViewData["Title"] = "Sửa vi phạm";
+}
+
+<div class="container mt-4">
+    <h2>Sửa vi phạm sinh viên</h2>
+
+    <div class="card mt-3">
+        <div class="card-header">
+            Thông tin vi phạm
+        </div>
+
+        <div class="card-body">
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="alert alert-danger">
+                    <div asp-validation-summary="All"></div>
+                </div>
+            }
+
+            <form method="post" asp-action="Sua">
+                <input type="hidden" asp-for="MaViPham" />
+
+                <div class="mb-3">
+                    <label class="form-label">Sinh viên</label>
+                    <select asp-for="MaSinhVien" asp-items="ViewBag.MaSinhVien" class="form-select">
+                        <option value="">-- Chọn sinh viên --</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Tiêu đề vi phạm</label>
+                    <input asp-for="TieuDe" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Nội dung vi phạm</label>
+                    <textarea asp-for="NoiDung" class="form-control" rows="4"></textarea>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Số tiền phạt</label>
+                    <input asp-for="SoTienPhat" type="number" class="form-control" min="0" step="1000" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Ngày vi phạm</label>
+                    <input asp-for="NgayViPham" type="date" class="form-control" />
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Cập nhật
+                </button>
+
+                <a href="/QuanLyViPham/Index" class="btn btn-secondary">
+                    Quay lại
+                </a>
+            </form>
+        </div>
+    </div>
+</div>

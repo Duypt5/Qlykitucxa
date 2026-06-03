@@ -1,0 +1,212 @@
+﻿@model List<QuanLyKyTucXa.Models.ViPham>
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Thống kê sinh viên vi phạm";
+
+    var danhSachSinhVien = ViewBag.SinhVien as List<SinhVien>;
+    var danhSachTaiKhoan = ViewBag.TaiKhoan as List<TaiKhoan>;
+    var danhSachPhong = ViewBag.PhongO as List<PhongO>;
+    var danhSachHopDong = ViewBag.HopDongNoiTru as List<HopDongNoiTru>;
+
+    int thang = ViewBag.Thang == null ? DateTime.Today.Month : Convert.ToInt32(ViewBag.Thang);
+    int nam = ViewBag.Nam == null ? DateTime.Today.Year : Convert.ToInt32(ViewBag.Nam);
+    string tuKhoa = ViewBag.TuKhoa as string ?? "";
+
+    int tongSoViPham = ViewBag.TongSoViPham == null ? 0 : Convert.ToInt32(ViewBag.TongSoViPham);
+    int tongSinhVienViPham = ViewBag.TongSinhVienViPham == null ? 0 : Convert.ToInt32(ViewBag.TongSinhVienViPham);
+    int soViPhamCoTienPhat = ViewBag.SoViPhamCoTienPhat == null ? 0 : Convert.ToInt32(ViewBag.SoViPhamCoTienPhat);
+    decimal tongTienPhat = ViewBag.TongTienPhat == null ? 0 : Convert.ToDecimal(ViewBag.TongTienPhat);
+}
+
+<div class="container-fluid mt-4 px-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <div>
+            <h2 class="text-white mb-1">Thống kê sinh viên vi phạm</h2>
+            <p class="text-secondary mb-0">
+                Xem sinh viên vi phạm theo tháng, lý do vi phạm và tổng tiền phạt.
+            </p>
+        </div>
+
+        <div>
+            <a href="/QuanTri/Index" class="btn btn-secondary">Quay lại</a>
+            <a href="/ThongKe/DoanhThu" class="btn btn-success">Thống kê doanh thu</a>
+        </div>
+    </div>
+
+    <div class="card border-0 shadow-sm mb-4">
+        <div class="card-header fw-bold">
+            Bộ lọc vi phạm
+        </div>
+
+        <div class="card-body">
+            <form method="get" action="/ThongKe/ViPham" class="row g-3 align-items-end">
+                <div class="col-md-2">
+                    <label class="form-label text-dark">Tháng</label>
+                    <select name="thang" class="form-select">
+                        @for (int i = 1; i <= 12; i++)
+                        {
+                            if (i == thang)
+                            {
+                                <option value="@i" selected>Tháng @i</option>
+                            }
+                            else
+                            {
+                                <option value="@i">Tháng @i</option>
+                            }
+                        }
+                    </select>
+                </div>
+
+                <div class="col-md-2">
+                    <label class="form-label text-dark">Năm</label>
+                    <input type="number"
+                           name="nam"
+                           value="@nam"
+                           min="2000"
+                           max="2100"
+                           class="form-control" />
+                </div>
+
+                <div class="col-md-5">
+                    <label class="form-label text-dark">Tìm kiếm</label>
+                    <input type="text"
+                           name="tuKhoa"
+                           value="@tuKhoa"
+                           class="form-control"
+                           placeholder="Tên sinh viên, mã sinh viên, tiêu đề, lý do vi phạm..." />
+                </div>
+
+                <div class="col-md-3">
+                    <button type="submit" class="btn btn-primary">
+                        Lọc thống kê
+                    </button>
+
+                    <a href="/ThongKe/ViPham" class="btn btn-outline-secondary">
+                        Tháng hiện tại
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="row g-3 mb-4">
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body">
+                    <span class="text-muted">Tổng số vi phạm</span>
+                    <h3 class="mb-0">@tongSoViPham</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body">
+                    <span class="text-muted">Số sinh viên vi phạm</span>
+                    <h3 class="text-warning mb-0">@tongSinhVienViPham</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body">
+                    <span class="text-muted">Vi phạm có tiền phạt</span>
+                    <h3 class="text-danger mb-0">@soViPhamCoTienPhat</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body">
+                    <span class="text-muted">Tổng tiền phạt</span>
+                    <h3 class="text-danger mb-0">@tongTienPhat.ToString("N0") đ</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card border-0 shadow-sm">
+        <div class="card-header fw-bold">
+            Danh sách sinh viên vi phạm tháng @thang/@nam
+        </div>
+
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped align-middle">
+                    <thead>
+                        <tr>
+                            <th>Mã VP</th>
+                            <th>Sinh viên</th>
+                            <th>Mã SV</th>
+                            <th>Phòng</th>
+                            <th>Ngày vi phạm</th>
+                            <th>Tiêu đề</th>
+                            <th>Lý do / Nội dung</th>
+                            <th>Tiền phạt</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        @if (Model == null || Model.Count == 0)
+                        {
+                            <tr>
+                                <td colspan="8" class="text-center">
+                                    Không có sinh viên vi phạm trong tháng này.
+                                </td>
+                            </tr>
+                        }
+                        else
+                        {
+                            foreach (var item in Model)
+                            {
+                                var sinhVien = danhSachSinhVien?.FirstOrDefault(x => x.MaSinhVien == item.MaSinhVien);
+                                var taiKhoan = danhSachTaiKhoan?.FirstOrDefault(x => x.MaTaiKhoan == sinhVien?.MaTaiKhoan);
+
+                                var hopDong = danhSachHopDong?
+                                .Where(x =>
+                                x.MaSinhVien == item.MaSinhVien &&
+                                x.TrangThai == "Đang hiệu lực")
+                                .OrderByDescending(x => x.NgayTao)
+                                .FirstOrDefault();
+
+                                var phong = danhSachPhong?.FirstOrDefault(x => x.MaPhong == hopDong?.MaPhong);
+
+                                <tr>
+                                    <td>
+                                        <b>#@item.MaViPham</b>
+                                    </td>
+
+                                    <td>@(taiKhoan == null ? "" : taiKhoan.HoTen)</td>
+
+                                    <td>@(sinhVien == null ? "" : sinhVien.MaSoSinhVien)</td>
+
+                                    <td>@(phong == null ? "Không có" : phong.TenPhong)</td>
+
+                                    <td>@item.NgayViPham.ToString("dd/MM/yyyy")</td>
+
+                                    <td>@item.TieuDe</td>
+
+                                    <td>@item.NoiDung</td>
+
+                                    <td>
+                                        @if (item.SoTienPhat > 0)
+                                        {
+                                            <b class="text-danger">@item.SoTienPhat.ToString("N0") đ</b>
+                                        }
+                                        else
+                                        {
+                                            <span>0 đ</span>
+                                        }
+                                    </td>
+                                </tr>
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

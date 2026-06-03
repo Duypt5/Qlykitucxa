@@ -1,0 +1,544 @@
+﻿@{
+    ViewData["Title"] = "Đăng ký tài khoản sinh viên";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <title>Đăng ký tài khoản sinh viên</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: radial-gradient(circle at top left, rgba(37, 99, 235, 0.35), transparent 32%), radial-gradient(circle at bottom right, rgba(6, 182, 212, 0.28), transparent 32%), linear-gradient(135deg, #020617, #0f172a 45%, #111827);
+            color: #0f172a;
+            padding: 32px 18px;
+        }
+
+        .page {
+            max-width: 1180px;
+            margin: 0 auto;
+        }
+
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+
+        .brand {
+            color: #fff;
+            font-weight: 900;
+            font-size: 22px;
+            letter-spacing: -0.5px;
+        }
+
+        .login-link {
+            text-decoration: none;
+            color: #fff;
+            font-weight: 800;
+            padding: 12px 18px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            transition: 0.2s;
+        }
+
+            .login-link:hover {
+                background: rgba(255, 255, 255, 0.18);
+            }
+
+        .register-shell {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            min-height: 760px;
+            border-radius: 34px;
+            overflow: hidden;
+            background: rgba(255,255,255,0.94);
+            box-shadow: 0 35px 90px rgba(0,0,0,0.45);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .left-panel {
+            position: relative;
+            padding: 46px;
+            color: #fff;
+            background: linear-gradient(160deg, rgba(37, 99, 235, 0.96), rgba(6, 182, 212, 0.86)), url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+            .left-panel::before {
+                content: "";
+                position: absolute;
+                inset: 0;
+                background: linear-gradient(160deg, rgba(15,23,42,0.28), rgba(15,23,42,0.1));
+            }
+
+        .left-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .badge {
+            display: inline-flex;
+            padding: 9px 14px;
+            border-radius: 999px;
+            background: rgba(255,255,255,0.18);
+            border: 1px solid rgba(255,255,255,0.28);
+            font-size: 13px;
+            font-weight: 900;
+            letter-spacing: 0.5px;
+            margin-bottom: 22px;
+        }
+
+        .left-panel h1 {
+            font-size: 44px;
+            line-height: 1.12;
+            font-weight: 950;
+            letter-spacing: -1.5px;
+            margin-bottom: 18px;
+        }
+
+        .left-panel p {
+            color: rgba(255,255,255,0.9);
+            font-size: 16px;
+            line-height: 1.7;
+            max-width: 430px;
+        }
+
+        .feature-list {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            gap: 14px;
+        }
+
+        .feature {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+            padding: 16px;
+            border-radius: 20px;
+            background: rgba(255,255,255,0.14);
+            border: 1px solid rgba(255,255,255,0.18);
+            backdrop-filter: blur(12px);
+        }
+
+        .feature-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 14px;
+            background: rgba(255,255,255,0.22);
+            display: grid;
+            place-items: center;
+            flex: 0 0 auto;
+            font-size: 18px;
+        }
+
+        .feature b {
+            display: block;
+            font-size: 15px;
+            margin-bottom: 4px;
+        }
+
+        .feature span {
+            color: rgba(255,255,255,0.82);
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        .right-panel {
+            padding: 42px 44px;
+            background: #ffffff;
+            overflow-y: auto;
+            max-height: 860px;
+        }
+
+        .form-title {
+            margin-bottom: 28px;
+        }
+
+            .form-title h2 {
+                font-size: 34px;
+                font-weight: 950;
+                color: #0f172a;
+                letter-spacing: -1px;
+                margin-bottom: 8px;
+            }
+
+            .form-title p {
+                color: #64748b;
+                line-height: 1.6;
+                font-size: 15px;
+            }
+
+        .alert {
+            padding: 14px 16px;
+            border-radius: 18px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .alert-danger {
+            background: #fee2e2;
+            color: #991b1b;
+            border: 1px solid #fecaca;
+        }
+
+        .section {
+            margin-bottom: 28px;
+        }
+
+        .section-head {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+
+        .section-number {
+            width: 34px;
+            height: 34px;
+            border-radius: 12px;
+            background: #dbeafe;
+            color: #1d4ed8;
+            display: grid;
+            place-items: center;
+            font-weight: 950;
+        }
+
+        .section h3 {
+            font-size: 20px;
+            color: #0f172a;
+            font-weight: 900;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .form-group.full {
+            grid-column: 1 / -1;
+        }
+
+        label {
+            display: block;
+            font-size: 14px;
+            font-weight: 800;
+            color: #334155;
+            margin-bottom: 8px;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            border: 1px solid #dbe3ef;
+            background: #f8fafc;
+            border-radius: 16px;
+            padding: 14px 15px;
+            font-size: 15px;
+            color: #0f172a;
+            outline: none;
+            transition: 0.2s;
+            font-family: inherit;
+        }
+
+        input,
+        select {
+            height: 52px;
+        }
+
+        textarea {
+            min-height: 105px;
+            resize: vertical;
+        }
+
+            input:focus,
+            select:focus,
+            textarea:focus {
+                background: #fff;
+                border-color: #2563eb;
+                box-shadow: 0 0 0 4px rgba(37,99,235,0.13);
+            }
+
+        .hint {
+            margin-top: 6px;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        .actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-top: 8px;
+        }
+
+        .btn-submit {
+            height: 54px;
+            border: none;
+            border-radius: 18px;
+            background: linear-gradient(135deg, #2563eb, #06b6d4);
+            color: white;
+            font-size: 16px;
+            font-weight: 900;
+            cursor: pointer;
+            box-shadow: 0 16px 35px rgba(37,99,235,0.25);
+            transition: 0.2s;
+        }
+
+            .btn-submit:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 20px 40px rgba(37,99,235,0.32);
+            }
+
+        .btn-cancel {
+            height: 54px;
+            border-radius: 18px;
+            border: 1px solid #cbd5e1;
+            background: #fff;
+            color: #334155;
+            font-weight: 900;
+            text-decoration: none;
+            display: grid;
+            place-items: center;
+            transition: 0.2s;
+        }
+
+            .btn-cancel:hover {
+                background: #f1f5f9;
+            }
+
+        .bottom-note {
+            margin-top: 18px;
+            text-align: center;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        @@media (max-width: 980px) {
+            .register-shell {
+                grid-template-columns: 1fr;
+            }
+
+            .left-panel {
+                min-height: 360px;
+            }
+
+            .right-panel {
+                max-height: none;
+            }
+        }
+
+        @@media (max-width: 650px) {
+            body {
+                padding: 18px 10px;
+            }
+
+            .topbar {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .left-panel {
+                padding: 30px 24px;
+            }
+
+                .left-panel h1 {
+                    font-size: 34px;
+                }
+
+            .right-panel {
+                padding: 30px 22px;
+            }
+
+            .form-grid,
+            .actions {
+                grid-template-columns: 1fr;
+            }
+
+            .register-shell {
+                border-radius: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page">
+        <div class="topbar">
+            <div class="brand">Quản lý ký túc xá</div>
+            <a href="/TaiKhoan/DangNhap" class="login-link">Đã có tài khoản? Đăng nhập</a>
+        </div>
+
+        <div class="register-shell">
+            <aside class="left-panel">
+                <div class="left-content">
+                    <div class="badge">SINH VIÊN NỘI TRÚ</div>
+                    <h1>Tạo tài khoản để bắt đầu đăng ký ký túc xá.</h1>
+                    <p>
+                        Quản lý hồ sơ, đăng ký phòng, theo dõi hóa đơn, dịch vụ cá nhân
+                        và các thông báo nội trú ngay trong một hệ thống.
+                    </p>
+                </div>
+
+                <div class="feature-list">
+                    <div class="feature">
+                        <div class="feature-icon">🏠</div>
+                        <div>
+                            <b>Đăng ký nội trú</b>
+                            <span>Chọn đợt đăng ký, gửi đơn và theo dõi trạng thái xét duyệt.</span>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon">💳</div>
+                        <div>
+                            <b>Hóa đơn rõ ràng</b>
+                            <span>Xem tiền phòng, dịch vụ, vi phạm và thanh toán từng hóa đơn.</span>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon">🔔</div>
+                        <div>
+                            <b>Theo dõi nhanh</b>
+                            <span>Nắm được phòng hiện tại, hợp đồng, gia hạn và thông tin cá nhân.</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <main class="right-panel">
+                <div class="form-title">
+                    <h2>Đăng ký tài khoản</h2>
+                    <p>Nhập đầy đủ thông tin để tạo tài khoản sinh viên sử dụng hệ thống ký túc xá.</p>
+                </div>
+
+                @if (TempData["Loi"] != null)
+                {
+                    <div class="alert alert-danger">
+                        @TempData["Loi"]
+                    </div>
+                }
+
+                @if (ViewBag.Loi != null)
+                {
+                    <div class="alert alert-danger">
+                        @ViewBag.Loi
+                    </div>
+                }
+
+                <form method="post" asp-action="DangKy">
+                    <div class="section">
+                        <div class="section-head">
+                            <div class="section-number">1</div>
+                            <h3>Thông tin tài khoản</h3>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group full">
+                                <label>Họ tên</label>
+                                <input type="text" name="hoTen" placeholder="Nhập họ tên" />
+                            </div>
+
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" name="email" placeholder="Ví dụ: sinhvien@gmail.com" />
+                            </div>
+
+                            <div class="form-group">
+                                <label>Số điện thoại</label>
+                                <input type="text" name="soDienThoai" placeholder="Ví dụ: 0912345678" />
+                            </div>
+
+                            <div class="form-group">
+                                <label>Mật khẩu</label>
+                                <input type="password" name="matKhau" placeholder="Nhập mật khẩu" />
+                                <div class="hint">Mật khẩu phải có ít nhất 6 ký tự.</div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Nhập lại mật khẩu</label>
+                                <input type="password" name="nhapLaiMatKhau" placeholder="Nhập lại mật khẩu" />
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-head">
+                            <div class="section-number">2</div>
+                            <h3>Thông tin sinh viên</h3>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Mã số sinh viên</label>
+                                <input type="text" name="maSoSinhVien" placeholder="Ví dụ: 5801743078" />
+                                <div class="hint">Mã sinh viên gồm 10 chữ số, không bắt đầu bằng 0.</div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Giới tính</label>
+                                <select name="gioiTinh">
+                                    <option value="">-- Chọn giới tính --</option>
+                                    <option value="Nam">Nam</option>
+                                    <option value="Nữ">Nữ</option>
+                                    <option value="Khác">Khác</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Ngày sinh</label>
+                                <input type="date" name="ngaySinh" />
+                            </div>
+
+                            <div class="form-group">
+                                <label>Lớp</label>
+                                <input type="text" name="lop" placeholder="Ví dụ: CNTT02" />
+                            </div>
+
+                            <div class="form-group">
+                                <label>Khoa</label>
+                                <input type="text" name="khoa" placeholder="Ví dụ: Công nghệ thông tin" />
+                            </div>
+
+                            <div class="form-group full">
+                                <label>Địa chỉ</label>
+                                <textarea name="diaChi" placeholder="Nhập địa chỉ hiện tại"></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="actions">
+                        <button type="submit" class="btn-submit">Tạo tài khoản</button>
+                        <a href="/TaiKhoan/DangNhap" class="btn-cancel">Quay lại đăng nhập</a>
+                    </div>
+
+                    <div class="bottom-note">
+                        Sau khi đăng ký thành công, bạn có thể đăng nhập và gửi đơn đăng ký nội trú.
+                    </div>
+                </form>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

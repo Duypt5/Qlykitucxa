@@ -1,0 +1,73 @@
+﻿@model QuanLyKyTucXa.Models.GiaHanHopDong
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Gửi yêu cầu gia hạn";
+
+    var hopDong = ViewBag.HopDong as HopDongNoiTru;
+    var phong = ViewBag.Phong as PhongO;
+}
+
+<div class="container mt-4">
+    <h2>Gửi yêu cầu gia hạn hợp đồng</h2>
+
+    <div class="card mt-3 mb-3">
+        <div class="card-header">
+            Hợp đồng hiện tại
+        </div>
+
+        <div class="card-body">
+            <p><b>Mã hợp đồng:</b> @(hopDong == null ? "" : hopDong.MaHopDong)</p>
+            <p><b>Phòng:</b> @(phong == null ? "" : phong.TenPhong)</p>
+            <p><b>Ngày bắt đầu:</b> @(hopDong == null ? "" : hopDong.NgayBatDau.ToString("dd/MM/yyyy"))</p>
+            <p><b>Ngày kết thúc hiện tại:</b> @(hopDong == null ? "" : hopDong.NgayKetThuc.ToString("dd/MM/yyyy"))</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            Thông tin gia hạn
+        </div>
+
+        <div class="card-body">
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="alert alert-danger">
+                    <div asp-validation-summary="All"></div>
+                </div>
+            }
+
+            <form method="post" asp-action="Tao">
+                <input type="hidden" asp-for="MaHopDong" />
+                <input type="hidden" asp-for="MaSinhVien" />
+
+                <div class="mb-3">
+                    <label class="form-label">Đợt gia hạn</label>
+                    <select asp-for="MaDotDangKy" asp-items="ViewBag.MaDotDangKy" class="form-select">
+                        <option value="">-- Chọn đợt gia hạn --</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Ngày kết thúc mới</label>
+                    <input type="date" asp-for="NgayKetThucMoi" class="form-control" readonly />
+                    <small class="text-muted">Gia hạn hợp đồng bắt buộc thêm đúng 1 năm, không được tự chọn số tháng khác.</small>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Lý do gia hạn</label>
+                    <textarea asp-for="LyDo" class="form-control" rows="4"
+                              placeholder="Nhập lý do muốn gia hạn hợp đồng"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Gửi yêu cầu gia hạn
+                </button>
+
+                <a href="/GiaHanHopDong/Index" class="btn btn-secondary">
+                    Quay lại
+                </a>
+            </form>
+        </div>
+    </div>
+</div>

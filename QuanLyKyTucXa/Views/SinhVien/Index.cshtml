@@ -1,0 +1,454 @@
+﻿@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Trang sinh viên";
+
+    var sinhVien = ViewBag.SinhVien as SinhVien;
+    var hopDong = ViewBag.HopDong as HopDongNoiTru;
+    var phongHienTai = ViewBag.PhongHienTai as PhongO;
+    var donDangKyMoiNhat = ViewBag.DonDangKyMoiNhat as DangKyNoiTru;
+
+    var dotDangMo = ViewBag.DotDangMo as List<DotDangKy>;
+    var phongConCho = ViewBag.PhongConCho as List<PhongO>;
+    var danhSachKhuNha = ViewBag.KhuNha as List<KhuNha>;
+
+    var coDonChoDuyet = donDangKyMoiNhat != null && donDangKyMoiNhat.TrangThai == "Chờ duyệt";
+    var coPhong = hopDong != null && phongHienTai != null;
+
+    var hoTen = ViewBag.HoTen as string ?? "Sinh viên";
+    var chuCaiDau = string.IsNullOrWhiteSpace(hoTen) ? "S" : hoTen.Trim().Substring(0, 1).ToUpper();
+}
+
+<div class="vip-student-page">
+    <div class="vip-bg-orb orb-1"></div>
+    <div class="vip-bg-orb orb-2"></div>
+    <div class="vip-bg-orb orb-3"></div>
+
+    <div class="container vip-container py-4 py-lg-5">
+
+        <div class="vip-hero mb-4">
+            <div class="vip-hero-left">
+                <div class="vip-kicker">
+                    <span></span>
+                    HỆ THỐNG QUẢN LÝ KÝ TÚC XÁ
+                </div>
+
+                <h1>Xin chào, @hoTen</h1>
+
+                @if (!coPhong && !coDonChoDuyet)
+                {
+                    <p>
+                        Bạn chưa có phòng nội trú. Hãy chọn phòng phù hợp,
+                        gửi đơn đăng ký và chờ quản trị viên xét duyệt.
+                    </p>
+                }
+                else if (coDonChoDuyet)
+                {
+                    <p>
+                        Đơn đăng ký nội trú của bạn đang được xử lý.
+                        Hãy theo dõi trạng thái duyệt tại lịch sử đăng ký.
+                    </p>
+                }
+                else
+                {
+                    <p>
+                        Quản lý phòng ở, hóa đơn, dịch vụ cá nhân, yêu cầu chuyển phòng
+                        và các thông báo nội trú trên một giao diện hiện đại.
+                    </p>
+                }
+
+                <div class="vip-hero-actions">
+                    @if (!coPhong)
+                    {
+                        <a href="/DangKyNoiTru/Index" class="btn vip-btn-primary">
+                            Đăng ký nội trú
+                        </a>
+
+                        <a href="#vip-danh-sach-phong" class="btn vip-btn-ghost">
+                            Xem phòng còn chỗ
+                        </a>
+                    }
+                    else
+                    {
+                        <a href="/HoaDon/Index" class="btn vip-btn-primary">
+                            Xem hóa đơn
+                        </a>
+
+                        <a href="/DichVuCaNhan/Index" class="btn vip-btn-ghost">
+                            Dịch vụ cá nhân
+                        </a>
+                    }
+                </div>
+            </div>
+
+            <div class="vip-hero-right">
+                <div class="vip-status-panel">
+                    <div class="vip-status-avatar">
+                        @chuCaiDau
+                    </div>
+
+                    <div>
+                        <span>Trạng thái hiện tại</span>
+
+                        @if (!coPhong && !coDonChoDuyet)
+                        {
+                            <strong class="vip-text-danger">Chưa có phòng</strong>
+                        }
+                        else if (coDonChoDuyet)
+                        {
+                            <strong class="vip-text-warning">Chờ duyệt</strong>
+                        }
+                        else
+                        {
+                            <strong class="vip-text-success">Đang nội trú</strong>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        @if (sinhVien != null)
+        {
+            <div class="vip-profile-card mb-4">
+                <div class="vip-profile-main">
+                    <div class="vip-avatar-big">@chuCaiDau</div>
+
+                    <div>
+                        <h3>@hoTen</h3>
+                        <p>Thông tin sinh viên</p>
+                    </div>
+                </div>
+
+                <div class="vip-profile-grid">
+                    <div class="vip-info-box">
+                        <span>Mã sinh viên</span>
+                        <strong>@sinhVien.MaSoSinhVien</strong>
+                    </div>
+
+                    <div class="vip-info-box">
+                        <span>Lớp</span>
+                        <strong>@sinhVien.Lop</strong>
+                    </div>
+
+                    <div class="vip-info-box">
+                        <span>Khoa</span>
+                        <strong>@sinhVien.Khoa</strong>
+                    </div>
+
+                    <div class="vip-info-box">
+                        <span>Giới tính</span>
+                        <strong>@sinhVien.GioiTinh</strong>
+                    </div>
+                </div>
+            </div>
+        }
+
+        @if (!coPhong)
+        {
+            @if (coDonChoDuyet)
+            {
+                <div class="vip-alert warning mb-4">
+                    <div class="vip-alert-icon">!</div>
+
+                    <div>
+                        <h5>Đơn đăng ký đang chờ duyệt</h5>
+                        <p>
+                            Đơn của bạn đã được gửi thành công. Sau khi quản trị viên duyệt,
+                            bạn sẽ sử dụng được hóa đơn, dịch vụ, chuyển phòng và khai báo hư hỏng.
+                        </p>
+
+                        <div class="vip-alert-meta">
+                            <span>Mã đơn: <b>@donDangKyMoiNhat.MaDangKy</b></span>
+                            <span>Ngày gửi: <b>@donDangKyMoiNhat.NgayTao.ToString("dd/MM/yyyy HH:mm")</b></span>
+                        </div>
+
+                        <a href="/DangKyNoiTru/Index" class="btn vip-btn-warning mt-3">
+                            Xem lịch sử đăng ký
+                        </a>
+                    </div>
+                </div>
+            }
+            else
+            {
+                <div class="vip-alert info mb-4">
+                    <div class="vip-alert-icon">i</div>
+
+                    <div>
+                        <h5>Bạn chưa có phòng nội trú</h5>
+                        <p>
+                            Chọn một phòng còn chỗ bên dưới để gửi đơn đăng ký.
+                            Quản trị viên sẽ duyệt và tạo hóa đơn tiền phòng cho bạn.
+                        </p>
+                    </div>
+                </div>
+            }
+
+            <div class="vip-section-title">
+                <div>
+                    <span>REGISTRATION</span>
+                    <h2>Đợt đăng ký nội trú đang mở</h2>
+                    <p>Những đợt đăng ký còn hiệu lực để sinh viên gửi đơn.</p>
+                </div>
+            </div>
+
+            @if (dotDangMo == null || dotDangMo.Count == 0)
+            {
+                <div class="vip-empty-box mb-4">
+                    Hiện chưa có đợt đăng ký nội trú nào đang mở.
+                </div>
+            }
+            else
+            {
+                <div class="vip-period-grid mb-5">
+                    @foreach (var dot in dotDangMo)
+                    {
+                        <div class="vip-period-card">
+                            <div class="vip-period-icon">ĐK</div>
+
+                            <div class="vip-period-body">
+                                <h5>@dot.TieuDe</h5>
+                                <p>@dot.MoTa</p>
+
+                                <div class="vip-date-row">
+                                    <span>@dot.NgayBatDau.ToString("dd/MM/yyyy")</span>
+                                    <i></i>
+                                    <span>@dot.NgayKetThuc.ToString("dd/MM/yyyy")</span>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+
+            <div class="vip-section-title" id="vip-danh-sach-phong">
+                <div>
+                    <span>AVAILABLE ROOMS</span>
+                    <h2>Phòng còn chỗ</h2>
+                    <p>Danh sách phòng phù hợp với giới tính và còn chỗ trống.</p>
+                </div>
+            </div>
+
+            @if (phongConCho == null || phongConCho.Count == 0)
+            {
+                <div class="vip-empty-box">
+                    Hiện chưa có phòng phù hợp hoặc còn chỗ cho giới tính của bạn.
+                </div>
+            }
+            else
+            {
+                <div class="vip-room-grid">
+                    @foreach (var phong in phongConCho)
+                    {
+                        var khu = danhSachKhuNha?.FirstOrDefault(x => x.MaKhuNha == phong.MaKhuNha);
+                        var soChoConLai = phong.SucChua - phong.SoLuongHienTai;
+                        var hinhAnh = string.IsNullOrWhiteSpace(phong.HinhAnh)
+                        ? "/images/phong/phong-mau.jpg"
+                        : phong.HinhAnh;
+
+                        var tiLe = phong.SucChua > 0
+                        ? (int)Math.Round((double)phong.SoLuongHienTai / phong.SucChua * 100)
+                        : 0;
+
+                        <div class="vip-room-card">
+                            <div class="vip-room-image">
+                                <img src="@hinhAnh" alt="Ảnh phòng @phong.TenPhong" />
+
+                                <div class="vip-room-badges">
+                                    @if (phong.GioiTinhPhong == "Nam")
+                                    {
+                                        <span class="vip-badge blue">Nam</span>
+                                    }
+                                    else if (phong.GioiTinhPhong == "Nữ")
+                                    {
+                                        <span class="vip-badge pink">Nữ</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="vip-badge gray">Khác</span>
+                                    }
+
+                                    <span class="vip-badge green">@phong.TrangThai</span>
+                                </div>
+                            </div>
+
+                            <div class="vip-room-content">
+                                <div class="vip-room-head">
+                                    <div>
+                                        <h4>@phong.TenPhong</h4>
+                                        <p>@(khu == null ? "Khu nhà" : khu.TenKhuNha)</p>
+                                    </div>
+
+                                    <div class="vip-room-price">
+                                        <strong>@phong.GiaPhongThang.ToString("N0") đ</strong>
+                                        <small>/ năm</small>
+                                    </div>
+                                </div>
+
+                                <div class="vip-room-type">
+                                    @(string.IsNullOrWhiteSpace(phong.LoaiPhong) ? "Phòng ký túc xá" : phong.LoaiPhong)
+                                </div>
+
+                                <div class="vip-room-stats">
+                                    <div>
+                                        <span>Số lượng</span>
+                                        <strong>@phong.SoLuongHienTai / @phong.SucChua</strong>
+                                    </div>
+
+                                    <div>
+                                        <span>Còn trống</span>
+                                        <strong>@soChoConLai chỗ</strong>
+                                    </div>
+                                </div>
+
+                                <div class="vip-progress-wrap">
+                                    <div class="vip-progress-text">
+                                        <span>Mức sử dụng</span>
+                                        <span>@tiLe%</span>
+                                    </div>
+
+                                    <div class="vip-progress">
+                                        <div style="width:@tiLe%;"></div>
+                                    </div>
+                                </div>
+
+                                @if (dotDangMo == null || dotDangMo.Count == 0)
+                                {
+                                    <button class="btn vip-btn-disabled w-100 mt-3" disabled>
+                                        Chưa có đợt đăng ký
+                                    </button>
+                                }
+                                else
+                                {
+                                    <a href="/DangKyNoiTru/Tao?maPhong=@phong.MaPhong" class="btn vip-btn-primary w-100 mt-3">
+                                        Đăng ký phòng này
+                                    </a>
+                                }
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+        }
+        else
+        {
+            <div class="vip-current-room mb-4">
+                <div class="vip-current-image">
+                    <img src="@(string.IsNullOrWhiteSpace(phongHienTai?.HinhAnh) ? "/images/phong/phong-mau.jpg" : phongHienTai.HinhAnh)" alt="Phòng hiện tại" />
+                </div>
+
+                <div class="vip-current-content">
+                    <div class="vip-current-top">
+                        <div>
+                            <span>PHÒNG HIỆN TẠI</span>
+                            <h2>@phongHienTai?.TenPhong</h2>
+                            <p>@phongHienTai?.LoaiPhong</p>
+                        </div>
+
+                        <div class="vip-current-chip">Đang ở</div>
+                    </div>
+
+                    <div class="vip-current-grid">
+                        <div>
+                            <span>Số lượng</span>
+                            <strong>@phongHienTai?.SoLuongHienTai / @phongHienTai?.SucChua</strong>
+                        </div>
+
+                        <div>
+                            <span>Giá phòng</span>
+                            <strong>@phongHienTai?.GiaPhongThang.ToString("N0") đ / năm</strong>
+                        </div>
+
+                        <div>
+                            <span>Hợp đồng đến</span>
+                            <strong>@hopDong?.NgayKetThuc.ToString("dd/MM/yyyy")</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="vip-stat-grid mb-5">
+                <div class="vip-stat-card">
+                    <span>Hóa đơn</span>
+                    <strong>@ViewBag.SoHoaDon</strong>
+                    <p>Tổng số hóa đơn</p>
+                </div>
+
+                <div class="vip-stat-card orange">
+                    <span>Vi phạm</span>
+                    <strong>@ViewBag.SoViPham</strong>
+                    <p>Số lần vi phạm</p>
+                </div>
+
+                <div class="vip-stat-card red">
+                    <span>Khai báo hư hỏng</span>
+                    <strong>@ViewBag.SoKhaiBaoHuHong</strong>
+                    <p>Yêu cầu đã gửi</p>
+                </div>
+
+                <div class="vip-stat-card green">
+                    <span>Trạng thái</span>
+                    <strong class="text-status">Đang ở</strong>
+                    <p>Đang nội trú</p>
+                </div>
+            </div>
+
+            <div class="vip-section-title">
+                <div>
+                    <span>FEATURES</span>
+                    <h2>Chức năng sinh viên</h2>
+                    <p>Truy cập nhanh các chức năng thường dùng.</p>
+                </div>
+            </div>
+
+            <div class="vip-action-grid">
+                <a class="vip-action-card" href="/GiaHanHopDong/Index">
+                    <div class="vip-action-icon blue">GH</div>
+                    <div>
+                        <h5>Gia hạn hợp đồng</h5>
+                        <p>Gửi yêu cầu gia hạn hợp đồng thêm 1 năm.</p>
+                    </div>
+                </a>
+
+                <a class="vip-action-card" href="/HoaDon/Index">
+                    <div class="vip-action-icon green">HD</div>
+                    <div>
+                        <h5>Xem hóa đơn</h5>
+                        <p>Theo dõi hóa đơn năm và trạng thái thanh toán.</p>
+                    </div>
+                </a>
+
+                <a class="vip-action-card" href="/ChuyenPhong/Index">
+                    <div class="vip-action-icon purple">CP</div>
+                    <div>
+                        <h5>Yêu cầu chuyển phòng</h5>
+                        <p>Gửi yêu cầu chuyển sang phòng khác.</p>
+                    </div>
+                </a>
+
+                <a class="vip-action-card" href="/KhaiBaoHuHong/Index">
+                    <div class="vip-action-icon red">HH</div>
+                    <div>
+                        <h5>Khai báo hư hỏng</h5>
+                        <p>Báo cáo thiết bị hư hỏng trong phòng.</p>
+                    </div>
+                </a>
+
+                <a class="vip-action-card" href="/DichVuCaNhan/Index">
+                    <div class="vip-action-icon orange">DV</div>
+                    <div>
+                        <h5>Dịch vụ cá nhân</h5>
+                        <p>Đăng ký giặt đồ và dịch vụ cá nhân.</p>
+                    </div>
+                </a>
+
+                <a class="vip-action-card" href="/ViPham/Index">
+                    <div class="vip-action-icon dark">VP</div>
+                    <div>
+                        <h5>Lịch sử vi phạm</h5>
+                        <p>Xem vi phạm và tiền phạt nếu có.</p>
+                    </div>
+                </a>
+            </div>
+        }
+    </div>
+</div>

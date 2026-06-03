@@ -1,0 +1,151 @@
+﻿@model List<QuanLyKyTucXa.Models.ViPham>
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Lịch sử vi phạm";
+
+    var danhSachTaiKhoan = ViewBag.TaiKhoan as List<TaiKhoan>;
+    var danhSachHoaDon = ViewBag.HoaDon as List<HoaDon>;
+    var danhSachChiTietHoaDon = ViewBag.ChiTietHoaDon as List<ChiTietHoaDon>;
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="text-white">Lịch sử vi phạm</h2>
+
+        <a href="/SinhVien/Index" class="btn btn-secondary">
+            Quay lại
+        </a>
+    </div>
+
+    <div class="alert alert-info">
+        Nếu vi phạm có tiền phạt, quản lý sẽ tạo hóa đơn phạt để bạn thanh toán trong mục Hóa đơn.
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped align-middle">
+            <thead>
+                <tr>
+                    <th>Mã vi phạm</th>
+                    <th>Tiêu đề</th>
+                    <th>Nội dung</th>
+                    <th>Số tiền phạt</th>
+                    <th>Ngày vi phạm</th>
+                    <th>Người tạo</th>
+                    <th>Hóa đơn phạt</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @if (Model == null || Model.Count == 0)
+                {
+                    <tr>
+                        <td colspan="7" class="text-center">
+                            Bạn chưa có vi phạm nào.
+                        </td>
+                    </tr>
+                }
+                else
+                {
+                    foreach (var item in Model)
+                    {
+                        var nguoiTao = danhSachTaiKhoan?.FirstOrDefault(x => x.MaTaiKhoan == item.NguoiTao);
+
+                        var chiTietHoaDonPhat = danhSachChiTietHoaDon?
+                        .FirstOrDefault(x =>
+                        x.NoiDung.Contains("VP" + item.MaViPham) ||
+                        x.NoiDung.Contains("#" + item.MaViPham));
+
+                        var hoaDonPhat = chiTietHoaDonPhat == null
+                        ? null
+                        : danhSachHoaDon?.FirstOrDefault(x => x.MaHoaDon == chiTietHoaDonPhat.MaHoaDon);
+
+                        if (hoaDonPhat == null)
+                        {
+                            hoaDonPhat = danhSachHoaDon?
+                            .Where(x =>
+                            x.MaSinhVien == item.MaSinhVien &&
+                            x.Thang == item.NgayViPham.Month &&
+                            x.Nam == item.NgayViPham.Year &&
+                            x.TienPhat > 0)
+                            .OrderByDescending(x => x.NgayTao)
+                            .FirstOrDefault();
+                        }
+
+                        <tr>
+                            <td>@item.MaViPham</td>
+
+                            <td>@item.TieuDe</td>
+
+                            <td>@item.NoiDung</td>
+
+                            <td>
+                                @if (item.SoTienPhat > 0)
+                                {
+                                    <b class="text-danger">@item.SoTienPhat.ToString("N0") đ</b>
+                                }
+                                else
+                                {
+                                    <span>0 đ</span>
+                                }
+                            </td>
+
+                            <td>@item.NgayViPham.ToString("dd/MM/yyyy")</td>
+
+                            <td>@(nguoiTao == null ? "" : nguoiTao.HoTen)</td>
+
+                            <td>
+                                @if (item.SoTienPhat <= 0)
+                                {
+                                    <span class="badge bg-secondary">
+                                        Không phạt tiền
+                                    </span>
+                                }
+                                else if (hoaDonPhat == null)
+                                {
+                                    <span class="badge bg-warning text-dark">
+                                        Chưa có hóa đơn
+                                    </span>
+                                }
+                                else
+                                {
+                                    <a href="/HoaDon/ChiTiet/@hoaDonPhat.MaHoaDon"
+                                       class="btn btn-primary btn-sm">
+                                        HĐ #@hoaDonPhat.MaHoaDon
+                                    </a>
+
+                                    <br />
+
+                                    @if (hoaDonPhat.TrangThai == "Đã thanh toán")
+                                    {
+                                        <span class="badge bg-success mt-1">
+                                            Đã thanh toán
+                                        </span>
+                                    }
+                                    else if (hoaDonPhat.TrangThai == "Chờ xác nhận")
+                                    {
+                                        <span class="badge bg-info text-dark mt-1">
+                                            Chờ xác nhận
+                                        </span>
+                                    }
+                                    else if (hoaDonPhat.TrangThai == "Chờ thu tiền mặt")
+                                    {
+                                        <span class="badge bg-primary mt-1">
+                                            Chờ thu tiền mặt
+                                        </span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-warning text-dark mt-1">
+                                            Chưa thanh toán
+                                        </span>
+                                    }
+                                }
+                            </td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

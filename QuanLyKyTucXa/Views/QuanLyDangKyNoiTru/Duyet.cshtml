@@ -1,0 +1,112 @@
+﻿@model QuanLyKyTucXa.Models.DangKyNoiTru
+@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Duyệt đăng ký nội trú";
+
+    var sinhVien = ViewBag.SinhVien as SinhVien;
+    var phong = ViewBag.Phong as PhongO;
+    var danhSachTaiKhoan = ViewBag.TaiKhoan as List<TaiKhoan>;
+    var taiKhoan = danhSachTaiKhoan?.FirstOrDefault(x => x.MaTaiKhoan == sinhVien?.MaTaiKhoan);
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="text-white">Duyệt đăng ký nội trú</h2>
+
+        <a href="/QuanLyDangKyNoiTru/Index" class="btn btn-secondary">
+            Quay lại
+        </a>
+    </div>
+
+    @if (TempData["Loi"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Loi"]
+        </div>
+    }
+
+    <div class="card mt-3">
+        <div class="card-header">
+            Thông tin đơn đăng ký
+        </div>
+
+        <div class="card-body">
+            <p>
+                <b>Mã đơn:</b> @Model.MaDangKy
+            </p>
+
+            <p>
+                <b>Sinh viên:</b> @(taiKhoan == null ? "" : taiKhoan.HoTen)
+            </p>
+
+            <p>
+                <b>Mã sinh viên:</b> @(sinhVien == null ? "" : sinhVien.MaSoSinhVien)
+            </p>
+
+            <p>
+                <b>Phòng muốn ở:</b> @(phong == null ? "" : phong.TenPhong)
+            </p>
+
+            <p>
+                <b>Sức chứa:</b> @(phong == null ? "" : phong.SucChua)
+            </p>
+
+            <p>
+                <b>Hiện tại:</b> @(phong == null ? "" : phong.SoLuongHienTai)
+            </p>
+
+            <p>
+                <b>Lý do:</b> @Model.LyDo
+            </p>
+        </div>
+    </div>
+
+    <div class="card mt-3 mb-4">
+        <div class="card-header">
+            Tạo hợp đồng nội trú
+        </div>
+
+        <div class="card-body">
+            <form method="post" action="/QuanLyDangKyNoiTru/Duyet">
+                <input type="hidden" name="maDangKy" value="@Model.MaDangKy" />
+
+                <div class="mb-3">
+                    <label class="form-label">Ngày bắt đầu hợp đồng</label>
+                    <input type="date"
+                           name="ngayBatDau"
+                           class="form-control"
+                           value="@DateTime.Today.ToString("yyyy-MM-dd")"
+                           required />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Ngày kết thúc hợp đồng</label>
+                    <input type="date"
+                           name="ngayKetThuc"
+                           class="form-control"
+                           value="@DateTime.Today.AddYears(1).ToString("yyyy-MM-dd")"
+                           readonly />
+                    <small class="text-muted">Hợp đồng nội trú bắt buộc có thời hạn 1 năm. Ngày kết thúc tự động = ngày bắt đầu + 1 năm.</small>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Ghi chú quản lý</label>
+                    <textarea name="ghiChuQuanLy"
+                              class="form-control"
+                              rows="3">Duyệt đăng ký nội trú 1 năm</textarea>
+                </div>
+
+                <button type="submit"
+                        class="btn btn-success"
+                        onclick="return confirm('Bạn có chắc muốn duyệt đơn đăng ký này không?');">
+                    Xác nhận duyệt
+                </button>
+
+                <a href="/QuanLyDangKyNoiTru/Index" class="btn btn-secondary">
+                    Quay lại
+                </a>
+            </form>
+        </div>
+    </div>
+</div>

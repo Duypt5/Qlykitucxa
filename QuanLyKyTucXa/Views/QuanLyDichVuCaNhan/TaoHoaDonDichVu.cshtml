@@ -1,0 +1,109 @@
+﻿@using QuanLyKyTucXa.Models
+
+@{
+    ViewData["Title"] = "Tạo hóa đơn dịch vụ";
+
+    var dangKy = ViewBag.DangKy as DangKyDichVuCaNhan;
+    var sinhVien = ViewBag.SinhVien as SinhVien;
+    var taiKhoan = ViewBag.TaiKhoan as TaiKhoan;
+    var dichVu = ViewBag.DichVu as DichVu;
+    var phong = ViewBag.Phong as PhongO;
+
+    int thang = ViewBag.Thang;
+    int nam = ViewBag.Nam;
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Tạo hóa đơn dịch vụ cá nhân</h2>
+
+        <a href="/QuanLyDichVuCaNhan/Index" class="btn btn-secondary">
+            Quay lại
+        </a>
+    </div>
+
+    <div class="alert alert-info">
+        Hệ thống đã lấy sẵn thông tin sinh viên, dịch vụ và đơn giá.
+        Quản trị viên kiểm tra lại rồi bấm <b>Gửi hóa đơn</b>.
+    </div>
+
+    <div class="card mb-3">
+        <div class="card-header">
+            Thông tin sinh viên
+        </div>
+
+        <div class="card-body">
+            <p><b>Họ tên:</b> @(taiKhoan == null ? "" : taiKhoan.HoTen)</p>
+            <p><b>Mã sinh viên:</b> @(sinhVien == null ? "" : sinhVien.MaSoSinhVien)</p>
+            <p><b>Lớp:</b> @(sinhVien == null ? "" : sinhVien.Lop)</p>
+            <p><b>Khoa:</b> @(sinhVien == null ? "" : sinhVien.Khoa)</p>
+            <p><b>Phòng:</b> @(phong == null ? "" : phong.TenPhong)</p>
+        </div>
+    </div>
+
+    <div class="card mb-3">
+        <div class="card-header">
+            Chi tiết dịch vụ
+        </div>
+
+        <div class="card-body">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Nội dung</th>
+                        <th>Thông tin</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Dịch vụ</td>
+                        <td>@(dichVu == null ? "" : dichVu.TenDichVu)</td>
+                    </tr>
+
+                    <tr>
+                        <td>Đơn vị tính</td>
+                        <td>@(dichVu == null ? "" : dichVu.DonViTinh)</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tháng/Năm</td>
+                        <td>@thang/@nam</td>
+                    </tr>
+
+                    <tr>
+                        <td>Đơn giá</td>
+                        <td>
+                            <b class="text-danger">
+                                @(dichVu == null ? "0" : dichVu.DonGia.ToString("N0")) đ
+                            </b>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Tổng tiền</td>
+                        <td>
+                            <b class="text-danger">
+                                @(dichVu == null ? "0" : dichVu.DonGia.ToString("N0")) đ
+                            </b>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <form method="post" asp-action="GuiHoaDonDichVu">
+        <input type="hidden" name="maDangKyDichVu" value="@dangKy?.MaDangKyDichVu" />
+
+        <button type="submit"
+                class="btn btn-success"
+                onclick="return confirm('Bạn có chắc muốn tạo và gửi hóa đơn dịch vụ này cho sinh viên không?');">
+            Gửi hóa đơn
+        </button>
+
+        <a href="/QuanLyDichVuCaNhan/Index" class="btn btn-secondary">
+            Hủy
+        </a>
+    </form>
+</div>
